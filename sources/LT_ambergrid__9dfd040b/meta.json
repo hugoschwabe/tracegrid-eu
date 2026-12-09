@@ -1,0 +1,31 @@
+{
+ "source_id": "LT:ambergrid>9dfd040b",
+ "publisher": "2026 04 29 Apsaugos zonÅ³ planas",
+ "tier": "A",
+ "countries": [
+  "LT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ambergrid.lt/data/public/uploads/2026/06/2026-04-29-apsaugos-zonu-plano-dalies-pakeitimas.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "LT:ambergrid",
+ "accessed_at": "2026-11-11T19:47:29Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "692e48afb270649425b19a503243991351076404b3c0f55c9fcf66a7859ddd88",
+ "used_ua": "browser",
+ "raw_file": "2026-04-29-apsaugos-zonu-plano-dalies-pakeitimas.pdf",
+ "raw_bytes": 12000000,
+ "sha256": "4ec1731d0b4bd5f6e79d93abc129ce09ee1d140a8ffb99bf6052a385419ece84",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

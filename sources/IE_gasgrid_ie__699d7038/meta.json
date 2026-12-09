@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>699d7038",
+ "publisher": "PC6 Irish  Download",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2026-10/PC6-Irish.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:21Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "e0c3e1444b4a37814ab53079a4d4935b78dffbca2a4f57152f8875f26fd97922",
+ "used_ua": "browser",
+ "raw_file": "PC6-Irish.pdf",
+ "raw_bytes": 10469964,
+ "sha256": "6c6b4a3f174838a6005c89ac8224a1f7394866dd607f53206a7f38494386f733",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

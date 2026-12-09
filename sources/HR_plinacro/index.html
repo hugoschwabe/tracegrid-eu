@@ -1,0 +1,424 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js">
+<!--<![endif]-->
+<head>
+    <meta charset="utf-8" />
+    
+    <title>PLINACRO d.o.o. - Operator plinskoga transportnog sustava</title>
+    
+
+    <meta name="keywords" content="plinacro, transportni sustav, plinovod, plin" />
+    <meta name="description" content="Grupa Plinacro je energetski subjekt reguliranog sektora. Djeluje od 1. svibnja 2009. godine, a čine je društvo Plinacro d.o.o. kao matica i društvo Podzemno skladište plina d.o.o. kao  ovisno društvo u 100-postotnom vlasništvu matice." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <link rel="icon" type="image/ico" href="favicon.ico" />
+    <link href="/css/bootstrap.min.css" rel="stylesheet" type='text/css' />
+    
+
+
+
+
+    <link href="/css/cssbundle?v=Dbkcos3TrvZxkTePMewBIpfnP4KCM9jwG5GAG09x1Wk1" rel="stylesheet" type='text/css' />
+
+
+    <style>
+        .dropdown-menu {
+            position: absolute;
+            left: 0;
+            z-index: 1000;
+            display: none;
+            float: left;
+            min-width: 160px;
+            padding: 10px;
+            margin: 2px 0 0;
+            font-size: 14px;
+            text-align: left;
+            list-style: none;
+            background-color: #fff;
+            -webkit-background-clip: padding-box;
+            background-clip: padding-box;
+            border: 1px solid #ccc;
+            border: 1px solid rgba(0,0,0,.15);
+            border-radius: 0;
+            -webkit-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+            box-shadow: 0 6px 12px rgba(0,0,0,.175);
+        }
+
+        .datepicker.dropdown-menu {
+            width:  180px !important;
+            padding:  10px;
+        }
+
+
+        .datepicker {
+            display:  block;
+            left:  719px;
+            z-index:  10;
+            width:  162px !important;
+            padding:  10px;
+        }
+
+            .datepicker table {
+                width: 100%;
+            }
+
+        .isporuka-plina {
+        }
+
+            .isporuka-plina > table {
+            }
+
+                .isporuka-plina > table tr td:nth-child(2), .isporuka-plina > table tr td:nth-child(4) {
+                    color: #2aa22a;
+                }
+
+                .isporuka-plina > table tr td:nth-child(3), .isporuka-plina > table tr td:nth-child(5) {
+                    color: #004d99;
+                }
+
+            .isporuka-plina > .table > tbody > tr > td {
+                font-size: 14px;
+                padding: 5px;
+            }
+
+        .centerTextToLeft {
+            text-align: left;
+        }
+
+        .centerTextToRight {
+            text-align: right;
+        }
+    </style>
+
+    <!--<script src="js/jquery-1.8.2.min.js"></script>-->
+    <!-- <script src="js/jquery.min.js"></script> -->
+    <script src="js/jquery-1.11.3.min.js"></script>
+    
+    <script src="js/modernizr-2.6.2-respond-1.1.0.min.js"></script>
+    
+    <script src="js/jquery.easing.1.3.js"></script>
+    
+    <script src="js/superfish.js"></script>
+    <script src="js/easyaspie.js"></script>
+    <script src="js/mytimeline.jquery.min.js"></script>
+    <script src="js/jquery.rwdImageMaps.min.js"></script>
+
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/bootstrap-datepicker.min.js"></script>
+    <script src="fusioncharts/fusioncharts.js"></script>
+    <script src="fusioncharts/fusioncharts.charts.js"></script>
+
+
+    <!-- <script src="js/jquery.mobile-1.4.5.min.js"></script> -->
+   	<!-- <script src="js/jquery.mobile.customized.min.js"></script> -->
+    <script src="js/camera2.min.js"></script>
+
+
+    <script src="js/script.js"></script>
+
+    
+
+    <script type="text/javascript">
+			$(document).ready(function(){
+												
+				var page = {
+					doc : document,
+					url : document.location.href
+				};
+					
+				$.fn.datepicker.dates['hr'] = {
+					days: ["Nedjelja", "Ponedjeljak", "Utorak", "Srijeda", "Četvrtak", "Petak", "Subota"],
+					daysShort: ["Ned", "Pon", "Uto", "Sri", "Čet", "Pet", "Sub"],
+					daysMin: ["Ne", "Po", "Ut", "Sr", "Če", "Pe", "Su"],
+					months: ["Siječanj", "Veljača", "Ožujak", "Travanj", "Svibanj", "Lipanj", "Srpanj", "Kolovoz", "Rujan", "Listopad", "Studeni", "Prosinac"],
+					monthsShort: ["Sij", "Velj", "Ožu", "Tra", "Svi", "Lip", "Srp", "Kol", "Ruj", "Lis", "Stu", "Pro"],
+					today: "Danas"
+				};				
+				
+				var $date = $("#date");
+				if($date.length > 0){
+					
+					var lastValueDate = $date.val();
+					
+					var $formChangeDate = $("#formChangeDate");
+					
+					$date.datepicker({
+						format: 'dd.mm.yyyy',
+						language:"hr",
+						orientation: "bottom"
+					}).change(function(e){
+						if(lastValueDate != $date.val())
+							$formChangeDate.submit();
+					});
+					
+				}			
+		
+				var $changeDate = $(".changeDate");
+				if($changeDate.length > 0){
+					$changeDate.click(function(e){
+						var $self = $(this);
+						var dataValue = $self.attr("data-value");
+						var kat_id = $("input[name='id']").val();
+						page.url = page.url.replace(/\?.+/g, "?id=") + kat_id  + "&date=" + dataValue;
+						document.location.href = page.url;
+					});								
+				}					
+
+			});
+			
+			try{
+				$(document).ready(function() {
+					// TIMELINE
+					if ($('.my-timeline').get(0)){
+						$( '.my-timeline' ).myTimeline( null, {
+							ajax: 'https://www.plinacro.hr/ajax.aspx?action=timeline&id=123'
+						});
+					}    
+				});			
+			}catch(ex){
+			}
+
+    </script>
+
+</head>
+<body>
+    <!--[if lt IE 7]>
+            <p class="chromeframe">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">activate Google Chrome Frame</a> to improve your experience.</p>
+        <![endif]-->
+
+
+
+    <div class="top_strip">
+        <div class="center">
+            <ul class="top_links">
+                <li class="lang">
+                    <a href="">HR</a>
+                    <div class="lang_drop">
+                        <ul>
+                            <li><a href="default.aspx?id=246">English</a></li>
+                            <li><a href="default.aspx?id=6">Hrvatski</a></li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class='dot'><a href='default.aspx?id=77'>Kontakt</a></li><li class='dot'><a href='default.aspx?id=256'>Press</a></li><li><a href='default.aspx?id=76'>Novosti</a></li>
+            </ul>
+
+            <!-- <div style="color: #fff;float: left;padding-top: 6px;">Ove internetske stranice su u ranoj (beta) fazi.</div> -->
+        </div>
+    </div>
+
+
+    <div class="header_wrapper">
+        <header>
+            <a href="default.aspx?id=6" class="logo "></a>
+            <a href="https://www.linkedin.com/company/plinacro" target="_blank" class="linkedin"></a>
+
+            <a href="javascript:;" class="open_search"></a>
+            <a href="javascript:;" class="open_menu"></a>
+            <nav>
+                <a href="javascript:;" class="close"></a>
+                <ul>
+                    <li><a  href='default.aspx?id=7'>O tvrtki</a><div class='dropdown'><div class='drop_inner'><div class='center'><div class='drop_col'><ul><li><a href='default.aspx?id=12'>Osnovni podaci</a></li></ul><ul><li><a href='default.aspx?id=13'>Plinacro Grupa</a><ul><li><a href='default.aspx?id=21'>Plinacro d.o.o.</a></li><li><a href='default.aspx?id=22'>Podzemno skladište plina d.o.o.</a></li></ul></li></ul><ul><li><a href='default.aspx?id=14'>Misija, vizija i ciljevi</a></li></ul><ul><li><a href='default.aspx?id=15'>Upravljačka struktura</a><ul><li><a href='default.aspx?id=23'> Skupština, Nadzorni odbor </a></li><li><a href='default.aspx?id=24'>Uprava i poslovodstvo</a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=16'>Organizacija</a><ul><li><a href='default.aspx?id=25'>Sektor tehnološkog i komercijalnog upravljanja transportnim sustavom</a></li><li><a href='default.aspx?id=1392'>Sektor transporta plina</a></li><li><a href='default.aspx?id=27'>Sektor razvoja i investicija </a></li><li><a href='default.aspx?id=28'>Sektor financija i računovodstva</a></li><li><a href='default.aspx?id=1013'>Sektor informacijske sigurnosti, zaštitnih i općih poslova </a></li><li><a href='default.aspx?id=774'>Služba pravnih i kadrovskih poslova</a></li><li><a href='default.aspx?id=32'>Služba nabave</a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=17'>Povijest</a><ul><li><a href='default.aspx?id=33'>Povijest djelatnosti transporta plina u RH</a></li></ul></li></ul><ul><li><a href='default.aspx?id=18'>Sustav upravljanja kvalitetom</a></li></ul><ul><li><a href='default.aspx?id=19'>Upravljanje ljudskim resursima</a><ul><li><a href='default.aspx?id=36'>Natječaji za posao</a></li></ul></li></ul><ul><li><a href='default.aspx?id=20'>Važniji kontakti</a></li></ul></div></div></div></div></li><li><a  href='default.aspx?id=8'>Poslovanje</a><div class='dropdown'><div class='drop_inner'><div class='center'><div class='drop_col'><ul><li><a href='default.aspx?id=37'>Financijski pokazatelji</a><ul><li><a href='default.aspx?id=42'>Ukupni prihodi</a></li><li><a href='default.aspx?id=43'>Ukupni rashodi</a></li><li><a href='default.aspx?id=44'>Bruto dobit</a></li><li><a href='default.aspx?id=45'>Neto dobit</a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=39'>Godišnji izvještaji</a><ul><li><a href='default.aspx?id=50'>Izvještaj o poslovanju Plinacra d.o.o.</a></li><li><a href='default.aspx?id=51'>Izvještaj o poslovanju Plinacro Grupe</a></li><li><a href='default.aspx?id=257'>Izvješće neovisnog revizora za Plinacro d.o.o.</a></li><li><a href='default.aspx?id=52'>Izvješće neovisnog revizora za Plinacro Grupu </a></li></ul></li></ul><ul><li><a href='default.aspx?id=1345'>NPOO.C7.1.I3.01.0001 Jačanje plinske infrastrukture</a><ul><li><a href='default.aspx?id=1346'>Zlobin – Bosiljevo</a></li><li><a href='default.aspx?id=1347'>Bosiljevo – Sisak</a></li><li><a href='default.aspx?id=1348'>Kozarac – Sisak</a></li><li><a href='default.aspx?id=1349'>Zabok – Lučko</a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=698'>Desetogodišnji plan razvoja PTS RH</a></li></ul><ul><li><a href='default.aspx?id=41'>Međunarodne aktivnosti</a><ul><li><a href='default.aspx?id=1423'>PCI / PMI</a></li></ul></li></ul><ul><li><a href='default.aspx?id=40'>Optičko-komunikacijski sustav</a></li></ul></div></div></div></li><li><a  href='default.aspx?id=9'>Za korisnike</a><div class='dropdown'><div class='drop_inner'><div class='center'><div class='drop_col'><ul><li><a href='default.aspx?id=99'>Transportni sustav</a><ul><li><a href='default.aspx?id=162'>Opis transportnog sustava </a></li><li><a href='default.aspx?id=1286'>Interaktivna karta transportnog sustava</a></li><li><a href='default.aspx?id=163'>O prirodnom plinu</a></li><li><a href='default.aspx?id=164'>Sigurnosne mjere</a></li><li><a href='default.aspx?id=165'>Priključenje na transportni sustav</a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=102'>Opće informacije za korisnike transportnog sustava</a><ul><li><a href='default.aspx?id=824'>Istraživanje tržišta</a></li><li><a href='default.aspx?id=168'>Pristup mrežnim podacima</a></li><li><a href='default.aspx?id=169'>Pristup i korištenje transportnog sustava</a></li><li><a href='default.aspx?id=104'>Virtualna točka trgovanja</a></li><li><a href='default.aspx?id=106'>Kvaliteta prirodnog plina - objava podataka</a></li><li><a href='default.aspx?id=109'>Transparentnost-Uredba 2024/1789</a></li><li><a href='default.aspx?id=110'>Prekidi i ograničenja uslijed radova na transportnom sustavu 2026.</a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=814'>Informacije za uravnoteženje</a><ul><li><a href='default.aspx?id=815'>Pravila postupanja operatora transportnog sustava</a></li><li><a href='default.aspx?id=816'>Procjena ukupne neravnoteže</a></li><li><a href='default.aspx?id=817'>Potrošnja distribucijskih sustava</a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=1186'>Predviđanje dnevnog preuzimanja plina</a></li></ul><ul><li><a href='default.aspx?id=101'>Usluge i cijene usluga</a><ul><li><a href='default.aspx?id=166'>Usluge operatora transportnog sustava</a></li><li><a href='default.aspx?id=167'>Tarifne stavke i kalkulator</a></li><li><a href='default.aspx?id=893'>Objava informacija prema poglavlju VIII. Uredbe Komisije (EU) 2017/460 - članak 29. i članak 30.</a></li><li><a href='default.aspx?id=1199'>Cijena usluge transporta plina </a></li></ul></li></ul><ul><li><a href='default.aspx?id=112'>Zakonska regulativa</a><ul><li><a href='default.aspx?id=205'>Savjetovanje sa zainteresiranom javnošću </a></li></ul></li></ul><ul><li><a href='default.aspx?id=1340'>Obrasci</a></li></ul><ul><li><a href='default.aspx?id=846'>Posebni uvjeti i uvjeti priključenja, potvrde na glavni projekt i legalizacija</a></li></ul></div></div></div></div></li><li><a  href='default.aspx?id=10'>Javna nabava</a><div class='dropdown'><div class='drop_inner'><div class='center'><div class='drop_col'><ul><li><a href='default.aspx?id=114'>Obavijesti</a></li></ul><ul><li><a href='default.aspx?id=115'>Izjava o integritetu</a></li></ul><ul><li><a href='default.aspx?id=844'>Pravilnik o provođenju jednostavne nabave</a></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=117'>Registar ugovora o javnoj nabavi</a></li></ul><ul><li><a href='default.aspx?id=1282'>Registar ugovora o javnoj nabavi od 1. 1. 2018.</a></li></ul><ul><li><a href='default.aspx?id=851'>Registar ugovora - "jednostavna nabava"</a></li></ul><ul><li><a href='default.aspx?id=118'>Informacije o postupcima "jednostavne nabave"</a></li></ul><ul><li><a href='default.aspx?id=119'>Informacije o postupcima javne nabave</a></li></ul></div></div></div></div></li><li><a  href='default.aspx?id=11'>Društvena odgovornost</a><div class='dropdown'><div class='drop_inner'><div class='center'><div class='drop_col'><ul><li><a href='default.aspx?id=86'>Društvena odgovornost Plinacra</a></li></ul><ul><li><a href='default.aspx?id=87'>Zaštita okoliša</a></li></ul><ul><li><a href='default.aspx?id=955'>Zaštita osobnih podataka</a></li></ul><ul><li><a href='default.aspx?id=80'>Zaposlenici</a><ul><li><a href='default.aspx?id=81'>Zdravlje i sigurnost</a></li><li><a href='default.aspx?id=82'>Ulaganje u znanje</a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=91'>Antikorupcijski program</a><ul><li><a href='default.aspx?id=95'>Etičko povjerenstvo</a></li><li><a href='default.aspx?id=97'>Službenik za informiranje</a></li><li><a href='default.aspx?id=244'>Zahtjev za pristup informacijama </a></li><li><a href='default.aspx?id=937'>Povjerljiva osoba  </a></li><li><a href='default.aspx?id=1187'>Compliance</a></li><li><a href='default.aspx?id=1211'>Kalendar važnih događanja </a></li></ul></li></ul></div><div class='drop_col'><ul><li><a href='default.aspx?id=88'>Donacije i sponzorstva</a><ul><li><a href='default.aspx?id=89'>Donacije</a></li><li><a href='default.aspx?id=742'>Zahtjev za sponzorstvo</a></li><li><a href='default.aspx?id=90'>Popis donacija i sponzorstava </a></li></ul></li></ul></div></div></div></div></li>
+                </ul>
+            </nav>
+            <div class="clearfix"></div>
+        </header>
+    </div>
+
+
+    <div class="slide_menu">
+        <nav class="applePie">
+            <ul id="nav">
+                <li><a  href='default.aspx?id=7'>O tvrtki</a><ul><li><a href='default.aspx?id=12'>Osnovni podaci</a></li><li><a href='default.aspx?id=13'>Plinacro Grupa</a><ul><li><a href='default.aspx?id=21'>Plinacro d.o.o.</a></li><li><a href='default.aspx?id=22'>Podzemno skladište plina d.o.o.</a></li></ul></li><li><a href='default.aspx?id=14'>Misija, vizija i ciljevi</a></li><li><a href='default.aspx?id=15'>Upravljačka struktura</a><ul><li><a href='default.aspx?id=23'> Skupština, Nadzorni odbor </a></li><li><a href='default.aspx?id=24'>Uprava i poslovodstvo</a></li></ul></li><li><a href='default.aspx?id=16'>Organizacija</a><ul><li><a href='default.aspx?id=25'>Sektor tehnološkog i komercijalnog upravljanja transportnim sustavom</a></li><li><a href='default.aspx?id=1392'>Sektor transporta plina</a></li><li><a href='default.aspx?id=27'>Sektor razvoja i investicija </a></li><li><a href='default.aspx?id=28'>Sektor financija i računovodstva</a></li><li><a href='default.aspx?id=1013'>Sektor informacijske sigurnosti, zaštitnih i općih poslova </a></li><li><a href='default.aspx?id=774'>Služba pravnih i kadrovskih poslova</a></li><li><a href='default.aspx?id=32'>Služba nabave</a></li></ul></li><li><a href='default.aspx?id=17'>Povijest</a><ul><li><a href='default.aspx?id=33'>Povijest djelatnosti transporta plina u RH</a></li></ul></li><li><a href='default.aspx?id=18'>Sustav upravljanja kvalitetom</a></li><li><a href='default.aspx?id=19'>Upravljanje ljudskim resursima</a><ul><li><a href='default.aspx?id=36'>Natječaji za posao</a></li></ul></li><li><a href='default.aspx?id=20'>Važniji kontakti</a></li></ul></li><li><a  href='default.aspx?id=8'>Poslovanje</a><ul><li><a href='default.aspx?id=37'>Financijski pokazatelji</a><ul><li><a href='default.aspx?id=42'>Ukupni prihodi</a></li><li><a href='default.aspx?id=43'>Ukupni rashodi</a></li><li><a href='default.aspx?id=44'>Bruto dobit</a></li><li><a href='default.aspx?id=45'>Neto dobit</a></li></ul></li><li><a href='default.aspx?id=39'>Godišnji izvještaji</a><ul><li><a href='default.aspx?id=50'>Izvještaj o poslovanju Plinacra d.o.o.</a></li><li><a href='default.aspx?id=51'>Izvještaj o poslovanju Plinacro Grupe</a></li><li><a href='default.aspx?id=257'>Izvješće neovisnog revizora za Plinacro d.o.o.</a></li><li><a href='default.aspx?id=52'>Izvješće neovisnog revizora za Plinacro Grupu </a></li></ul></li><li><a href='default.aspx?id=1345'>NPOO.C7.1.I3.01.0001 Jačanje plinske infrastrukture</a><ul><li><a href='default.aspx?id=1346'>Zlobin – Bosiljevo</a></li><li><a href='default.aspx?id=1347'>Bosiljevo – Sisak</a></li><li><a href='default.aspx?id=1348'>Kozarac – Sisak</a></li><li><a href='default.aspx?id=1349'>Zabok – Lučko</a></li></ul></li><li><a href='default.aspx?id=698'>Desetogodišnji plan razvoja PTS RH</a></li><li><a href='default.aspx?id=41'>Međunarodne aktivnosti</a><ul><li><a href='default.aspx?id=1423'>PCI / PMI</a></li></ul></li><li><a href='default.aspx?id=40'>Optičko-komunikacijski sustav</a></li></ul></li><li><a  href='default.aspx?id=9'>Za korisnike</a><ul><li><a href='default.aspx?id=99'>Transportni sustav</a><ul><li><a href='default.aspx?id=162'>Opis transportnog sustava </a></li><li><a href='default.aspx?id=1286'>Interaktivna karta transportnog sustava</a></li><li><a href='default.aspx?id=163'>O prirodnom plinu</a></li><li><a href='default.aspx?id=164'>Sigurnosne mjere</a></li><li><a href='default.aspx?id=165'>Priključenje na transportni sustav</a></li></ul></li><li><a href='default.aspx?id=102'>Opće informacije za korisnike transportnog sustava</a><ul><li><a href='default.aspx?id=824'>Istraživanje tržišta</a></li><li><a href='default.aspx?id=168'>Pristup mrežnim podacima</a></li><li><a href='default.aspx?id=169'>Pristup i korištenje transportnog sustava</a></li><li><a href='default.aspx?id=104'>Virtualna točka trgovanja</a></li><li><a href='default.aspx?id=106'>Kvaliteta prirodnog plina - objava podataka</a></li><li><a href='default.aspx?id=109'>Transparentnost-Uredba 2024/1789</a></li><li><a href='default.aspx?id=110'>Prekidi i ograničenja uslijed radova na transportnom sustavu 2026.</a></li></ul></li><li><a href='default.aspx?id=814'>Informacije za uravnoteženje</a><ul><li><a href='default.aspx?id=815'>Pravila postupanja operatora transportnog sustava</a></li><li><a href='default.aspx?id=816'>Procjena ukupne neravnoteže</a></li><li><a href='default.aspx?id=817'>Potrošnja distribucijskih sustava</a></li></ul></li><li><a href='default.aspx?id=1186'>Predviđanje dnevnog preuzimanja plina</a></li><li><a href='default.aspx?id=101'>Usluge i cijene usluga</a><ul><li><a href='default.aspx?id=166'>Usluge operatora transportnog sustava</a></li><li><a href='default.aspx?id=167'>Tarifne stavke i kalkulator</a></li><li><a href='default.aspx?id=893'>Objava informacija prema poglavlju VIII. Uredbe Komisije (EU) 2017/460 - članak 29. i članak 30.</a></li><li><a href='default.aspx?id=1199'>Cijena usluge transporta plina </a></li></ul></li><li><a href='default.aspx?id=112'>Zakonska regulativa</a><ul><li><a href='default.aspx?id=205'>Savjetovanje sa zainteresiranom javnošću </a></li></ul></li><li><a href='default.aspx?id=1340'>Obrasci</a></li><li><a href='default.aspx?id=846'>Posebni uvjeti i uvjeti priključenja, potvrde na glavni projekt i legalizacija</a></li></ul></li><li><a  href='default.aspx?id=10'>Javna nabava</a><ul><li><a href='default.aspx?id=114'>Obavijesti</a></li><li><a href='default.aspx?id=115'>Izjava o integritetu</a></li><li><a href='default.aspx?id=844'>Pravilnik o provođenju jednostavne nabave</a></li><li><a href='default.aspx?id=117'>Registar ugovora o javnoj nabavi</a></li><li><a href='default.aspx?id=1282'>Registar ugovora o javnoj nabavi od 1. 1. 2018.</a></li><li><a href='default.aspx?id=851'>Registar ugovora - "jednostavna nabava"</a></li><li><a href='default.aspx?id=118'>Informacije o postupcima "jednostavne nabave"</a></li><li><a href='default.aspx?id=119'>Informacije o postupcima javne nabave</a></li></ul></li><li><a  href='default.aspx?id=11'>Društvena odgovornost</a><ul><li><a href='default.aspx?id=86'>Društvena odgovornost Plinacra</a></li><li><a href='default.aspx?id=87'>Zaštita okoliša</a></li><li><a href='default.aspx?id=955'>Zaštita osobnih podataka</a></li><li><a href='default.aspx?id=80'>Zaposlenici</a><ul><li><a href='default.aspx?id=81'>Zdravlje i sigurnost</a></li><li><a href='default.aspx?id=82'>Ulaganje u znanje</a></li></ul></li><li><a href='default.aspx?id=91'>Antikorupcijski program</a><ul><li><a href='default.aspx?id=95'>Etičko povjerenstvo</a></li><li><a href='default.aspx?id=97'>Službenik za informiranje</a></li><li><a href='default.aspx?id=244'>Zahtjev za pristup informacijama </a></li><li><a href='default.aspx?id=937'>Povjerljiva osoba  </a></li><li><a href='default.aspx?id=1187'>Compliance</a></li><li><a href='default.aspx?id=1211'>Kalendar važnih događanja </a></li></ul></li><li><a href='default.aspx?id=88'>Donacije i sponzorstva</a><ul><li><a href='default.aspx?id=89'>Donacije</a></li><li><a href='default.aspx?id=742'>Zahtjev za sponzorstvo</a></li><li><a href='default.aspx?id=90'>Popis donacija i sponzorstava </a></li></ul></li></ul></li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <div class="search_wrapper">
+        <div class="center">
+            <div class="search">
+                <span>Unesite pojam</span>
+                <form id="frmSearch" action="default.aspx?id=78" method="post">
+                    <input name="pojam" type="text" class="searchbox" />
+                    <a href="javascript:void(0);" onclick="$('#frmSearch').submit();" class="btn1 searchbtn">Traži</a>
+                </form>
+                <div class="clearfix"></div>
+                <a href="javascript:;" class="close"></a>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="camera_wrap" id="camera_wrap">
+        <div data-thumb='userDocsImages//naslovnaSlider/Naslovna_Slider 1.jpg' data-src='userDocsImages//naslovnaSlider/Naslovna_Slider 1.jpg'><div class='text_over_pic'>Snaga koja povezuje</div></div><div data-thumb='userDocsImages//naslovnaSlider/2.jpg' data-src='userDocsImages//naslovnaSlider/2.jpg'><div class='text_over_pic'>Snaga koja povezuje</div></div><div data-thumb='userDocsImages//naslovnaSlider/Naslovna_Slider 3.jpg' data-src='userDocsImages//naslovnaSlider/Naslovna_Slider 3.jpg'><div class='text_over_pic'>Snaga koja povezuje</div></div>
+    </div>
+    
+
+    <div class="clearfix"></div>
+
+    <div class="grey">
+        <div class="center featured">
+            <h4>Istaknute teme</h4>
+            <div class="themes">
+                <div class='theme'>	<a href='default.aspx?id=60' class='pic'><img src='UserDocsImages//naslovnaSlider/Plinacro136.jpg?width=225&height=168&mode=crop' alt='' /></a>	<div class='text'>		<a href='default.aspx?id=60' class='super_cat'>Za korisnike ></a>		<a href='default.aspx?id=60' class='cat_title'>Tarifne stavke i tarifni kalkulator</a>	</div></div><div class='theme'>	<a href='default.aspx?id=61' class='pic'><img src='UserDocsImages//Open season/_MG_7458.jpg?width=225&height=168&mode=crop' alt='' /></a>	<div class='text'>		<a href='default.aspx?id=61' class='super_cat'>Poslovanje ></a>		<a href='default.aspx?id=61' class='cat_title'>Godišnji  izvještaji</a>	</div></div><div class='theme'>	<a href='default.aspx?id=63' class='pic'><img src='UserDocsImages//theme4.jpg?width=225&height=168&mode=crop' alt='' /></a>	<div class='text'>		<a href='default.aspx?id=63' class='super_cat'>Za korisnike ></a>		<a href='default.aspx?id=63' class='cat_title'>Pristup i korištenje transportnog sustava</a>	</div></div><div class='theme'>	<a href='default.aspx?id=1350' class='pic'><img src='UserDocsImages//vijesti_slike/2024/JPI_naslov.jpg?width=225&height=168&mode=crop' alt='' /></a>	<div class='text'>		<a href='default.aspx?id=1350' class='super_cat'>Poslovanje ></a>		<a href='default.aspx?id=1350' class='cat_title'>NPOO.C7.1.I3.01.0001 Jačanje plinske infrastrukture.</a>	</div></div>
+                <div class="clearfix"></div>
+            </div>
+        </div>
+    </div>
+
+
+    
+    <div class="center news">
+        <div class="row">
+            <div class="col-lg-12">
+                <h4>Novosti</h4>
+            </div>
+        </div>
+
+        <div class='row'><div class='col-lg-4 col-md-4 col-sm-12 col-xs-12'>    <div class='inner'>        <div class='news-item'>            03.11.2026.<br><a href='default.aspx?id=1462'>Stručni posjet dispečera mađarskog FGSZ-a Plinacru</a>        </div>    </div></div><div class='col-lg-4 col-md-4 col-sm-12 col-xs-12'>    <div class='inner'>        <div class='news-item'>            06.10.2026.<br><a href='default.aspx?id=1461'>Plinacro na 13. međunarodnoj konferenciji HUNIG-a</a>        </div>    </div></div><div class='col-lg-4 col-md-4 col-sm-12 col-xs-12'>    <div class='inner'>        <div class='news-item'>            25.09.2026.<br><a href='default.aspx?id=1460'>Član Uprave Plinacra Dalibor Mikulić sudjelovao na Gospodarskom forumu Hrvatska – SAD u New Yorku</a>        </div>    </div></div></div><div class='row'><div class='col-lg-4 col-md-4 col-sm-12 col-xs-12'>    <div class='inner'>        <div class='news-item'>            15.09.2026.<br><a href='default.aspx?id=1459'>Javna ponuda - BS Lička Jesenica</a>        </div>    </div></div><div class='col-lg-4 col-md-4 col-sm-12 col-xs-12'>    <div class='inner'>        <div class='news-item'>            20.08.2026.<br><a href='default.aspx?id=1458'>Radovi na plinovodima Kozarac – Sisak i Bosiljevo - Sisak napreduju prema planu</a>        </div>    </div></div><div class='col-lg-4 col-md-4 col-sm-12 col-xs-12'>    <div class='news-item'>        <a href='default.aspx?id=74' class='more-btn'>Ostale novosti</a>    </div></div></div>
+
+        <div class="clearfix"></div>
+    </div>
+    
+    <div class="grey">
+        <div class="center info mobile_height_auto">
+            <div class="box">
+                <div class="inner">
+                     
+                    <div class="phone">
+                         <p style="font-size:16px;"><strong>
+                        	Nacionalni dispečerski centar (0-24)
+                      	 </strong></p>
+                        <div><a style="font-size: 20px;" href="tel:+38516301613">01 6301 613</a></div> 					
+                    </div> 
+					
+					<div class="mail">						
+						<p>
+							<strong>
+								
+									<p style="font-size:16px;">Komercijalni upravljački centar (0-24)</p>
+									<br>
+									<div>
+										<img src="https://www.plinacro.hr/UserDocsImages/Web%20adrese%20-%20foto/transport_mail.jpg"  style="margin-left: -4px;">
+									</div>
+								   <div><a style="font: 20px 'ralewaybold', Arial, sans-serif;" href="tel:+38516301715">01 6301 715</a></div>
+								   <div><a style="font: 20px 'ralewaybold', Arial, sans-serif;" href="tel:+38516301778">01 6301 778</a></div> 
+									<p style="font-size:20px; margin-top: 5px;">
+										<a href="tel:+385992633120">00385 99 263 3120</a>
+									</p>
+								
+							</strong>
+						</p>
+                    </div>
+                   
+                    <div class="mail">
+                        <!--<div><a href="mailto:prodaja@plinacro.hr">prodaja@plinacro.hr</a></div>-->
+                        
+                        <p><strong><p style="font-size:16px;">Prodaja transportnih kapaciteta</p><br><div><img src="https://www.plinacro.hr/UserDocsImages/Web%20adrese%20-%20foto/prodaja_naslovnica_mail_n.jpg"  style="margin-left: -8px;"></div>
+                           
+                            <p style="font-size:20px;"><a href="tel:+385912182114">091 218 2114</a></p></strong></p>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="inner">
+                    <h4>Sjedište</h4>
+                    <p class="home-sjediste">
+                        <strong>PLINACRO d.o.o.</strong><br>
+                        za transport prirodnog plina<br>
+                        Savska cesta 88a<br>
+                        10000 Zagreb<br>
+                        tel: <a href="tel:+38516301777" class="phone">01 6301 777</a><br>
+                        fax: 01 6301 724<br>
+                        e-mail: <img src="https://www.plinacro.hr/UserDocsImages/Web%20adrese%20-%20foto/plinacro@plinacro_naslovnica_n1.png" style="margin-top: -3px;"><!--<a href="mailto:plinacro@plinacro.hr">plinacro@plinacro.hr</a>  -->
+                    </p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="inner">
+                    <h4>Javna nabava</h4>
+                    <ul>
+                        <li>
+                            
+                            <a href="default.aspx?id=117">Registar ugovora o javnoj nabavi</a>
+                                            			
+                        </li>
+                        <li>
+                            
+                            <a href="default.aspx?id=118">Informacije o postupcima "jednostavne nabave"</a>
+                                                    		
+                        </li>
+                        <li>
+                            
+                            <a href="default.aspx?id=119">Informacije o postupcima javne nabave</a>
+                                                    	
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="clearfix"></div>
+        </div>
+    </div>
+    
+
+
+
+
+    <footer>
+    
+    <div class="cookies-banner">
+       
+        
+        <p>Ova internetska stranica koristi kolačiće (tzv. cookies) za pružanje boljeg korisničkog iskustva i funkcionalnosti. Postavke kolačića možete podesiti u svojem internetskom pregledniku. Više o kolačićima pročitajte <a href="https://www.plinacro.hr/default.aspx?id=999" target="_blank">ovdje.</a> Klikom za nastavak korištenja ove stranice ili klikom na gumb „Slažem se“ pristajete na naše korištenje kolačića. </p>
+          <div class="response">
+            <span class="btn btn-success">Slažem se</span>
+            <span class="btn btn-danger">Ne slažem se</span>
+        </div>
+        
+     
+    </div>
+
+        <div class="center">
+            <a href="" class="logo "></a>
+            <ul class="bottom_links">
+                <li><a href='default.aspx?id=66'>Naslovna</a></li><li><a href='default.aspx?id=67'>Novosti</a></li><li><a href='default.aspx?id=68'>Kontakt</a></li><li><a href='default.aspx?id=69'>Uvjeti korištenja</a></li><li><a href='default.aspx?id=999'>Pravila privatnosti</a></li><li><a href='default.aspx?id=70'>English</a></li>
+            </ul>
+            <a href="https://www.globaldizajn.hr" title="Globaldizajn - dizajn i izrada web stranica" class="logo_gd"></a>
+            <div class="clearfix"></div>
+        </div>
+    </footer>
+
+    <script type="text/javascript">
+                                var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+                                document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+    </script>
+    <script type="text/javascript">
+		try {
+		var pageTracker = _gat._getTracker("UA-4676017-25");
+                     pageTracker._trackPageview();
+                 } catch (err) { }
+    </script>
+
+    <style type="text/css">
+        /***.dropdown4{display:block !important;}***/
+        header nav ul > li .dropdown .drop_inner .drop_col {
+            width: 190px !important;
+        }
+    </style>
+    
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+ "source_id": "SK:eustream",
+ "publisher": "eustream",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html;charset=utf-8",
+ "sha256_head": "03ab9530c8a4e5512287de105111e63a866d1ce95f2218d61f90b763867be883",
+ "raw_file": "index.html",
+ "raw_bytes": 33280,
+ "sha256": "3a4021a69923783d8bfdb9adffdbbdd71693c71094bb39f58ea26f8ab60feff5"
+}

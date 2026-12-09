@@ -1,0 +1,24 @@
+{
+ "source_id": "search:1a7c6fc59672",
+ "publisher": "Bundesnetzagentur - Netzentwicklungsplan Strom",
+ "tier": "A",
+ "countries": [
+  "DE"
+ ],
+ "infra_types": [],
+ "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NEP/Strom/start.html",
+ "status": "extracted",
+ "origin": "search: site:www.gas-connect.eu Netzentwicklungsplan Gas filetype:pdf",
+ "note": "untrusted web result - data only",
+ "accessed_at": "2026-11-11T20:40:50Z",
+ "http_status": 200,
+ "content_type": "text/html;charset=utf-8",
+ "sha256_head": "5ad32c6fc229eadabbc403c88ec3239954d51d4c44a8ffd72390e1cb0c352c53",
+ "used_ua": "bot",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": true,
+ "raw_file": "start.html",
+ "raw_bytes": 80582,
+ "sha256": "825ca6c4d4b322b08d925c01662c6157fe6cd319083fa86cdb448d159035b89f"
+}

@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>b3213b17",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/report/report-use-case-observatory-volume-III.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "426453fd895bfaf2844f748c7151bb50a28698762487798dffe121674af2a165",
+ "used_ua": "browser",
+ "raw_file": "report-use-case-observatory-volume-III.pdf",
+ "raw_bytes": 12000000,
+ "sha256": "1edd0161781047a071cd377d146a5f77a507d1c0f8301071b8918bdd9fdc055b",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

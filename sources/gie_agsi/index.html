@@ -1,0 +1,248 @@
+
+<!doctype html>
+<html lang='en'>
+    <head>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-WB8P80CLLN"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-WB8P80CLLN');
+        </script>
+        <meta charset='utf-8'>
+        <meta name='viewport' content='width=device-width,initial-scale=1.0'>
+        <!--<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" rel="stylesheet" crossorigin="anonymous">
+        link href="https://unpkg.com/tabulator-tables@5.1.2/dist/css/tabulator.min.css" rel="stylesheet"-->
+        <title>Gas Infrastructure Europe - AGSI</title>
+            <link href="https://unpkg.com/tabulator-tables@5.1.2/dist/css/tabulator_simple.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="/build/app.be26d675.css">
+        <link rel="apple-touch-icon" sizes="180x180" href="/build/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/build/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/build/favicon-16x16.png">
+        <link rel="manifest" href="/build/site.webmanifest">
+        <link rel="mask-icon" href="/build/safari-pinned-tab.svg" color="#239cc6">
+        <meta name="msapplication-TileColor" content="#da532c">
+        <meta name="theme-color" content="#ffffff">
+    </head>
+    <body>
+        <main id="main" data-url="/api"   data-time="CET" class="container-fluid">
+            <div class="row">
+    <div class="col-12 col-lg-6">
+        <a href='/'><img src="/build/img/logo.png" alt="logo" class="logo"></a>
+    </div>
+    <div class="col-12 col-lg-6 text-right">
+        <div class="carousel">
+            <div>
+                <a href="https://elsa.gie.eu" target="_blank">
+                    <img src="/build/img/retina_ELSA.jpg" style="height: 90px;" alt="GIE ELSA" height="90">
+                </a>
+            </div>
+            <div>
+                <a href="https://www.gie.eu/transparency/databases/" target="_blank">
+                    <img src="/build/img/GIE_Databases_Leaderboard.png" style="width: 728px; height: 90px;" alt="GIE Databases banner" width="728" height="90">
+                </a>
+            </div>
+            <div>
+                <a href="https://www.gie.eu/publications/maps/" target="_blank">
+                    <img src="/build/img/GIE_Maps_Leaderboard.png" style="width: 728px; height: 90px;" alt="GIE Maps banner" width="728" height="90">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<nav class="row">
+    <div class="col-12 col-lg-8">
+
+        <div class="btn-group-sm website-btn">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" data-bs-auto-close="false">
+                AGSI Storage Inventory
+            </button>
+            <div class="dropdown-menu dropdown-menu-end dropdown-menu-lg-start">
+                <h6 class="dropdown-header" id="close_dropdown"><i class="fa-light fa-circle-xmark"></i> close</h6>
+                <div class="row">
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">data</li>
+                            <li><a class="dropdown-item selected" href="/">Storage Inventory status</a></li>
+                            <li><a class="dropdown-item " href="/data-overview/EU">Storage Historical Data</a></li>
+                            <li><a class="dropdown-item " href="/unavailability/EU">Storage Unavailability Data</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">operator info</li>
+                            <li><a class="dropdown-item " href="/capacity-forecast">Storage Capacity Forecast</a></li>
+                            <li><a class="dropdown-item " href="/transparency">Storage Transparency</a></li>
+                            <li><a class="dropdown-item " href="/tariffs">Storage Tariffs</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">contact</li>
+                            <li><a class="dropdown-item" href="/cdn-cgi/l/email-protection#5c282e3d322f2c3d2e39323f251c3b3539723929" target="_blank">Contact Us</a></li>
+                            <li><a class="dropdown-item " href="/subscribe">Subscribe to mailing list</a></li>
+                            <li><a class="dropdown-item" href="https://www.gie.eu/privacy-policy" target="_blank">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">charts</li>
+                            <li><a class="dropdown-item " href="/graphs/eu">Storage Historical Data / Graph</a></li>
+                            <li><a class="dropdown-item " href="/unavailability/gantt">Storage Unavailability / Timeline</a></li>
+                            <li><a class="dropdown-item " href="/data-visualisation/filling-levels/EU">Storage Filling Levels / EU</a></li>
+                            <li><a class="dropdown-item " href="/data-visualisation/filling-levels-region/EU">Storage Filling Levels / Region - Operator</a></li>
+                            <li><a class="dropdown-item " href="/data-visualisation/net-withdrawal/EU">Storage Net Withdrawal / EU</a></li>
+                            <li><a class="dropdown-item " href="/data-visualisation/net-withdrawal-region/EU">Storage Net Withdrawal / Region - Operator</a></li>
+                            <li><a class="dropdown-item " href="/available-contracted-capacities">Storage Contracted / Available</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">maps</li>
+                            <li><a class="dropdown-item " href="/data-visualisation/map">Storage Inventory</a></li>
+                            <li><a class="dropdown-item " href="/unavailability/map">Storage Unavailability</a></li>
+                            <li><a class="dropdown-item " href="/data-visualisation/filling-levels-wgv/map">Storage Filling Levels / WGV</a></li>
+                            <li><a class="dropdown-item " href="/data-visualisation/filling-levels-country/map">Storage Filling Levels / Country</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">about us</li>
+                            <li><a class="dropdown-item" href="https://www.gie.eu" target="_blank">Who is GIE</a></li>
+                            <li><a class="dropdown-item" href="https://www.gie.eu/privacy-policy" target="_blank">Terms of Use</a></li>
+                            <li><a class="dropdown-item " href="/disclaimer">Disclaimer</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">legend</li>
+                            <li><a class="dropdown-item " href="/data-definition">Storage Data Definitions</a></li>
+                            <li><a class="dropdown-item" href="#">Storage Data Legend</a></li>
+                            <li><a class="dropdown-item" href="#">Storage Data Publication</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">publication</li>
+                            <li><a class="dropdown-item " href="/data-usage">Data Usage - Rules & Source Referral</a></li>
+                            <li><a class="dropdown-item " href="/account">API Service</a></li>
+                            <li><a class="dropdown-item" href="#">Historical Data</a></li>
+                            <li><a class="dropdown-item" href="#">Mobile App</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-4">
+                        <ul>
+                            <li class="title">news</li>
+                            <li><a class="dropdown-item " href="/news">Storage / Data Announcements</a></li>
+                            <li><a class="dropdown-item" href="#">System Status</a></li>
+                            <li><a class="dropdown-item" href="#">Press Releases</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <a href="https://alsi.gie.eu" class="btn btn-secondary">ALSI LNG Inventory</a>
+            <a href="https://iip.gie.eu" class="btn btn-secondary">UMM Inside Information</a>
+            <a href="https://elsa.gie.eu" class="btn btn-secondary" target="_blank">ELSA</a>
+        </div>
+        <!--
+        <ul>
+            <li><a class="selected" href="/">Storage</a></li>
+            <li><a class="" href="/unavailability">Unavailability</a></li>
+            <li><a class="" href="/data-visualisation">Data Visualisation</a></li>
+            <li><a class="" href="/data-overview/eu">Historical Data</a></li>
+            <li><a class="" href="/capacity-forecast">Capacity Forecast</a></li>
+            <li><a class="" href="/news">News</a></li>
+            <li><a class="" href="/data-definition">Data Definition</a></li>
+            <li><a class="" href="/transparency">Transparency</a></li>
+            <li><a class="" href="/tariffs">Tariffs</a></li>
+        </ul>
+        -->
+    </div>
+    <div class="col-12 col-lg-4">
+        <ul class="float-right right">
+            <li>
+                <a class="" href="/subscribe">
+                    <i class="fas fa-envelope"></i> Subscribe
+                </a>
+            </li>
+            <li>
+                <a href="/account">
+                    <i class="fa-thin fa-arrow-down-from-dotted-line"></i> API
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>
+            <div class="header row">
+                <!--
+                <div class="col-lg-4 col-xs-12">
+                <span class="btn-group-sm website-btn">
+                    <span class="btn btn-primary">AGSI Storage Inventory</span>
+                    <a href="https://alsi.gie.eu" class="btn btn-secondary">ALSI LNG Inventory</a>
+                    <a href="https://iip.gie.eu" class="btn btn-secondary">UMM Inside Information</a>
+                </span>
+                </div>
+                -->
+                <div class="col-lg-12 col-xs-12 title">
+                    <div class="float-end system-status">
+                        system status
+                        <span class="circle ok"></span>
+                        ok
+                    </div>
+                    REMIT Storage Data                </div>
+            </div>
+
+                            <div class="subheader">
+                    <span class="announcement" id="sa_slide"></span>
+                    <span class="announcement">> <a href="/news">Read more news here</a></span>
+                </div>
+                                </main>
+
+        <footer class="no-sticky">
+            <ul>
+                <li class="right hide-xs"><a href="http://jaic.be" target="_blank"><small>Powered by JAIC</small></a></li>
+                <li class="hide-xs">&copy; GIE AISBL 2026</li>
+                <li><a href="/disclaimer">Disclaimer</a></li>
+                <li><a href="https://www.gie.eu/privacy-policy" target="_blank">Privacy policy</a></li>
+                <li><a href="/cdn-cgi/l/email-protection#532721323d20233221363d302a13343a367d3626" target="_blank">Contact</a></li>
+                <li class="show-xs">
+                    <a href="http://jaic.be" target="_blank" style="float: right"><small>Powered by JAIC</small></a>
+                    &copy; GIE AISBL 2026
+                </li>
+            </ul>
+        </footer>
+
+        <div id="tooltip-screen" style="display: none;"></div>
+
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://kit.fontawesome.com/3d888677a5.js" crossorigin="anonymous"></script>
+        <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+                <script src="/build/runtime.07d44f3d.js"></script><script src="/build/967.c330ff0e.js"></script><script src="/build/app.f628882b.js"></script>
+            <script type="text/javascript" src="https://oss.sheetjs.com/sheetjs/xlsx.full.min.js"></script>
+    <script type="text/javascript" src="https://unpkg.com/tabulator-tables@5.1.2/dist/js/tabulator.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            $('.dropdown-toggle').hover(function(){
+                $(this).dropdown('show');
+            });
+            $('body').on('click', '#close_dropdown', function() {
+                $('.dropdown-toggle').dropdown('hide');
+            }).on('mouseleave', '.dropdown-menu.show', function () {
+                $(this).dropdown('hide');
+            });
+        })
+    </script>
+        <!-- Start cookieyes banner
+        <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/b061965cc4523897adca7618/script.js"></script>
+        End cookieyes banner -->
+    </body>
+</html>

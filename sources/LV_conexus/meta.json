@@ -1,0 +1,25 @@
+{
+ "source_id": "LV:conexus",
+ "publisher": "Conexus",
+ "tier": "A",
+ "countries": [
+  "LV"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.conexus.lv",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:22Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "768881361e64501decd239b89ebe15b99bb7283c332da24483afceaad84daf70",
+ "raw_file": "index.html",
+ "raw_bytes": 127052,
+ "sha256": "1ca7c0184e1c89fd2539c246faa2040d3992b2a9e66bc39d7557fe377b32ca72"
+}

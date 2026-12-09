@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>f9553f84",
+ "publisher": "OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2021-2030 (234 kB)",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2021_2030.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:48:00Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "70a40981e6377e3b9ce548282ecc6945be81364d239dab5927b89d5d5eba093d",
+ "used_ua": "browser",
+ "raw_file": "eus_odpoved_urso_tyndp_2021_2030.pdf",
+ "raw_bytes": 239591,
+ "sha256": "8690e60e1331d005285bac2484df5e9c1d1c131f97122b0cb2e1eb47d866a420",
+ "pub_date": "2021-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

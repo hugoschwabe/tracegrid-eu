@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>2511068d",
+ "publisher": "âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy 2025-2034",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/rozvojove-plany/ntyndp25-34_cz_241206schvalen.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:12Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "97b1d6d1687e1f097c4f78bb78e8f91e97a52f8b70aaecbdd9883552c365e2d6",
+ "used_ua": "browser",
+ "raw_file": "ntyndp25-34_cz_241206schvalen.pdf",
+ "raw_bytes": 2176776,
+ "sha256": "9f8fb0b49a22c3c53acecd7ef6fbdbb5ce07daf94bee9b32843152610f10070f",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>cf6bf129",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/report/Report%20on%20licence%20usage%20on%20the%20data.europa.eu%20portal.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:03Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "618c2214a44828476c7c7c537f15658d39a074b94a0ce2a04f50dbe7b3f02cbd",
+ "used_ua": "browser",
+ "raw_file": "Report_20on_20licence_20usage_20on_20the_20data.europa.eu_20",
+ "raw_bytes": 951204,
+ "sha256": "8b62051fe0bccce8aea3969514165ecc7cf41eed149bfe9d7f34e24ae58b1756",
+ "pub_date": "2025-01-14",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

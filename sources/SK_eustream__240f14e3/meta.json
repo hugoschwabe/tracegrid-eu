@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>240f14e3",
+ "publisher": "OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2023 - 2032 (319 kB)",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2023_2032.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:47:56Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "453a3b7733c123ba79d7ee250c7a2587b3cbe52a26c2a061e11733f30ef5da5a",
+ "used_ua": "browser",
+ "raw_file": "eus_odpoved_urso_tyndp_2023_2032.pdf",
+ "raw_bytes": 338437,
+ "sha256": "2f378b22cade33768f006004e868db496b8e7855f92193928d9c56e661c59684",
+ "pub_date": "2023-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

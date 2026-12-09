@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>7ce63be6",
+ "publisher": "âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2023 - 2032",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/rozvojove-plany/ntyndp23-32_cz_221229schvalen.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:08Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "9db3237f67792ab0d13392d26a88a8a6351ae243c9277b476845f69ac945520e",
+ "used_ua": "browser",
+ "raw_file": "ntyndp23-32_cz_221229schvalen.pdf",
+ "raw_bytes": 2124616,
+ "sha256": "d202b8805fa94f01e0f6e4f8284107997d88de765c6c6aa431fc4b0fae328115",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

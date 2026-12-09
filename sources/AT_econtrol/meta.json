@@ -1,0 +1,25 @@
+{
+ "source_id": "AT:econtrol",
+ "publisher": "E-Control",
+ "tier": "A",
+ "countries": [
+  "AT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.e-control.at",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:19Z",
+ "http_status": 200,
+ "content_type": "text/html;charset=UTF-8",
+ "sha256_head": "05724b6cc595eb027f09fb546293800fca733c880ba1dbe9c32d10b6a7e0a1c4",
+ "raw_file": "index.html",
+ "raw_bytes": 412512,
+ "sha256": "8b7ede9aff015b67f052fc9f9831f536927e8974756804144d8fc0d8d87bd48b"
+}

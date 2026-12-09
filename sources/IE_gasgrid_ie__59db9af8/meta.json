@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>59db9af8",
+ "publisher": "Instruction and Rationale A111  Download",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2026-10/Instruction-and-Rationale-A111.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:18Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "db97e8616115e37dfa2bb5f23b71070352a18093d7af7b74aae147b6b7cae2f7",
+ "used_ua": "browser",
+ "raw_file": "Instruction-and-Rationale-A111.pdf",
+ "raw_bytes": 697773,
+ "sha256": "f25fd8864854be072d29be46b6b22003e694bb65098b8ceb5be9cdb5febd4bfd",
+ "pub_date": "2026-10-14",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

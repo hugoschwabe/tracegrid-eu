@@ -1,0 +1,31 @@
+{
+ "source_id": "ES:cnmc>1c740edc",
+ "publisher": "Plan EstratÃ©gico 2014",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/PlanEstrategico_28052014%5B3%5D.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "ES:cnmc",
+ "accessed_at": "2026-11-11T19:47:11Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "16c996d3ec54d4029c93e56e9caa4c18dd9556802c5b2cc19943760907fd2989",
+ "used_ua": "browser",
+ "raw_file": "PlanEstrategico_28052014_5B3_5D.pdf",
+ "raw_bytes": 363293,
+ "sha256": "7374d41f5ccf58a91198f0d3ae018158c0d10ca5df993c8cd1f33896e97733e2",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

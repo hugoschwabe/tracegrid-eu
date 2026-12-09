@@ -1,0 +1,37 @@
+# --- OS / Python junk ---
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# --- secrets (never commit) ---
+research/.secrets
+
+# --- pipeline state & generated outputs (company deliverables, stay local) ---
+# (dir/* + .gitkeep negation so the empty dirs still ship with the repo)
+work/*
+!work/.gitkeep
+topologies/*
+!topologies/.gitkeep
+reports/*
+!reports/.gitkeep
+prove/*
+!prove/.gitkeep
+scratchpad/
+research/*.db
+research/logs/
+
+# generated artifacts in the project root
+/map_*.html
+/NEW_*.XML
+/EU_BASE_11/
+/EU_H2_CS_2050/
+
+# --- internal company documents, not for the public repo ---
+/aufgabenstellung.md
+/aufgabenstellung_response.md
+/spec.md
+/research_pipeline_plan.md
+
+# --- third-party thesis corpus: copyrighted + >100 MB files, stays local ---
+/sources/Abschlussarbeiten/

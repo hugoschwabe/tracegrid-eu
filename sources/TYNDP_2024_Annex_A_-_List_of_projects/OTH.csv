@@ -1,0 +1,44 @@
+,,,,,,,,,
+,,,,,,,,,
+,OTH,,,,,,,,
+,Code,Project Name,,Promoter,Maturity Status,Subcategory,Section Name,Technical Parameters,Sourcing Country
+,OTH-F-1254,CS Elten,,Open Grid Europe GmbH and Thyssengas GmbH,FID,Dedicated projects to reduce methane emission in existing infrastructure;,Compressor Station,11 MW compressor station,Norway; 
+,OTH-A-743,Impulse 2025,,Teréga,Advanced,Projects enabling gas- electricity integration;,Impulse - Operational phase,Building and connecting a facility to demonstrate the operational and industrial feasibility of such projects,
+,OTH-A-743,Impulse 2025,,Teréga,Advanced,Projects enabling gas- electricity integration;,Impulse - Pilot Phase,"Building an optimization and modelling tool relying on different technologies (P2G, P2H) and designs",
+,OTH-A-841,PALOS DE LA FRONTERA I AMMONIA,,IBERDROLA CLIENTES SAU,Advanced,"Projects enabling the production, reception, injection, transportation or end-use supply of hydrogen;",PALOS DE LA FRONTERA I AMMONIA,The project will have the possibility to produce up to 300 tonnes per day of green ammonia,
+,OTH-A-1040,H2ELEKTRA AMMONIA,,IBERDROLA CLIENTES SAU,Advanced,"Projects enabling the production, reception, injection, transportation or end-use supply of hydrogen;",H2ELEKTRA AMMONIA,The project will have the possibility to produce up to 300 tonnes per day of green ammonia.,
+,OTH-A-1242,Modernisation of compressor units,,NAFTA a.s. (joint stock company),Advanced,Projects enabling gas- electricity integration;,Modernisation of compressor units,"new 2x5MW electric compressor units, Voltage = 6kV, compressor power 2x5MW connected to existing gas storage infrastructure",
+,SYN-N-305,PEGASUS,,S.G.I. SpA,Less-Advanced,,PEGASUS,"The project foresees:
+- High voltage interconnection with the electricity grid for renewable energy supply to water electrolysis process
+- renewable energy consumptions 42 GWh/y
+- Interconnection with existing biogas plant for CO2 withdrawal, available from biomethane upgrading unit, 4000 ton/y
+- Electrolyzer for hydrogen production, nominal power 23 MW with an efficiency of 69%
+- Hydrogen storage 2,4 ton/157 scm
+- Methanation reactor, nominal power 4,5 MW with an efficiency of 76%
+
+- Capacity increment (production of syntethic renewable methane):
+ 21 GWh/y - 2 milion scm/y
+- Capacity increment (hydrogen directly injected to the grid)
+0,74 GWh/y - 70000 scm/y",biomethane
+,OTH-N-322,North Sea Wind Power Hub,,Energinet / TenneT / N.V. Nederlandse Gasunie,Less-Advanced,"Projects enabling the production, reception, injection, transportation or end-use supply of hydrogen;",,,
+,CO2-N-456,SAVA aquifer CO2 transmission claster,,PLINACRO Ltd.,Less-Advanced,,Kutina-Ivanic Grad,Conversion of Kutina-Ivanic Grad old NG DN300 pipeline to CO2 transmission pipeline. Transmission capacity up to 180000 m3/h. It will connect current petrochemical plant with CO2 storage site in Ivanic Grad. Pipeline length 45 km.,
+,CO2-N-456,SAVA aquifer CO2 transmission claster,,PLINACRO Ltd.,Less-Advanced,,Zagreb-Ivanic Grad and Kutina-Dobrovac cluster,Conversion of Zagreb-Ivanic Grad and Kutina-Dobrovac old NG pipelines to CO2 transmission pipeline. Transmission capacity up to 100000 m3/h. It will connect current major electricity production and industrial sites to CO2 storage site in Ivanic Grad and other potential CO2 storage sites Sava aquifer area (aquifer and depleted oil and gas fields). Pipelines length 60 km.,
+,CO2-N-551,DRAVA aquifer CO2 transmission claster,,PLINACRO Ltd.,Less-Advanced,,NG to CO2 pipeline conversion Drava cluster,Conversion of several NG pipelines to CO2 transmission pipelines. Transmission capacity up to 180000 m3/h,
+,CO2-N-554,OSIJEK aquifer CO2 transmission claster,,PLINACRO Ltd.,Less-Advanced,,NG to CO2 pipeline conversion Drava cluster,Conversion of several NG pipelines to CO2 transmission pipelines. Transmission capacity up to 40000 m3/h,
+,OTH-N-778,Gas transmission methane emission reduction project,,PLINACRO Ltd.,Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,Electrohydraulic actuators,Replacement of >340 natural gas driven actuators with electrohydraulic actuators,
+,OTH-N-778,Gas transmission methane emission reduction project,,PLINACRO Ltd.,Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,Gas pump/compresor,Procurement of gas pumping/compressor equipment to avoid gas venting or flaring,
+,OTH-N-778,Gas transmission methane emission reduction project,,PLINACRO Ltd.,Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,Hot taping equipement,"Procurement of hot taping equipment with the aim of local repair or gas pipeline modification (e.g. replacing a valve, manufacturing a T-piece, etc.) without gas venting.",
+,OTH-N-778,Gas transmission methane emission reduction project,,PLINACRO Ltd.,Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,Optimisation of gas preheating,"Optimisation of gas preheating by implementing more efficient boiler rooms, removal of boiler rooms and use of electric pilot heaters or similar.",
+,OTH-N-778,Gas transmission methane emission reduction project,,PLINACRO Ltd.,Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,Plexor system,Reduction of methane emission during testing of the line-break safety device by implementation of PLEXOR system,
+,OTH-N-778,Gas transmission methane emission reduction project,,PLINACRO Ltd.,Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,Precise measurement of gas emission,Procurement of equipment for precise measurement of the amount of gas emission („DISTRAN Ultrasound“ or possibly a camera with appropriate filters),
+,OTH-N-778,Gas transmission methane emission reduction project,,PLINACRO Ltd.,Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,Route monitoring drones,Procurement of gas leakage equipped route monitoring drones.,
+,OTH-N-878,GREEN MEIGA METHANOL,,IBERDROLA CLIENTES SAU,Less-Advanced,"Projects enabling the production, reception, injection, transportation or end-use supply of hydrogen;",,,
+,OTH-N-920,Measures for the reduction of methane emissions,,"eustream, a.s.",Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,Basic variant,Reduction of methane emissions (other pollutants),
+,OTH-N-984,Pycasso ,,Teréga,Less-Advanced,The conversion of natural gas network for CO2 transport or storage;,East Axis,"1,5 Mt/y ; 160km",CO2
+,OTH-N-984,Pycasso ,,Teréga,Less-Advanced,The conversion of natural gas network for CO2 transport or storage;,FR-SP link,Irun-Bilbao area,CO2
+,OTH-N-984,Pycasso ,,Teréga,Less-Advanced,The conversion of natural gas network for CO2 transport or storage;,North Axis,2 Mt/y ; 140 km,CO2
+,OTH-N-984,Pycasso ,,Teréga,Less-Advanced,The conversion of natural gas network for CO2 transport or storage;,Storage,from 1 to 5Mt/y,CO2
+,OTH-N-984,Pycasso ,,Teréga,Less-Advanced,The conversion of natural gas network for CO2 transport or storage;,West Axis + terminals,2 Mt/y ; 90 km,CO2
+,CO2-N-1157,Italian CO2 Network,,Snam S.p.A. and affiliates,Less-Advanced,,CO2 Grid,The project regards the installation of 413 km of network for the transport of CO2 and the construction of a dedicated compressor station,CO2
+,OTH-N-1201,Reduction of transmission system methane emissions,,Plinovodi d.o.o.,Less-Advanced,Dedicated projects to reduce methane emission in existing infrastructure;,,,
+,OTH-A-1269,Belgian CO2 Transmission Facilities,,Fluxys Belgium,Advanced,The conversion of natural gas network for CO2 transport or storage;,,,

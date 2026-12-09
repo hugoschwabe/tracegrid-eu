@@ -1,0 +1,25 @@
+{
+ "source_id": "FI:gasgrid",
+ "publisher": "Gasgrid Finland",
+ "tier": "A",
+ "countries": [
+  "FI"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasgrid.fi",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:20Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "8e35d3fa10fafb9807a356f2d4b0f9cd20cfee8beab7aea695678da969781890",
+ "raw_file": "index.html",
+ "raw_bytes": 456266,
+ "sha256": "efb3d4137236c7d5ec828fc5f164729d1d26e2609ae3eb69ebe2ca1edd32f99d"
+}

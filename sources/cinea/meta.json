@@ -1,0 +1,28 @@
+{
+ "source_id": "cinea",
+ "publisher": "CINEA (CEF/PCI projects)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "h2proj",
+  "new_repurposed"
+ ],
+ "url": "https://cinea.ec.europa.eu/en",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T19:25:06Z",
+ "http_status": 200,
+ "rejection_reason": "HTTP 429",
+ "pub_date": "2026-07-06",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "1f33584ecb2f6f3e97660023138d22f612e6a10af06af4c3992865d9678fb5ae",
+ "used_ua": "browser",
+ "raw_file": "en",
+ "raw_bytes": 132426,
+ "sha256": "143d2101eb8ec3cc5f5c53c470209cd877e22325167c7bf8a01baf232615ee28"
+}

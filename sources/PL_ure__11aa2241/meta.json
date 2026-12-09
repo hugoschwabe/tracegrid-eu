@@ -1,0 +1,31 @@
+{
+ "source_id": "PL:ure>11aa2241",
+ "publisher": "ZaÅÄcznik 3. Wzorzec - ModuÅ raportu z wykonania planu inwestycyjnego - sprawozdanie            xlsx, 339.5 KB, 31.07.2024",
+ "tier": "A",
+ "countries": [
+  "PL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ure.gov.pl/download/9/14815/Zal3WzorzecModulraportzwykonaniaplanuinwestycyjnegoee-sprawozdanie.xlsx",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "PL:ure",
+ "accessed_at": "2026-11-11T19:47:25Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "sha256_head": "50a25301914f328a446362010e2e059f10967ac49227fa214bc38d51abd694bd",
+ "used_ua": "browser",
+ "raw_file": "Zal3WzorzecModulraportzwykonaniaplanuinwestycyjnegoee-sprawo",
+ "raw_bytes": 347648,
+ "sha256": "ab8632feadb549fb8645285bceeae637c743411b80906c70b0eb6a6abb0788d3",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

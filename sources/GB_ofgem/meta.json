@@ -1,0 +1,25 @@
+{
+ "source_id": "GB:ofgem",
+ "publisher": "Ofgem",
+ "tier": "A",
+ "countries": [
+  "GB"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ofgem.gov.uk",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:21Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "873c46a09df4303f17ae043201a494556a00037e9a607f3d6ebb66706203f17b",
+ "raw_file": "index.html",
+ "raw_bytes": 225310,
+ "sha256": "776d6ada0c055ed099ac84463c94c41e48f384fc1252616e45f9db76d926485f"
+}

@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>ec7a4d5a",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/report/report-country-profiles-and-clusters_0.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "2f635905b89e9ef1102b71b289f2c723d82dc1c26c1f929ef8eb682fa086c39c",
+ "used_ua": "browser",
+ "raw_file": "report-country-profiles-and-clusters_0.pdf",
+ "raw_bytes": 3266730,
+ "sha256": "5abf0d75903cadbc1287e9062bf93f370cc747493e888ab56ecddcc10e749b97",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

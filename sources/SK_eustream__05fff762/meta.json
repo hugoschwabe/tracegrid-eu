@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>05fff762",
+ "publisher": "OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2020 – 2029 (117 kB))",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2020_2029.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:47:55Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "45a678ea557b172a69b98da1d3640c7949c15430860683a273222266d70bfb96",
+ "used_ua": "browser",
+ "raw_file": "eus_odpoved_urso_tyndp_2020_2029.pdf",
+ "raw_bytes": 119506,
+ "sha256": "98f0fd03d36e923de3aec5d169405354608f956eda27807fe87ccddc35f12b32",
+ "pub_date": "2020-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

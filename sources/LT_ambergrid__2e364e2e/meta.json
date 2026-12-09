@@ -1,0 +1,31 @@
+{
+ "source_id": "LT:ambergrid>2e364e2e",
+ "publisher": "2022 07 18 apsaugos zonÅ³ planas",
+ "tier": "A",
+ "countries": [
+  "LT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ambergrid.lt/data/public/uploads/2023/07/em-2022-07-18-isakymas-nr.-1-227_akmenes-r.-sav..pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "LT:ambergrid",
+ "accessed_at": "2026-11-11T19:47:30Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "039b7b3c64d350ca3040b715b1b3996d7878b63b99ef50e05ee5713441b90a49",
+ "used_ua": "browser",
+ "raw_file": "em-2022-07-18-isakymas-nr.-1-227_akmenes-r.-sav..pdf",
+ "raw_bytes": 12000000,
+ "sha256": "c69fa55b3936899bda4d1ce077cee23fdf98739ce2e0c7d2c9bec60af5add212",
+ "pub_date": "2023-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

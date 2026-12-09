@@ -1,0 +1,25 @@
+{
+ "source_id": "FR:cre",
+ "publisher": "Commission de regulation de l energie (CRE)",
+ "tier": "A",
+ "countries": [
+  "FR"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cre.fr",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:19Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "1ea07e0b05937265551357e1a1c6224a0a04fda1257a1e534d3fe4084422cc77",
+ "raw_file": "index.html",
+ "raw_bytes": 87026,
+ "sha256": "d311457f117ab32c087dab45e33e4c545378e15b4b6490a84110addbb932416e"
+}

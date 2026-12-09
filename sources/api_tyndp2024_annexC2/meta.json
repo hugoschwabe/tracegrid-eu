@@ -1,0 +1,25 @@
+{
+ "source_id": "api:tyndp2024_annexC2",
+ "publisher": "ENTSOG TYNDP 2024 Annex C2 (H2 capacities)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "h2proj",
+  "route"
+ ],
+ "url": "https://www.entsog.eu/sites/default/files/2026-03/TYNDP%202024_Annex%20C2_Hydrogen%20Infrastructure%20Capacities.xlsx",
+ "status": "extracted",
+ "origin": "api",
+ "accessed_at": "2026-11-11T20:56:37Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "raw_file": "TYNDP_202024_Annex_20C2_Hydrogen_20Infrastructure_20Capacities.xlsx",
+ "raw_bytes": 381095,
+ "sha256": "31d4659526492b12c4e149ebf2df4843d8b779f7929109346df25c54f626036f",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": false,
+ "date_scope": "latest"
+}

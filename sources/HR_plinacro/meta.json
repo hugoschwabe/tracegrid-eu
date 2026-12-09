@@ -1,0 +1,25 @@
+{
+ "source_id": "HR:plinacro",
+ "publisher": "Plinacro",
+ "tier": "A",
+ "countries": [
+  "HR"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.plinacro.hr",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:21Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "94066f737cbbb0c1c7c7e870bd1d6a18d8bad4774f2cf82b31d69a3907df7499",
+ "raw_file": "index.html",
+ "raw_bytes": 33985,
+ "sha256": "94066f737cbbb0c1c7c7e870bd1d6a18d8bad4774f2cf82b31d69a3907df7499"
+}

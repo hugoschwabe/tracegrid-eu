@@ -1,0 +1,25 @@
+{
+ "source_id": "NL:gasunie",
+ "publisher": "Gasunie / DGO",
+ "tier": "A",
+ "countries": [
+  "NL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasunie.nl",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:23Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "dd1dc0267b6d825508a5ec6aa6a64b7d8f426375845f7e67cbcadb41d40bb32e",
+ "raw_file": "index.html",
+ "raw_bytes": 147029,
+ "sha256": "ada21564d3de5d63824dd57b663d0962a015e5e749ee38b820d6f9e937ecd0a6"
+}

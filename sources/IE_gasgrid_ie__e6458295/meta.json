@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>e6458295",
+ "publisher": "Regulation of Lobbying Act Policy",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2025-07/PD-4-Regulation-of-Lobbying-Act-Policy.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:20Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "b8ca6aefde59511503949e8b7d66578567168f7bcabc7bf20a7bf6c93f2901b1",
+ "used_ua": "browser",
+ "raw_file": "PD-4-Regulation-of-Lobbying-Act-Policy.pdf",
+ "raw_bytes": 398859,
+ "sha256": "dac2e558f4573a94494bcb6d2ee68ee128df84c804ab8f7112355a4bf053d16b",
+ "pub_date": "2025-07-24",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

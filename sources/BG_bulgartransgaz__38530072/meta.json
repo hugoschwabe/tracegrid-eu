@@ -1,0 +1,31 @@
+{
+ "source_id": "BG:bulgartransgaz>38530072",
+ "publisher": "ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° \"ÐÑÐ»Ð³Ð°Ñ",
+ "tier": "A",
+ "countries": [
+  "BG"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2026/yearly_planned_maintenances_BTG_2026_20260521.xls",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "BG:bulgartransgaz",
+ "accessed_at": "2026-11-11T19:47:02Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "used_ua": "browser",
+ "raw_file": "yearly_planned_maintenances_BTG_2026_20260521.xls",
+ "raw_bytes": 0,
+ "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

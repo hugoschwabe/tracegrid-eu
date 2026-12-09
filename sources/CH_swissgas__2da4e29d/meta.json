@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>2da4e29d",
+ "publisher": "Erdgaseigenschaften 2025",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/SVGW_Merkblatt_Gasjahr_2025_DE.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "1dc8b72dfc808975448230e366d164cb2da463df4733c3f51a446359a3fcbc0e",
+ "used_ua": "browser",
+ "raw_file": "SVGW_Merkblatt_Gasjahr_2025_DE.pdf",
+ "raw_bytes": 311275,
+ "sha256": "6d83d103db9a738d0880181424a203f9596a44e99093691c222d020c57cc333f",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

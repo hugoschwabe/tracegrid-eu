@@ -1,0 +1,25 @@
+{
+ "source_id": "FR:grtgaz",
+ "publisher": "GRTgaz",
+ "tier": "A",
+ "countries": [
+  "FR"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.grtgaz.com",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:20Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "b0017a035198d33634690d174c4f555eeb46fef169c6205e346037f828d86c04",
+ "raw_file": "index.html",
+ "raw_bytes": 167607,
+ "sha256": "76894c80350b3a463c5293be675c11813ed69353199c09421b5f5f53cf2a2614"
+}

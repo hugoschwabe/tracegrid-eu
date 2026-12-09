@@ -1,0 +1,25 @@
+{
+ "source_id": "IT:arera",
+ "publisher": "ARERA",
+ "tier": "A",
+ "countries": [
+  "IT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.arera.it",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:24Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "d2a05e6d15e2a1c1ebfdf642e06fc3572bc323a1c6a589f436fdb9026d111ae4",
+ "raw_file": "index.html",
+ "raw_bytes": 463441,
+ "sha256": "fa42b73744f6c6c13e542e2797d2357033b3683990bb4ffcdbb55d761aab03bf"
+}

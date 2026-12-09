@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>a94baad0",
+ "publisher": "2015     PDF",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/edp_landscaping_insight_report_n1_-_final_0.pdf?q=sites/default/files/edp_landscaping_insight_report_n1_-_final.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:02Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "d747e08e7dd59716908e1a65c3cc0f96f8eee41b9f21cdc81ff90ee9d28daa7f",
+ "used_ua": "browser",
+ "raw_file": "edp_landscaping_insight_report_n1_-_final_0.pdf",
+ "raw_bytes": 2332129,
+ "sha256": "ead8bd8750418397f63ed5d7cc1894ce16fc4e144c5ef27ecd861c546f8602e9",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>cc494e8e",
+ "publisher": "âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy 2026–2035",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/cz/projekty/rozvojove-plany/ntyndp26-35_cz_251031schvalen.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:13Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "d053c37658d772ce9e866aac160eb480fe896a6867dabb3ee4ae7c144777a0be",
+ "used_ua": "browser",
+ "raw_file": "ntyndp26-35_cz_251031schvalen.pdf",
+ "raw_bytes": 2281356,
+ "sha256": "e62307c57109435077ba6e12623137398ff1df25e879c93e9c682e88b237f69e",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

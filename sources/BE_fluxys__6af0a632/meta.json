@@ -1,0 +1,31 @@
+{
+ "source_id": "BE:fluxys>6af0a632",
+ "publisher": "Fluxys",
+ "tier": "A",
+ "countries": [
+  "BE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-belgium/corporate/finance/annualfinancialreport/en/2024_annualreport_fluxysbelgium_en2.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "BE:fluxys",
+ "accessed_at": "2026-11-11T19:47:07Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "753d01e2c664dc9652e421c318a01038abfb8db894739f852b562e33a19c528e",
+ "used_ua": "browser",
+ "raw_file": "2024_annualreport_fluxysbelgium_en2.pdf",
+ "raw_bytes": 7610384,
+ "sha256": "9a18c137b9f967121db330e2149654c609b3b58eda8314274fd92be6c2a8e2df",
+ "pub_date": "2024-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

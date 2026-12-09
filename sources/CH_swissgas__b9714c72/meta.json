@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>b9714c72",
+ "publisher": "ErlÃ¤uterungen zu Screening-Erdgasleitungen",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Sicherheit/Screening-Erdgasleitungen-Erl%C3%A4uterungen.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "d8986cc42f4a49f6130acbe9de2c923b4e64495c60cfd1883ee9804265a60273",
+ "used_ua": "browser",
+ "raw_file": "Screening-Erdgasleitungen-Erl_C3_A4uterungen.pdf",
+ "raw_bytes": 251905,
+ "sha256": "b7b5304aa8651588f3f259bc82ffb663ea356325c733d91feceb18d9afc89441",
+ "pub_date": "2015-01-29",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

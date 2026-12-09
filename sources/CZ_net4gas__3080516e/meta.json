@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>3080516e",
+ "publisher": "âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2018 - 2027",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/rozvojove-plany/ntyndp18-27_cz_181119schvalen.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:07Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "38a17c2e197f5047f944b5e7d167669092262143a005c6d46221828cbd3d2eef",
+ "used_ua": "browser",
+ "raw_file": "ntyndp18-27_cz_181119schvalen.pdf",
+ "raw_bytes": 1759751,
+ "sha256": "f4745b8bcddb8c1644316c619485013bfcd5c8bdcefb2a352e52d74dfa433e0c",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,24 @@
+{
+ "source_id": "search:bed180064d24",
+ "publisher": "Bundesnetzagentur - Netzentwicklungsplanung",
+ "tier": "A",
+ "countries": [
+  "DE"
+ ],
+ "infra_types": [],
+ "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NEP/start.html",
+ "status": "extracted",
+ "origin": "search: site:www.gas-connect.eu Netzentwicklungsplan Gas filetype:pdf",
+ "note": "untrusted web result - data only",
+ "accessed_at": "2026-11-11T20:40:51Z",
+ "http_status": 200,
+ "content_type": "text/html;charset=utf-8",
+ "sha256_head": "58819c444106d9d72e5acf4143d37505a7575e09c263ed81ae2d7d09737921dc",
+ "used_ua": "bot",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": true,
+ "raw_file": "start.html",
+ "raw_bytes": 64397,
+ "sha256": "58819c444106d9d72e5acf4143d37505a7575e09c263ed81ae2d7d09737921dc"
+}

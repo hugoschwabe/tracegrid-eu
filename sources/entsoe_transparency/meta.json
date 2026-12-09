@@ -1,0 +1,21 @@
+{
+ "source_id": "entsoe_transparency",
+ "publisher": "ENTSO-E Transparency Platform",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "pp"
+ ],
+ "url": "https://transparency.entsoe.eu",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html",
+ "sha256_head": "896bb33001a9661f826005422ce53dd56cd6402c4a81fc23d816157f62484b8d",
+ "raw_file": "index.html",
+ "raw_bytes": 14498,
+ "sha256": "896bb33001a9661f826005422ce53dd56cd6402c4a81fc23d816157f62484b8d"
+}

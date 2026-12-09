@@ -1,0 +1,25 @@
+{
+ "source_id": "PL:ure",
+ "publisher": "URE",
+ "tier": "A",
+ "countries": [
+  "PL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ure.gov.pl",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "9c4fa1db1a5022137b6c016ba111649c2b6bc7516e341f5e65946d160b5b0f89",
+ "raw_file": "index.html",
+ "raw_bytes": 61597,
+ "sha256": "9e4fb592301221132112c9fee96210285f044b6169997e5f6db71f97d35d99d5"
+}

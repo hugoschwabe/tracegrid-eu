@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>e51c90b3",
+ "publisher": "Erdgaseigenschaften 2023",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Erdgaseigenschaften/Erdgaseigenschaften_2023.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "a35d87dbcde8e970e823f34bc12874c84aa9caf4b11c04b647e7c36dd8bbcb80",
+ "used_ua": "browser",
+ "raw_file": "Erdgaseigenschaften_2023.pdf",
+ "raw_bytes": 137029,
+ "sha256": "da782c6bfa1895e8cfc87f358a14958a9dfc25ee6c8ff9a28564d13a3778a6c1",
+ "pub_date": "2023-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,25 @@
+{
+ "source_id": "SI:geoplin",
+ "publisher": "Geoplin",
+ "tier": "A",
+ "countries": [
+  "SI"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.geoplin.si",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "87845098642950415be19c708e6a87b4f354228a1241da76dcf07b4360926485",
+ "raw_file": "index.html",
+ "raw_bytes": 40515,
+ "sha256": "760369b605408e3cd48fb084643af76df7d676596912a12207f564fd40b10fdc"
+}

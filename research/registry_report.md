@@ -1,0 +1,231 @@
+# Research Registry Report
+
+generated: 2026-11-11 20:41 UTC
+
+## Status
+- extracted: 165
+- rejected: 2556
+- retrieved: 34
+
+## Tier
+- A: 201
+- B: 55
+- C: 2499
+
+## Origin: {'seed': 211, 'search': 2544}
+
+## Rejected seeds
+- CH:elcom (https://www.elcom-ch.ch): URLError:
+- ES:enagas (https://www.enagasmadrid.com): URLError:
+- ES:redexis (https://www.redexis.eu): URLError:
+- FI:gasgrid>08d49ca1 (https://gasgrid.fi/wp-content/uploads/2026/03/Annex-1-â-Balancing-Product-Description-effective-from-1.1.2026-1.pdf): UnicodeEncodeError: 'ascii' codec can't encode characters in position 40-42: ordinal not in range(128)
+- PL:ure>7638269d (https://www.ure.gov.pl/download/9/16355/Zal3WzorzecModulraportzwykonaniaplanuinwestycyjnegoee-sprawozdanie.xlsx): HTTP 429
+- PL:ure>8f639b34 (https://www.ure.gov.pl/download/9/16353/Zal1WzorzecModulplaninwestycyjnyee.xlsx): HTTP 429
+- PL:ure>cd46b082 (https://www.ure.gov.pl/download/9/16352/Kwestionariuszee.pdf): HTTP 429
+- PT:erse>1c46d6fe (https://www.erse.pt/media/x23cbptt/plano-estratÃ©gico-e-financeiro-plurianual-2019-2022.pdf): UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-33: ordinal not in range(128)
+- PT:erse>8ac20921 (https://www.erse.pt/media/rnsigwn2/estratÃ©giaeplanoactividades20022004.pdf): UnicodeEncodeError: 'ascii' codec can't encode characters in position 26-27: ordinal not in range(128)
+- PT:erse>ddc92a84 (https://www.erse.pt/media/ytxhld1y/estratÃ©gia-e-plano-de-actividades-2005-2008.pdf): UnicodeEncodeError: 'ascii' codec can't encode characters in position 26-27: ordinal not in range(128)
+- RO:transgaz>8de07b8a (https://www.transgaz.ro/sites/default/files/uploads/users/admin/plan_de_mentenanta_neplanificat_2021-2022-cdt-roen.xls): HTTP 503
+- UA:gtsou (https://gtsou.ua): URLError:
+- ehb (https://hydrogenbackbone.eu): URLError:
+- eho (https://climate.ec.europa.eu/eu-action/hydrogen/hydrogen-observatory_en): HTTP 404
+- entsog_tyndp (https://tyndp.entsog.eu): URLError:
+- gie_storage_db (https://storage.gie.eu): URLError:
+- h2_inframap (https://hydrogen-map.ec.europa.eu): URLError:
+
+## Live A/B seed sources
+
+- [A] E-Control — https://www.e-control.at
+- [A] Gas Connect Austria — https://www.gas-connect.eu
+- [A] TAG — https://www.tag-gas.com
+- [A] CREG — https://www.creg.be
+- [A] Fluxys — https://www.fluxys.com
+- [A] Fluxys — https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-belgium/corporate/position-papers/insights-integrated-model/fluxys-belgium_2025_en_executive-summary.pdf
+- [A] Fluxys — https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-belgium/corporate/finance/annualfinancialreport/2025/fluxys_belgium_ra_2025_en_lowres.pdf
+- [A] Fluxys — https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-belgium/corporate/finance/annualfinancialreport/en/2024_annualreport_fluxysbelgium_en2.pdf
+- [A] Fluxys — https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-group/corporate/annual-report/en/2024_annualreport_fluxyssa_en.pdf
+- [A] Bulgartransgaz — https://www.bulgartransgaz.bg
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2025/yearly_planned_maintenances_BTG_2025_20241112.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2026/yearly_planned_maintenances_BTG_2026_20260521.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2025/yearly_planned_maintenances_BTG_2025%20_20250624.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2027/yearly_planned_maintenances_BTG_2027_20261109.xls
+- [A] Bulgartransgaz — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/yearly_planned_maintenances_BTG_2023_20230912.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2025/yearly_planned_maintenances_BTG_2025%20_20250414.xls
+- [A] Bulgartransgaz — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2026/yearly_planned_maintenances_BTG_2026_20260129.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2025/yearly_planned_maintenances_BTG_2025%20_20250925.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2026/yearly_planned_maintenances_BTG_2026_20260702.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2026/yearly_planned_maintenances_BTG_2026_20251113.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2025/yearly_planned_maintenances_BTG_2025%20_20250116.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2026/yearly_planned_maintenances_BTG_2026_20260824.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2025/yearly_planned_maintenances_BTG_2025%20_20250211.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2025/yearly_planned_maintenances_BTG_2025%20_20250415.xls
+- [A] ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¸Ñ Ð·Ð° Ð¿Ð»Ð°Ð½Ð¸ÑÐ°Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¾Ð½ÑÐ½Ð¸ Ð´ÐµÐ¹Ð½Ð¾ÑÑÐ¸ Ð¿Ð¾ Ð³Ð°Ð·Ð¾Ð¿ÑÐµÐ½Ð¾ÑÐ½Ð°ÑÐ° ÑÐ¸ÑÑÐµÐ¼Ð° Ð½Ð° "ÐÑÐ»Ð³Ð°Ñ — https://www.bulgartransgaz.bg/pages/files/useruploads/files/Maintenances/2026/yearly_planned_maintenances_BTG_2026_20260716.xls
+- [A] Swissgas — https://www.swissgas.ch
+- [A] Sicherheitsvorschriften Baustelle — https://www.swissgas.ch/fileadmin/user_upload/Sicherheitsvorschriften_Baustelle.pdf
+- [A] Erdgaseigenschaften 2025 — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/SVGW_Merkblatt_Gasjahr_2025_DE.pdf
+- [A] Erdgaseigenschaften 2021 — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Erdgaseigenschaften/Erdgaseigenschaften_2021_SG_D.pdf
+- [A] Erdgaseigenschaften 2022 — https://www.swissgas.ch/fileadmin/user_upload/Training/Cornelia/Erdgaseigenschaften_2022_SG_D.pdf
+- [A] Methodik zu Screening-Erdgasleitungen — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Sicherheit/Screening-Erdgasleitungen-Methodik.pdf
+- [A] Erdgaseigenschaften 2019 — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Erdgaseigenschaften/Erdgaseigenschaften_2019_SG_D.pdf
+- [A] Erdgaseigenschaften 2020 — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Erdgaseigenschaften/Erdgaseigenschaften_2020_SG_D.pdf
+- [A] Datenbezugsformular — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Baugesuche/Datenbezugsformular.pdf
+- [A] ErlÃ¤uterungen zu Screening-Erdgasleitungen — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Sicherheit/Screening-Erdgasleitungen-Erl%C3%A4uterungen.pdf
+- [A] Merkblatt Bauvorhaben — https://www.swissgas.ch/fileadmin/user_upload/Merkblatt_A4_Bauvorhaben_Dritter_D.pdf
+- [A] Addendum Rahmenbericht 2010-Versagensraten - 2025 — https://www.swissgas.ch/fileadmin/user_upload/Addendum_Rahmenbericht_2010-Versagensraten_-_2025.pdf
+- [A] Erdgaseigenschaften 2024 — https://www.swissgas.ch/fileadmin/user_upload/Erdgaseigenschaften_2024_SG_D.pdf
+- [A] Merkblatt Campingplatz — https://www.swissgas.ch/fileadmin/user_upload/Merkblatt_Campingplatz_Swissgas.pdf
+- [A] Anlage zum Rahmenbericht - StÃ¶rfallbetrachtungen — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/St%C3%B6rfallbetrachtungen_grosse_%C3%9Cberdeckung_Doppelrohr_D.pdf
+- [A] Erdgaseigenschaften 2023 — https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Erdgaseigenschaften/Erdgaseigenschaften_2023.pdf
+- [A] Net4Gas — https://www.net4gas.cz
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2021 - 2030 — https://www.net4gas.cz/files/rozvojove-plany/ntyndp21-30_cz_201110schvalen.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy 2025-2034 — https://www.net4gas.cz/files/rozvojove-plany/ntyndp25-34_cz_241206schvalen.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2018 - 2027 — https://www.net4gas.cz/files/rozvojove-plany/ntyndp18-27_cz_181119schvalen.pdf
+- [A] NEWS4SHIPPERS Äerven 2026 — https://www.net4gas.cz/images/cz/home/aktuality-pro-obchodniky/news4shippers-cerven-2026/news4shippers_june2026_screenversion.pdf
+- [A] NEWS4SHIPPERS Ãºnor 2026 — https://www.net4gas.cz/files/aktuality-pro-obchodniky/news4shippers_february26.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2023 - 2032 — https://www.net4gas.cz/files/rozvojove-plany/ntyndp23-32_cz_221229schvalen.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy 2027–2036 — https://www.net4gas.cz/files/cz/projekty/rozvojove-plany/ntyndp27-36_cz_261030.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2019 - 2028 Dokument schvÃ¡len ERÃ dne 19.12.2018. — https://www.net4gas.cz/files/rozvojove-plany/ntyndp19-28_cz_181031schvalen.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2017 - 2026 — https://www.net4gas.cz/files/rozvojove-plany/ntyndp17-26_a1_cz_2016_public_180122.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2024 - 2033 — https://www.net4gas.cz/files/rozvojove-plany/ntyndp24-33_cz_231031schvalen.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2022 - 2031 — https://www.net4gas.cz/files/rozvojove-plany/ntyndp22-31_cz_211027schvalen.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2020 – 2029 — https://www.net4gas.cz/files/rozvojove-plany/ntyndp20-29_cz_191209.pdf
+- [A] âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy 2026–2035 — https://www.net4gas.cz/files/cz/projekty/rozvojove-plany/ntyndp26-35_cz_251031schvalen.pdf
+- [A] Energinet — https://www.energinet.dk
+- [A] Elering — https://www.elering.ee
+- [A] CNMC — https://www.cnmc.es
+- [A] Informe de cumplimiento del Plan de ActuaciÃ³n 2024 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/2025_Resumen%20cumplimiento%20PA%202024.pdf
+- [A] Plan EstratÃ©gico 2014 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/PlanEstrategico_28052014%5B3%5D.pdf
+- [A] Plan ActuaciÃ³n 2023 — https://www.cnmc.es/sites/default/files/editor_contenidos/Notas%20de%20prensa/2023/Plan_Act_2023%20_web_oficina.pdf
+- [A] AuditorÃ­a cumplimento Plan ActuaciÃ³n 2019 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/202103_Plan%20de%20actuacion%202018_2019_auditoria.PDF
+- [A] Plan de actuaciÃ³n — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/Plan%20de%20actuacion%202026.pdf
+- [A] Plan de ActuaciÃ³n 2021-2022 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/20210507_Plan%20de%20Actuaciones_def.pdf
+- [A] Informe de cumplimiento del Plan de ActuaciÃ³n 2021-2022 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/Resumen%20cumplimiento%20PA%202021-2022.pdf
+- [A] Plan de actuaciones 2025 — https://www.cnmc.es/sites/default/files/editor_contenidos/Plan_Act_2025%20_web_.pdf
+- [A] Plan EstratÃ©gico 2014 (inglÃ©s) — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/PlanEstrategico_28052014_ENG%5B1%5D.pdf
+- [A] Plan EstratÃ©gico — https://www.cnmc.es/sites/default/files/2023-06/20210421_Plan%20Estrat%C3%A9gico_def.pdf
+- [A] Plan Actuaciones 2024 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/2024_Plan%20de%20Actuaciones%202024.pdf
+- [A] Plan de ActuaciÃ³n de 2019 — https://www.cnmc.es/sites/default/files/editor_contenidos/Plan%20Actuacion%202019_DEFINITIVO%20EXTERNO_13.02.2019.pdf
+- [A] Plan de ActuaciÃ³n 2018 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/20180307_Plan_Actuacion%20_2018.pdf
+- [A] Informe de cumplimiento del Plan de ActuaciÃ³n 2023 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/20250606_Resumen%20cumplimiento%20PA%202023.pdf
+- [A] Plan ActuaciÃ³n 2020 — https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/202005_Plan_Actuaci%C3%B3n_2020_revisadoCOVID19.pdf
+- [A] Gasgrid Finland — https://www.gasgrid.fi
+- [A] TÃ¤smennykset tasehallintapalvelujen soveltamisesta (pdf) — https://gasgrid.fi/wp-content/uploads/2026/03/TSO_250220.pdf
+- [A] Call for Tender for Balancing Services July 2026 (pdf) — https://gasgrid.fi/wp-content/uploads/2026/06/Call-for-Tender-for-Balancing-Services-July-2026.pdf
+- [A] Terms and Conditions for Balancing Services â effective from 1.1.2026 (pdf) — https://gasgrid.fi/wp-content/uploads/2026/03/Terms-and-Conditions-for-Balancing-Services-effective-from-1.1.2026-1.pdf
+- [A] Commission de regulation de l energie (CRE) — https://www.cre.fr
+- [A] GRTgaz — https://www.grtgaz.com
+- [A] Terega — https://www.terega.fr
+- [A] Tereos (ex-TGR) — https://www.tereos.fr
+- [A] National Gas / NTS — https://www.nationalgas.com
+- [A] Ofgem — https://www.ofgem.gov.uk
+- [A] DESFA — https://www.desfa.gr
+- [A] Plinacro — https://www.plinacro.hr
+- [A] FGSZ — https://www.fgsz.hu
+- [A] Gas Networks Ireland — https://www.gasnetworks.ie
+- [A] Anti-Fraud Bribery and Corruption Policy — https://www.gasnetworks.ie/sites/default/files/2026-09/PD-107-Anti-Fraud-Bribery-and-Corruption-Policy.pdf
+- [A] Gas Networks Ireland Governance Framework — https://www.gasnetworks.ie/sites/default/files/2025-08/GNI-Governance-Framework.pdf
+- [A] Download 2025 annual report and financial statements — https://www.gasnetworks.ie/sites/default/files/2026-07/Annual-Report-and-Financial-Statements-2025_0.pdf
+- [A] Community newsletter | Issue #3 | September 2026  Download — https://www.gasnetworks.ie/sites/default/files/2026-10/SGER-Community-Newsletter-Sept26.pdf
+- [A] Instruction and Rationale A111  Download — https://www.gasnetworks.ie/sites/default/files/2026-10/Instruction-and-Rationale-A111.pdf
+- [A] Download meter location and reinstatement guide — https://www.gasnetworks.ie/sites/default/files/docs/meter/Meter-Location-and-Reinstatement-Guide.pdf
+- [A] PC6 Irish  Download — https://www.gasnetworks.ie/sites/default/files/2026-10/PC6-Irish.pdf
+- [A] Code Modification Forum 10062026  Download — https://www.gasnetworks.ie/sites/default/files/2026-10/Code-Modification-Forum-10062026.pdf
+- [A] Data Protection Policy — https://www.gasnetworks.ie/sites/default/files/2026-09/PD-64-Data-Protection-Policy.pdf
+- [A] Protected Disclosures Policy — https://www.gasnetworks.ie/sites/default/files/2026-09/PD-09-Protected-Disclosures-Policy.pdf
+- [A] 2026/27 Transmission Tariffs Short Term Capacity Examples  Download — https://www.gasnetworks.ie/sites/default/files/2026-09/2026-27-Transmission-Tariffs-Short-Term-Capacity-Examples.pdf
+- [A] Code of Business Conduct for Gas Networks Ire — https://www.gasnetworks.ie/sites/default/files/2026-10/PD-16-Employee-Code-of-Business.pdf
+- [A] Regulation of Lobbying Act Policy — https://www.gasnetworks.ie/sites/default/files/2025-07/PD-4-Regulation-of-Lobbying-Act-Policy.pdf
+- [A] Code of Business Conduct for Board Members, D — https://www.gasnetworks.ie/sites/default/files/2026-09/Board-Members-Directors-Senior-Mgmt-Code-of-Business-Conduct-2026.pdf
+- [A] Download pathway to a net zero carbon network — https://www.gasnetworks.ie/sites/default/files/docs/renewable/Pathway-to-a-Net-Zero-Carbon-Network.pdf
+- [A] ARERA — https://www.arera.it
+- [A] I bonus sociali elettrico e gas: stato di attuazione per lâanno 2024 — https://www.arera.it/fileadmin/allegati/docs/25/436-2025-I-com.pdf
+- [A] Snam rete gas — https://www.snam.it
+- [A] Stogit (UGS) — https://www.stogit.it
+- [A] Amber Grid — https://www.ambergrid.lt
+- [A] 2022 07 18 apsaugos zonÅ³ planas — https://www.ambergrid.lt/data/public/uploads/2023/07/em-2022-07-18-isakymas-nr.-1-227_akmenes-r.-sav..pdf
+- [A] 2026 04 29 VietovÄs klasiÅ³ teritorijÅ³ planas — https://www.ambergrid.lt/data/public/uploads/2026/06/2026-04-29-vietoves-klasiu-teritoriju-plano-dalies-pakeitimas.pdf
+- [A] 2026 04 29 Apsaugos zonÅ³ planas — https://www.ambergrid.lt/data/public/uploads/2026/06/2026-04-29-apsaugos-zonu-plano-dalies-pakeitimas.pdf
+- [A] 2026 03 03 apsaugos zonÅ³ plano dalies pakeitimas — https://www.ambergrid.lt/data/public/uploads/2026/03/2026-03-03-apsaugos-zonu-plano-dalies-pakeitimas.pdf
+- [A] Creos — https://www.creos.net
+- [A] Conexus — https://www.conexus.lv
+- [A] ACM — https://www.acm.nl
+- [A] Gasunie / DGO — https://www.gasunie.nl
+- [A] Gassco — https://www.gassco.no
+- [A] Last ned kartet i PDF — https://gassco.eu/wp-content/uploads/2026/07/Gassco-Plakat50x70-2026-v2_04.pdf
+- [A] EuRoPol GAZ — https://www.europolgaz.pl
+- [A] GAZ-SYSTEM — https://www.gazsystem.eu
+- [A] URE — https://www.ure.gov.pl
+- [A] ZaÅÄcznik 3. Wzorzec - ModuÅ raportu z wykonania planu inwestycyjnego - sprawozdanie            xlsx, 339.5 KB, 31.07.2024 — https://www.ure.gov.pl/download/9/14815/Zal3WzorzecModulraportzwykonaniaplanuinwestycyjnegoee-sprawozdanie.xlsx
+- [A] Kwestionariusz            pdf, 283.97 KB, 31.07.2024 — https://www.ure.gov.pl/download/9/14812/Kwestionariuszee.pdf
+- [A] ZaÅÄcznik 4. Wzorzec - ModuÅ planu finansowego            xls, 244 KB, 31.07.2024 — https://www.ure.gov.pl/download/9/14816/Zal4WzorzecModulplanfinansowyee.xls
+- [A] ZaÅÄcznik nr 2. Formularz rozliczenia inwestycji            xlsx, 20.36 KB, 31.07.2024 — https://www.ure.gov.pl/download/9/14823/Zalaczniknr2-formularzrozliczeniainwestycji.xlsx
+- [A] ZaÅÄcznik 2. Wzorzec - ModuÅ raportu z wykonania planu inwestycyjnego            xlsx, 341.54 KB, 31.07.2026 — https://www.ure.gov.pl/download/9/16354/Zal2WzorzecModulraportzwykonaniaplanuinwestycyjnegoee-zaldoplanurozwoju.xlsx
+- [A] ZaÅÄcznik 1. Wzorzec - ModuÅ planu inwestycyjnego            xlsx, 225.89 KB, 31.07.2024 — https://www.ure.gov.pl/download/9/14813/Zal1WzorzecModulplaninwestycyjnyee.xlsx
+- [A] Kwestionariusz            pdf, 289.84 KB, 30.01.2026 — https://www.ure.gov.pl/download/9/16019/Kwestionariuszee.pdf
+- [A] Wytyczne Prezesa URE - Inwestycje Priorytetowe            pdf, 325.71 KB, 31.07.2024 — https://www.ure.gov.pl/download/9/14821/WytycznePrezesaUREInwestycjePriorytetowe.pdf
+- [A] ZaÅÄcznik 2. Wzorzec - ModuÅ raportu z wykonania planu inwestycyjnego            xlsx, 341.21 KB, 31.07.2024 — https://www.ure.gov.pl/download/9/14814/Zal2WzorzecModulraportzwykonaniaplanuinwestycyjnegoee-zaldoplanurozwoju.xlsx
+- [A] Kwestionariusz            pdf, 281.79 KB, 15.04.2025 — https://www.ure.gov.pl/download/9/15398/Kwestionariusz.pdf
+- [A] Generuj PDF z tej stronie — https://www.ure.gov.pl/pl/energia-elektryczna/plany-rozwoju/8004,Wytyczne-Prezesa-Urzedu-Regulacji-Energetyki-co-do-kierunku-rozwoju-sieci-i-real.pdf
+- [A] ZaÅÄcznik nr 1. Formularz harmonogramu inwestycji priorytetowych i karta projektu            xlsx, 36.64 KB, 31.07.2024 — https://www.ure.gov.pl/download/9/14822/Zalaczniknr1-formularzharmonograminwestycjiikartaprojektu.xlsx
+- [A] ERSE — https://www.erse.pt
+- [A] Plano EstratÃ©gico e Financeiro Plurianual 2023-2027 — https://www.erse.pt/media/0nbfesm3/pefp-23-27.pdf
+- [A] Plano EstratÃ©gico 2009-2012 — https://www.erse.pt/media/0qnhtrtt/plano-estr_2009_2012.pdf
+- [A] RNT Atlântica — https://www.ren.pt
+- [A] ANRE — https://www.anre.ro
+- [A] Transgaz — https://www.transgaz.ro
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/uploads/users/admin/plan_de_mentenanta_planificat_2017-cdt-roen.xls
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/Downloads/plan_de_mentenanta_neplanificat_2019-cdt-roen.xls
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/uploads/users/admin/plan_de_mentenanta_planificat_2022-2023-cdt-roen.xls
+- [A] Planul de Management privind Securitatea si Sanatatea Ã®n MuncÄ pentru perioada 2023-2024 — https://www.transgaz.ro/sites/default/files/Downloads/Program%20de%20Management%20privind%20Securitatea%20%C8%99i%20S%C4%83n%C4%83tatea%20%C3%AEn%20Munc%C4%83%20pentru%20perioada%202023-2024%20limba%20romana.pdf
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/Downloads/plan_de_mentenanta_neplanificat_2021-cdt-roen.xls
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/Downloads/plan_de_mentenanta_planificat_2019-cdt-roen.xls
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/Downloads/plan_de_mentenanta_neplanificat_2020-cdt-roen.xls
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/uploads/users/admin/plan_de_mentenanta_planificat_2018-cdt-roen.xls
+- [A] Planul de Prevenire si Protectie  pentru anul 2023 — https://www.transgaz.ro/sites/default/files/Downloads/Plan%20de%20Prevenire%20%C8%99i%20Protec%C8%9Bie%20limba%20romana.pdf
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/Downloads/plan_de_mentenanta_planificat_2020-cdt-roen.xls
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/uploads/users/admin/plan_de_mentenanta_neplanificat_2022-2023-cdt-roen.xls
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/uploads/users/admin/plan_de_mentenanta_neplanificat_2018-CDT-ro%2Ben.xlsx
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/Downloads/plan_de_mentenanta_planificat_2021-cdt-roen.xls
+- [A] Descarca — https://www.transgaz.ro/sites/default/files/uploads/users/admin/plan_de_mentenanta_planificat_2021-2022-cdt-roen.xls
+- [A] Srbijagas — https://www.srbijagas.com
+- [A] Swedegas — https://www.swedegas.com
+- [A] Geoplin — https://www.geoplin.si
+- [A] eustream — https://www.eustream.sk
+- [A] OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2020 – 2029 (117 kB)) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2020_2029.pdf
+- [A] PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2024 - 2033 (1,05 MB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2024_2033.pdf
+- [A] OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2023 - 2032 (319 kB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2023_2032.pdf
+- [A] Stanovisko EUSTREAMU k odpovedi ÃRSO  k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2020 – 2029 (371 kB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_stanovisko_eustream_k_odpovedi_urso.pdf
+- [A] OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2024 - 2033 (232 kB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2024_2033.pdf
+- [A] PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2026 - 2035 (1,11 MB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2026_2035.pdf
+- [A] OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2025 - 2034 (232 kB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/urso_eus-tyndp-2025_2034.pdf
+- [A] PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2025 - 2034 (1,16 MB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2025_2034.pdf
+- [A] OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2022 - 2031 (319 kB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2022_2031.pdf
+- [A] PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2022 - 2031 (1,41 MB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2022_2031.pdf
+- [A] PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2020 – 2029 (1,23 MB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2020_2029.pdf
+- [A] PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2021 - 2030 (3,33 MB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2021_2030.pdf
+- [A] PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2023 - 2032 (1,41 MB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2023_2032.pdf
+- [A] OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2021-2030 (234 kB) — https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2021_2030.pdf
+- [A] Slovenský plynárenský priemysel — https://www.spp.sk
+- [B] CINEA (CEF/PCI projects) — https://cinea.ec.europa.eu/en
+- [B] data.europa.eu open data portal — https://data.europa.eu
+- [B] Download — https://data.europa.eu/sites/default/files/2025-06/2021_odm_questionnaire_data.xlsx
+- [B] Download — https://data.europa.eu/sites/default/files/2025-09/2023_odm_questionnaire_data.xlsx
+- [B] Download — https://data.europa.eu/sites/default/files/2025-12/2015-2025_odm_scores.xlsx
+- [B] Download — https://data.europa.eu/sites/default/files/2025-12/2020_odm_questionnaire_data.xlsx
+- [B] Download — https://data.europa.eu/sites/default/files/2025-06/2022_odm_questionnaire_data.xlsx
+- [B] Download — https://data.europa.eu/sites/default/files/report/report-measuring-open-data-impact_0.pdf
+- [B] 2015     PDF — https://data.europa.eu/sites/default/files/edp_landscaping_insight_report_n1_-_final_0.pdf?q=sites/default/files/edp_landscaping_insight_report_n1_-_final.pdf
+- [B] Download — https://data.europa.eu/sites/default/files/report/the-impact-of-the-european-health-data-space-regulation-and-the-open-data-directive-on-citizens-report.pdf
+- [B] Download — https://data.europa.eu/sites/default/files/report/report-use-case-observatory-volume-III.pdf
+- [B] Download — https://data.europa.eu/sites/default/files/report/report-odm-assessment-method-study.pdf
+- [B] Download — https://data.europa.eu/sites/default/files/report/Report%20on%20licence%20usage%20on%20the%20data.europa.eu%20portal.pdf
+- [B] Download — https://data.europa.eu/sites/default/files/2025-12/2025_odm_questionnaire_data_0.xlsx
+- [B] Download — https://data.europa.eu/sites/default/files/report/report-2025-odm-best-practices.pdf
+- [B] Download — https://data.europa.eu/sites/default/files/report/report-country-profiles-and-clusters_0.pdf
+- [B] Download — https://data.europa.eu/sites/default/files/2025-06/2024_odm_questionnaire_data_0.xlsx
+- [B] ENTSO-E Transparency Platform — https://transparency.entsoe.eu
+- [B] ENTSOG Maps — https://www.entsog.eu/maps
+- [B] ENTSOG Transparency Platform — https://transparency.entsog.eu
+- [C] Global Energy Monitor (gas plants) — https://globalenergymonitor.org
+- [B] GIE AGSI+ (gas storage) — https://agsi.gie.eu
+- [B] GIE ALSI+ (LNG) — https://alsi.gie.eu

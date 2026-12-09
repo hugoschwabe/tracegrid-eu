@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>54ca7b15",
+ "publisher": "Methodik zu Screening-Erdgasleitungen",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Sicherheit/Screening-Erdgasleitungen-Methodik.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:04Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "7064122f4c72d42e96f735721912730a08d3e8e0b2544823edfa3827b698c6c5",
+ "used_ua": "browser",
+ "raw_file": "Screening-Erdgasleitungen-Methodik.pdf",
+ "raw_bytes": 90756,
+ "sha256": "76fddb57c1bbe9c4f95cad52ac0ddbfeb4f252bcef728e7826c4200a80cbcd29",
+ "pub_date": "2015-01-29",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

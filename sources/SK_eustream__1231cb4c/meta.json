@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>1231cb4c",
+ "publisher": "PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2024 - 2033 (1,05 MB)",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2024_2033.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:47:56Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "6fa514d0ecc1746db5328bb51422f00a197117f12dbc88e9772b0a04c5f9d078",
+ "used_ua": "browser",
+ "raw_file": "eus_tyndp_2024_2033.pdf",
+ "raw_bytes": 1102047,
+ "sha256": "923a54784165c2dbef65e82223b8c96c23cdcd41555f946a0d0d0eebce101359",
+ "pub_date": "2024-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

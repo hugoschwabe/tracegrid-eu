@@ -1,0 +1,25 @@
+{
+ "source_id": "api:tyndp2026_annexC2",
+ "publisher": "ENTSOG TYNDP 2026 Annex C2 (H2 capacities, draft)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "h2proj",
+  "route"
+ ],
+ "url": "https://www.entsog.eu/sites/default/files/2026-10/AnnexC2_H2_TYNDP2026_0.xlsx",
+ "status": "extracted",
+ "origin": "api",
+ "accessed_at": "2026-11-11T20:56:38Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "raw_file": "AnnexC2_H2_TYNDP2026_0.xlsx",
+ "raw_bytes": 1034405,
+ "sha256": "33635114bdb3c3a319b5d46ffba731d1d2d9ebb61702191e661f4ac35e82d758",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": false,
+ "date_scope": "latest"
+}

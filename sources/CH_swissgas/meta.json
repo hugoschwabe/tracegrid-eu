@@ -1,0 +1,29 @@
+{
+ "source_id": "CH:swissgas",
+ "publisher": "Swissgas",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T19:25:06Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "80ba043622f04920cdbec6794399bfd17a42446439365517aab1970bc5410f96",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": false,
+ "date_scope": "portal",
+ "raw_file": "index.html",
+ "raw_bytes": 30952,
+ "sha256": "80ba043622f04920cdbec6794399bfd17a42446439365517aab1970bc5410f96"
+}

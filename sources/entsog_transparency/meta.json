@@ -1,0 +1,22 @@
+{
+ "source_id": "entsog_transparency",
+ "publisher": "ENTSOG Transparency Platform",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "flows"
+ ],
+ "url": "https://transparency.entsog.eu",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "fb75610ffa7acf8449eafe9d40c19d1d5e36ff06676317aea96e9cafd782b8d2",
+ "raw_file": "index.html",
+ "raw_bytes": 5115,
+ "sha256": "fb75610ffa7acf8449eafe9d40c19d1d5e36ff06676317aea96e9cafd782b8d2"
+}

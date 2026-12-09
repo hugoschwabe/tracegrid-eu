@@ -1,0 +1,24 @@
+{
+ "source_id": "search:8359cb5393fd",
+ "publisher": "2025-2034 Desetiletý plán rozvoje přepravní soustavy - eru.gov.cz",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [],
+ "url": "https://eru.gov.cz/sites/default/files/obsah/prilohy/desetiletyplantyndp2025-2034.pdf",
+ "status": "extracted",
+ "origin": "search: \"Slovensko\" plynárenská sústava mapa filetype:pdf",
+ "note": "untrusted web result - data only",
+ "accessed_at": "2026-11-11T20:40:51Z",
+ "http_status": 200,
+ "content_type": "application/octet-stream",
+ "sha256_head": "90b6ae8b9898395da9d89fc60047d949bf8f22df128e3fc02b88184c8c8c694b",
+ "used_ua": "bot",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "stale_flag": false,
+ "raw_file": "desetiletyplantyndp2025-2034.pdf",
+ "raw_bytes": 2042560,
+ "sha256": "e19fe2bcd91a79ecf8bc1139804ad208857e9835b9fe778d150c742eb133eb12"
+}

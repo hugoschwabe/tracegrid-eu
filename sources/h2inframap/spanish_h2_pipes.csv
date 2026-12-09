@@ -1,0 +1,16 @@
+Segment,Start_Lat,Start_Lon,End_Lat,End_Lon,Status
+Huelva - Merida,37.2614,-6.9447,38.9161,-6.3437,New
+Merida - Salamanca,38.9161,-6.3437,40.9701,-5.6635,Adapted/reused
+Salamanca - Leon,40.9701,-5.6635,42.5987,-5.5671,New
+Leon - Llanera,42.5987,-5.5671,43.4414,-5.8486,New
+Llanera - Reocin,43.4414,-5.8486,43.3592,-4.0869,New
+Reocin - Arrigorriaga,43.3592,-4.0869,43.2052,-2.8942,New
+Arrigorriaga - Haro,43.2052,-2.8942,42.5765,-2.8466,New
+Haro - Zaragoza,42.5765,-2.8466,41.6488,-0.8891,New
+Zaragoza - Tivissa,41.6488,-0.8891,41.0414,0.7328,New
+Tivissa - P. BCN (Barcelona),41.0414,0.7328,41.3851,2.1734,New
+Tivissa - Salzadella,41.0414,0.7328,40.4182,0.1741,Adapted/reused
+Salzadella - Paterna,40.4182,0.1741,39.5011,-0.4422,Adapted/reused
+Paterna - Agullent,39.5011,-0.4422,38.8213,-0.5484,Adapted/reused
+Agullent - Cartagena,38.8213,-0.5484,37.6051,-0.9862,New
+Almendralejo - Puertollano,38.6833,-6.4069,38.6869,-4.1084,New

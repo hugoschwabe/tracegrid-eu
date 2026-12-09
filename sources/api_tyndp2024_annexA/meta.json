@@ -1,0 +1,29 @@
+{
+ "source_id": "api:tyndp2024_annexA",
+ "publisher": "ENTSOG TYNDP 2024 Annex A (list of projects)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "h2proj",
+  "new_repurposed",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.entsog.eu/sites/default/files/2026-03/TYNDP%202024%20Annex%20A%20-%20List%20of%20projects_0.xlsx",
+ "status": "extracted",
+ "origin": "api",
+ "accessed_at": "2026-11-11T20:56:36Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "raw_file": "TYNDP_202024_20Annex_20A_20-_20List_20of_20projects_0.xlsx",
+ "raw_bytes": 908455,
+ "sha256": "433bb2399e7371e91e3881aa64621b4aa662bbf3792785ab77f572e82aee4481",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": false,
+ "date_scope": "latest"
+}

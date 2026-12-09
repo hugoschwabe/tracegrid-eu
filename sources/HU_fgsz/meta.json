@@ -1,0 +1,25 @@
+{
+ "source_id": "HU:fgsz",
+ "publisher": "FGSZ",
+ "tier": "A",
+ "countries": [
+  "HU"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.fgsz.hu",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:27Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "40bd9be99a7af005ecffa63850de1eb5e0f0a5ff6a5dfd9d62291da7aeea5120",
+ "raw_file": "index.html",
+ "raw_bytes": 554632,
+ "sha256": "0ab99175fe627559dcf7acb6c5742a8c1e0cb6e955ee54be2cad2b3758eb01b9"
+}

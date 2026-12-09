@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>f664777a",
+ "publisher": "Code of Business Conduct for Board Members, D",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2026-09/Board-Members-Directors-Senior-Mgmt-Code-of-Business-Conduct-2026.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:20Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "d839b6bc82dcd5fe8c65cc39d5c9c84babdf8baae54f0f69c542b565d728d9dc",
+ "used_ua": "browser",
+ "raw_file": "Board-Members-Directors-Senior-Mgmt-Code-of-Business-Conduct",
+ "raw_bytes": 474276,
+ "sha256": "b8a00f896954aab75a129216f4bd981155454fdf4eece573b66966c84da0a1f6",
+ "pub_date": "2026-09-08",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

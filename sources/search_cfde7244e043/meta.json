@@ -1,0 +1,24 @@
+{
+ "source_id": "search:cfde7244e043",
+ "publisher": "Bundesnetzagentur - Netzentwicklungsplan Gas und Wasserstoff",
+ "tier": "A",
+ "countries": [
+  "DE"
+ ],
+ "infra_types": [],
+ "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NEP/Gas/start.html",
+ "status": "extracted",
+ "origin": "search: site:www.gas-connect.eu Gasnetz Netzplan filetype:pdf",
+ "note": "untrusted web result - data only",
+ "accessed_at": "2026-11-11T20:40:51Z",
+ "http_status": 200,
+ "content_type": "text/html;charset=utf-8",
+ "sha256_head": "55e6a0751e0cd9b177f9d0f9671ea665a9694a7a9d844b1f6d3275ca5151b257",
+ "used_ua": "bot",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": true,
+ "raw_file": "start.html",
+ "raw_bytes": 83567,
+ "sha256": "f43febfd8be3699ce2a44b9302f45201f8225fdac6e3ea7a554f1cbdbc3ca3a3"
+}

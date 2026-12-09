@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>d2ae0849",
+ "publisher": "Erdgaseigenschaften 2024",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/Erdgaseigenschaften_2024_SG_D.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "381a4e7c2feb041f0dff9dcd1fe1fa1fe552568df6df86a8a18a5d8ccf6c7b1d",
+ "used_ua": "browser",
+ "raw_file": "Erdgaseigenschaften_2024_SG_D.pdf",
+ "raw_bytes": 137439,
+ "sha256": "3ef868fded5e3c538e9f0bcd4ccb5c2c972b7a6c370a773cce08a57bd41ae5f5",
+ "pub_date": "2024-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

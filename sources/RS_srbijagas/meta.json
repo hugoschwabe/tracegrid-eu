@@ -1,0 +1,25 @@
+{
+ "source_id": "RS:srbijagas",
+ "publisher": "Srbijagas",
+ "tier": "A",
+ "countries": [
+  "RS"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.srbijagas.com",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:24Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "6e8bbc822199f02b1bea8704e352ffafebd420464892e82267d965ddf53e7711",
+ "raw_file": "index.html",
+ "raw_bytes": 46251,
+ "sha256": "6e8bbc822199f02b1bea8704e352ffafebd420464892e82267d965ddf53e7711"
+}

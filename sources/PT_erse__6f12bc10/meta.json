@@ -1,0 +1,31 @@
+{
+ "source_id": "PT:erse>6f12bc10",
+ "publisher": "Plano EstratÃ©gico e Financeiro Plurianual 2023-2027",
+ "tier": "A",
+ "countries": [
+  "PT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.erse.pt/media/0nbfesm3/pefp-23-27.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "PT:erse",
+ "accessed_at": "2026-11-11T19:53:25Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "0ea906d91ce1ce821401112c1a7c00cb72125d079f91000937ad0b614882a157",
+ "used_ua": "browser",
+ "raw_file": "pefp-23-27.pdf",
+ "raw_bytes": 9175040,
+ "sha256": "47fcfc2d4d4834dc3530c57b0e8b8b5441deba7d07530cb3ea0c9515a3641d8d",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

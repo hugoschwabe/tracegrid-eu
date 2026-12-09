@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>d3fb4764",
+ "publisher": "Merkblatt Campingplatz",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/Merkblatt_Campingplatz_Swissgas.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:08Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "d67ca93d7839b5f57168d2681c52a34f1a9c18cdc940111b37122ccdae08db8d",
+ "used_ua": "browser",
+ "raw_file": "Merkblatt_Campingplatz_Swissgas.pdf",
+ "raw_bytes": 2569785,
+ "sha256": "16c4b8e1c342f0b0c1ddfac1b8bb112941236fab3be34aa3b281b3d88e2cb441",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

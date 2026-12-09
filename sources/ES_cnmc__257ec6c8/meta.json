@@ -1,0 +1,31 @@
+{
+ "source_id": "ES:cnmc>257ec6c8",
+ "publisher": "AuditorÃ­a cumplimento Plan ActuaciÃ³n 2019",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/202103_Plan%20de%20actuacion%202018_2019_auditoria.PDF",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "ES:cnmc",
+ "accessed_at": "2026-11-11T19:47:12Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "2ec1e582f8612f69813543834924d11f013428b6027421c5ac7b6d8722576881",
+ "used_ua": "browser",
+ "raw_file": "202103_Plan_20de_20actuacion_202018_2019_auditoria.PDF",
+ "raw_bytes": 3073936,
+ "sha256": "bb39069312477ea6380de6469e9a21a3d82269126e0aca6cc28f7a1daacef48b",
+ "pub_date": "2020-07-23",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

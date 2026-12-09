@@ -1,0 +1,25 @@
+{
+ "source_id": "IT:snam",
+ "publisher": "Snam rete gas",
+ "tier": "A",
+ "countries": [
+  "IT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.snam.it",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:21Z",
+ "http_status": 200,
+ "content_type": "text/html;charset=utf-8",
+ "sha256_head": "3e6a6e485fd496d2ee775bd8b6965b514918d1b1523f4f4646506fed14536587",
+ "raw_file": "index.html",
+ "raw_bytes": 46021,
+ "sha256": "3e6a6e485fd496d2ee775bd8b6965b514918d1b1523f4f4646506fed14536587"
+}

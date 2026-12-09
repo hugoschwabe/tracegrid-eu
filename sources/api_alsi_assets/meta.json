@@ -1,0 +1,24 @@
+{
+ "source_id": "api:alsi_assets",
+ "publisher": "GIE ALSI+ (LNG assets)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "lng"
+ ],
+ "url": "https://alsi.gie.eu/api/assets",
+ "status": "extracted",
+ "origin": "api",
+ "accessed_at": "2026-11-11T20:56:36Z",
+ "http_status": 200,
+ "content_type": "application/json",
+ "raw_file": "assets.csv",
+ "raw_bytes": 39085,
+ "sha256": "00c2b6bb3f195a48a0586590207035bebfbc3111717cc2e119df0d07e5bbf32c",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": false,
+ "date_scope": "latest"
+}

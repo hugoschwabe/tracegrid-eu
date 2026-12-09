@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>ccd2708d",
+ "publisher": "2026/27 Transmission Tariffs Short Term Capacity Examples  Download",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2026-09/2026-27-Transmission-Tariffs-Short-Term-Capacity-Examples.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:20Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "31feb3b39e222e41f8bebaf462efdb7b33552df64868a7b8c2ca8bf4786e0c31",
+ "used_ua": "browser",
+ "raw_file": "2026-27-Transmission-Tariffs-Short-Term-Capacity-Examples.pd",
+ "raw_bytes": 212341,
+ "sha256": "278aaac2bc3c1be4e9fa7a54ee0a10e9f4a77dda950ce6effbc4b5bd3f5e2123",
+ "pub_date": "2026-09-30",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

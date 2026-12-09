@@ -1,0 +1,55 @@
+,H2E,,,,,,,,,,,
+,Code,Project Name,,Promoter,Maturity Status,Electrolyser Capacity (MWel),Average Efficiency,Type of Production,RES Technology,Expected RES Installed Capacity (MWel),Commissioning Year,Sourcing Country
+,H2E-A-442,SLOP2G,,Plinovodi d.o.o.,Advanced,10,,Dedicated renewables,Solar PV,10,2028,
+,H2E-A-1006,HELIOS Valley,,Società Gasdotti Italia S.p.A.,Advanced,5,70,Dedicated renewables,Solar PV,7 Mwel,2026,
+,H2E-A-1230,Green H2 at CS01,,"eustream,a.s.",Advanced,0.5,73,Dedicated renewables,Solar PV,0.5,2025,own H2 production
+,H2E-A-1272,Network related electrolyser in South of Italy (Sicily and Apulia),,Snam,Advanced,90,65,Electricity from electricity grid,Off-shore wind,,2026,
+,H2E-A-1272,Network related electrolyser in South of Italy (Sicily and Apulia),,Snam,Advanced,90,65,Electricity from electricity grid,Off-shore wind,,2026,
+,H2E-A-1272,Network related electrolyser in South of Italy (Sicily and Apulia),,Snam,Advanced,600,65,Electricity from electricity grid,Off-shore wind,,2031,
+,H2E-A-1272,Network related electrolyser in South of Italy (Sicily and Apulia),,Snam,Advanced,800,65,Electricity from electricity grid,Off-shore wind,,2031,
+,H2E-A-1357,Valle andaluz del hidrógeno verde,,CEPSA,Advanced,400,,Dedicated renewables,Solar PV,200,2026,European supply
+,H2E-A-1357,Valle andaluz del hidrógeno verde,,CEPSA,Advanced,400,,Electricity from electricity grid,Solar PV,,2026,European supply
+,H2E-A-1357,Valle andaluz del hidrógeno verde,,CEPSA,Advanced,200,,Electricity from electricity grid,Solar PV,,2028,European supply
+,H2E-A-1357,Valle andaluz del hidrógeno verde,,CEPSA,Advanced,500,,Electricity from electricity grid,Solar PV,,2028,European supply
+,H2E-A-1357,Valle andaluz del hidrógeno verde,,CEPSA,Advanced,400,,Electricity from electricity grid,Solar PV,,2029,European supply
+,H2E-A-1357,Valle andaluz del hidrógeno verde,,CEPSA,Advanced,500,,Electricity from electricity grid,Solar PV,,2029,European supply
+,H2E-N-427,H2Pole,,H2Pole,Less-Advanced,100,77.9,Dedicated renewables,On-shore wind,100,2027,
+,H2E-N-427,H2Pole,,H2Pole,Less-Advanced,400,77.9,Electricity from electricity grid,On-shore wind,,2030,
+,H2E-N-427,H2Pole,,H2Pole,Less-Advanced,400,77.9,Dedicated renewables,On-shore wind,400,2030,
+,H2E-N-571,CHC Wilhelmshaven,,EWE GASSPEICHER GmbH,Less-Advanced,500,65,Dedicated renewables,Off-shore wind,,2030,
+,H2E-N-669,Bordeaux Port H2Hub - Production,,Grand Port Maritime de Bordeaux,Less-Advanced,1100,,Electricity from electricity grid,Off-shore wind,,2029,
+,H2E-N-737,Development of the Green Hydrogen Cretan Value Chain (Cretan H2EL),,"Eunice Laboratories, single member Société Anonyme",Less-Advanced,250,60.5,Dedicated renewables,Solar PV,625 MW (2.5 times the electrolysres capacity),2026,"Germany, Norway, France, Italy (equipment manufacturers)"
+,H2E-N-747,HyLacq,,Elyse Energy,Less-Advanced,520,,Electricity from electricity grid,Other (please sepcify in comment),520,2028,
+,H2E-N-836,Jord Hydrogen (Formerly Jyske Banke Nord PtX),,Copenhagen Infrastructure Energy Transition Fund I K/S (CI ETF I),Less-Advanced,1000,74,Dedicated renewables,Off-shore wind,2000,2030,
+,H2E-N-838,Development of the Green Hydrogen Cypriot Value Chain (Cyprus H2EL),,"Eunice Laboratories, single member Société Anonyme",Less-Advanced,250,60.5,Dedicated renewables,On-shore wind,625 MW (2.5 times the electrolysres capacity),2026,"Germany, Norway, France, Italy (equipment manufacturers)"
+,H2E-N-840,PALOS DE LA FRONTERA I HYDROGEN,,IBERDROLA CLIENTES SAU,Less-Advanced,200,65,Dedicated renewables,Solar PV,325,2026,
+,H2E-N-847,CarlHYng,,Verso Energy SAS,Less-Advanced,100,75,Electricity from electricity grid,Other (please sepcify in comment),"Verso Energy will contract PPA with renewable assets (solar and wind) to provide a majority of renewable electricity to the project. When renewable won't be sufficient, the project promoter will complete the energy supply of the plant with energy coming from the french energy mix (low carbon).
+
+For 100 MW electrolysis, Verso Energy plans to contract PPA with 100 MW solar and 200 MW wind assets, in order to produce approx. 65% of RFNBO hydrogen.",2027,
+,H2E-N-847,CarlHYng,,Verso Energy SAS,Less-Advanced,100,75,Electricity from electricity grid,Other (please sepcify in comment),"Verso Energy will contract PPA with renewable assets (solar and wind) to provide a majority of renewable electricity to the project. When renewable won't be sufficient, the project promoter will complete the energy supply of the plant with energy coming from the french energy mix (low carbon).
+
+For 100 MW electrolysis, Verso Energy plans to contract PPA with 100 MW solar and 200 MW wind assets, in order to produce approx. 65% of RFNBO hydrogen.",2028,
+,H2E-N-847,CarlHYng,,Verso Energy SAS,Less-Advanced,100,75,Electricity from electricity grid,Other (please sepcify in comment),"Verso Energy will contract PPA with renewable assets (solar and wind) to provide a majority of renewable electricity to the project. When renewable won't be sufficient, the project promoter will complete the energy supply of the plant with energy coming from the french energy mix (low carbon).
+
+For 100 MW electrolysis, Verso Energy plans to contract PPA with 100 MW solar and 200 MW wind assets, in order to produce approx. 65% of RFNBO hydrogen.",2030,
+,H2E-N-853,H2V Valenciennes,,H2V,Less-Advanced,200,60,Electricity from electricity grid,Other (please sepcify in comment),250,2028,
+,H2E-N-853,H2V Valenciennes,,H2V,Less-Advanced,200,60,Electricity from electricity grid,Other (please sepcify in comment),250,2030,
+,H2E-N-858,Bay of Biscay - Phase 2,,PETROLEOS DEL NORTE S.A.,Less-Advanced,2628000,62.1,Electricity from electricity grid,Off-shore wind,,2030,
+,H2E-N-859,PUERTOLLANO II,,IBERDROLA CLIENTES SAU,Less-Advanced,200,65,Dedicated renewables,Solar PV,325 MW of new photovoltaic facility,2027,
+,H2E-N-875,Hygreen,,ENGIE S.A.,Less-Advanced,120,75,Electricity from electricity grid,Other (please sepcify in comment),186MW,2028,
+,H2E-N-877,GREEN MEIGA HYDROGEN,,IBERDROLA CLIENTES SAU,Less-Advanced,,,,,,,
+,H2E-N-992,GreenWilhelmshaven Electrolyser,,Uniper Hydrogen GmbH,Less-Advanced,1000,60,Electricity from electricity grid,Off-shore wind,,2027,
+,H2E-N-1012,Bay of Biscay - Phase 1,,PETROLEOS DEL NORTE S.A. (PETRONOR),Less-Advanced,876000,62.1,Electricity from electricity grid,Off-shore wind,,2027,
+,H2E-N-1030,PALOS DE LA FRONTERA II,,IBERDROLA CLIENTES SAU,Less-Advanced,360,65,Dedicated renewables,Solar PV,570 MW of new photovoltaic facility,2028,
+,H2E-N-1039,H2ELEKTRA HYDROGEN,,IBERDROLA CLIENTES SAU,Less-Advanced,137,65,Dedicated renewables,Solar PV,275,2028,
+,H2E-N-1082,H2V Thionville,,H2V,Less-Advanced,200,60,Electricity from electricity grid,Other (please sepcify in comment),250,2028,
+,H2E-N-1082,H2V Thionville,,H2V,Less-Advanced,200,60,Electricity from electricity grid,Other (please sepcify in comment),250,2030,
+,H2E-N-1150,AsturiasH2Valley,,H2 ABONO SA,Less-Advanced,850,,Electricity from electricity grid,Other (please sepcify in comment),2125,,
+,H2E-N-1150,AsturiasH2Valley,,H2 ABONO SA,Less-Advanced,150,,Electricity from electricity grid,Other (please sepcify in comment),375,2026,
+,H2E-N-1177,Green H2 Los Barrios,,"H2 LOS BARRIOS, SA",Less-Advanced,630,,Electricity from electricity grid,Off-shore wind,,2027,
+,H2E-N-1293,Cartagena large scale electrolyzer,,Repsol S.A.,Less-Advanced,100,62,Electricity from electricity grid,Off-shore wind,,2026,
+,H2E-N-1293,Cartagena large scale electrolyzer,,Repsol S.A.,Less-Advanced,500,62,Electricity from electricity grid,Off-shore wind,,2030,
+,H2E-N-1305,Tarragona Hydrogen Network Electrolyser,,Repsol S.A,Less-Advanced,150,62,Electricity from electricity grid,Off-shore wind,,2026,
+,H2E-N-1305,Tarragona Hydrogen Network Electrolyser,,Repsol S.A,Less-Advanced,1000,62,Electricity from electricity grid,Off-shore wind,,2030,
+,H2E-N-1353,Eneco Electrolyzer - Green Hydrogen plant,,N.V. Eneco,Less-Advanced,400,62.3,Dedicated renewables,Off-shore wind,1000,2029,
+,H2E-N-1353,Eneco Electrolyzer - Green Hydrogen plant,,N.V. Eneco,Less-Advanced,800,62.3,Dedicated renewables,Off-shore wind,1000,2035,

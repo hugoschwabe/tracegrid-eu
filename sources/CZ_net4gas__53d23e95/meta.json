@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>53d23e95",
+ "publisher": "NEWS4SHIPPERS Ãºnor 2026",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/aktuality-pro-obchodniky/news4shippers_february26.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:09Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "734112e5530f2bc26b64045db51875e1b310889b15e9db64fe41a80df53d844e",
+ "used_ua": "browser",
+ "raw_file": "news4shippers_february26.pdf",
+ "raw_bytes": 844783,
+ "sha256": "c75a1b0e446b7b1ba279cddb7c1173ba23fecf3e49659f6c00a50c21e86146bf",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

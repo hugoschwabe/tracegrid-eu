@@ -1,0 +1,25 @@
+{
+ "source_id": "IE:gasgrid_ie",
+ "publisher": "Gas Networks Ireland",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:21Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "d934281d9828e70ec1d0994fbe9eb35125a2f610f3599ecaa416acd065575565",
+ "raw_file": "index.html",
+ "raw_bytes": 105906,
+ "sha256": "8659e49f8e55e2dd30ff3b83b02690b7d9187c849283e94828550c852c30f867"
+}

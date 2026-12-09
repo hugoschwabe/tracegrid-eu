@@ -1,0 +1,31 @@
+{
+ "source_id": "FI:gasgrid>f3aa2008",
+ "publisher": "Terms and Conditions for Balancing Services â effective from 1.1.2026 (pdf)",
+ "tier": "A",
+ "countries": [
+  "FI"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://gasgrid.fi/wp-content/uploads/2026/03/Terms-and-Conditions-for-Balancing-Services-effective-from-1.1.2026-1.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "FI:gasgrid",
+ "accessed_at": "2026-11-11T19:47:16Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "7c82216f2812b5088893e8b4fccc0d936c162d553eefbc5fd7320fcb1f133c42",
+ "used_ua": "browser",
+ "raw_file": "Terms-and-Conditions-for-Balancing-Services-effective-from-1",
+ "raw_bytes": 450987,
+ "sha256": "ae821e515802f323e3001d86bab17647e6e9e4dbe2b11ca4f5b4148142b05fb0",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

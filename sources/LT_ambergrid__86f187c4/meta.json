@@ -1,0 +1,31 @@
+{
+ "source_id": "LT:ambergrid>86f187c4",
+ "publisher": "2026 04 29 VietovÄs klasiÅ³ teritorijÅ³ planas",
+ "tier": "A",
+ "countries": [
+  "LT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ambergrid.lt/data/public/uploads/2026/06/2026-04-29-vietoves-klasiu-teritoriju-plano-dalies-pakeitimas.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "LT:ambergrid",
+ "accessed_at": "2026-11-11T19:47:28Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "fe6d5b39dbe0536a9e9d3efc07a88ab318543746baf1c0ac90f3a477157f526a",
+ "used_ua": "browser",
+ "raw_file": "2026-04-29-vietoves-klasiu-teritoriju-plano-dalies-pakeitima",
+ "raw_bytes": 12000000,
+ "sha256": "da2d19213f4be167ad135c366fc0cd282dfc76aad4c1f39865792cfc84d420f3",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

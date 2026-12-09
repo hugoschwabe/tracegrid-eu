@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>755df15e",
+ "publisher": "Code Modification Forum 10062026  Download",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2026-10/Code-Modification-Forum-10062026.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:20Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "95b1868b6ce536ee7d536c90f133b31e56b932b5c495450d9a10d4e2617d4219",
+ "used_ua": "browser",
+ "raw_file": "Code-Modification-Forum-10062026.pdf",
+ "raw_bytes": 2128100,
+ "sha256": "bf79349e64496bf4d2c19de59fdcf0928ba8e59769a9c0fd288454dbcfe64909",
+ "pub_date": "2026-10-01",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

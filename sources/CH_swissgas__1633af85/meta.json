@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>1633af85",
+ "publisher": "Sicherheitsvorschriften Baustelle",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/Sicherheitsvorschriften_Baustelle.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:04Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "bcb74aa47674b50397894f3959c2cfbe99e6f0e095128014b21bdb57e28c5269",
+ "used_ua": "browser",
+ "raw_file": "Sicherheitsvorschriften_Baustelle.pdf",
+ "raw_bytes": 137993,
+ "sha256": "e5d29657af21a4149e0c5d68096fc4c224e9580271be73e8d64397725dd4783f",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

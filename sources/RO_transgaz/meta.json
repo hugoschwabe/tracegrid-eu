@@ -1,0 +1,31 @@
+{
+ "source_id": "RO:transgaz",
+ "publisher": "Transgaz",
+ "tier": "A",
+ "countries": [
+  "RO"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.transgaz.ro",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T19:25:06Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "d3f7634d301d2319e0284121af592330522f6b52ef3eb1d4d67b5d62694296b9",
+ "raw_file": "index.html",
+ "raw_bytes": 155957,
+ "sha256": "bfa82539ff298cec1cfddc015e9e932f5787bb357488cf6a842028d2091109b2",
+ "pub_date": "2020-09-01",
+ "date_source": "meta",
+ "rejection_reason": "publiziert 2020-09-01 (meta) - aelter 5 Jahre",
+ "date_scope": "portal",
+ "stale_flag": false,
+ "used_ua": "browser"
+}

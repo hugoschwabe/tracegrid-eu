@@ -1,0 +1,25 @@
+{
+ "source_id": "SK:srsg",
+ "publisher": "Slovenský plynárenský priemysel",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.spp.sk",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:26Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "9fb9148c02a4d68ceaa18ef84dce7f40f5c8e4b1173de96157439e7fd3b1c096",
+ "raw_file": "index.html",
+ "raw_bytes": 152043,
+ "sha256": "e72ff353ace27216d2032f99f4702cbe4f24a58782d3b002e9e20307ee055f87"
+}

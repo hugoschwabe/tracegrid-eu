@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>cd4092d4",
+ "publisher": "Addendum Rahmenbericht 2010-Versagensraten - 2025",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/Addendum_Rahmenbericht_2010-Versagensraten_-_2025.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "fcadc676cb67699a2998c9e9e4504e2ca4e51ef3153171792a869ea69416dbbb",
+ "used_ua": "browser",
+ "raw_file": "Addendum_Rahmenbericht_2010-Versagensraten_-_2025.pdf",
+ "raw_bytes": 37422,
+ "sha256": "fcadc676cb67699a2998c9e9e4504e2ca4e51ef3153171792a869ea69416dbbb",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

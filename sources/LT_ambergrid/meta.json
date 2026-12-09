@@ -1,0 +1,25 @@
+{
+ "source_id": "LT:ambergrid",
+ "publisher": "Amber Grid",
+ "tier": "A",
+ "countries": [
+  "LT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ambergrid.lt",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:24Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "72a33c4d0dba00ca37d57328754d9a3e518ceb73e6e2eb1fd23514dcecd571f1",
+ "raw_file": "index.html",
+ "raw_bytes": 61514,
+ "sha256": "114adb114d1b3ee1fdd32c032c09ffc54dd5dcd452decd74cb52398c94d677ea"
+}

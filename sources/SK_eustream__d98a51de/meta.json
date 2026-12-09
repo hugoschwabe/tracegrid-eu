@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>d98a51de",
+ "publisher": "PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2021 - 2030 (3,33 MB)",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2021_2030.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:48:00Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "e1526d96742b3d7f43089dfb76533278d72490be2aeaa12358614bccc09fb0cf",
+ "used_ua": "browser",
+ "raw_file": "eus_tyndp_2021_2030.pdf",
+ "raw_bytes": 3492208,
+ "sha256": "5f3a409443c51e09aa49b7154c3564d97660400a35aaf30579d6ff493b557ad6",
+ "pub_date": "2021-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

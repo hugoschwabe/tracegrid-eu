@@ -1,0 +1,31 @@
+{
+ "source_id": "LT:ambergrid>d25ace4a",
+ "publisher": "2026 03 03 apsaugos zonÅ³ plano dalies pakeitimas",
+ "tier": "A",
+ "countries": [
+  "LT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ambergrid.lt/data/public/uploads/2026/03/2026-03-03-apsaugos-zonu-plano-dalies-pakeitimas.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "LT:ambergrid",
+ "accessed_at": "2026-11-11T19:47:29Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "fb35f2747f2b835d82a7f36a6ef79cdb810034f6c4608f0c8ab5c1c6eed62e9a",
+ "used_ua": "browser",
+ "raw_file": "2026-03-03-apsaugos-zonu-plano-dalies-pakeitimas.pdf",
+ "raw_bytes": 12000000,
+ "sha256": "4fb1d695326d37def592ce0b757e02084fa293a5ec93fa02e559f93618d49068",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

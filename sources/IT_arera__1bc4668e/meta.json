@@ -1,0 +1,31 @@
+{
+ "source_id": "IT:arera>1bc4668e",
+ "publisher": "I bonus sociali elettrico e gas: stato di attuazione per lâanno 2024",
+ "tier": "A",
+ "countries": [
+  "IT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.arera.it/fileadmin/allegati/docs/25/436-2025-I-com.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IT:arera",
+ "accessed_at": "2026-11-11T19:47:21Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "ca06fe1ab3f041a159224964257e8344f45a87da6616aa4a04f5aa527935200e",
+ "used_ua": "browser",
+ "raw_file": "436-2025-I-com.pdf",
+ "raw_bytes": 1245232,
+ "sha256": "e7d165d325698a7919bcf6bb27771bd49e9057acb993a6dab515d514a81a2eec",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

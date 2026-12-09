@@ -1,0 +1,25 @@
+{
+ "source_id": "NO:gasnor",
+ "publisher": "Gassco",
+ "tier": "A",
+ "countries": [
+  "NO"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gassco.no",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:23Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "65a6314feefc154d692832a72d56aeb1a476a3d1bff6f21c2406f330576b33f9",
+ "raw_file": "index.html",
+ "raw_bytes": 133986,
+ "sha256": "ca567f7d6f8683ae85ba52f64e3751a9d5a5f7672db3206c082a7a953b9ca29a"
+}

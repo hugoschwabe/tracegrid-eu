@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>ad71e553",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/report/the-impact-of-the-european-health-data-space-regulation-and-the-open-data-directive-on-citizens-report.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:02Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "c2de4ab4a4d8aab1c049a9be675475571893d169fee8d88b2079ef22ed361f48",
+ "used_ua": "browser",
+ "raw_file": "the-impact-of-the-european-health-data-space-regulation-and-",
+ "raw_bytes": 718255,
+ "sha256": "3cf97058797e08f9163c647aeb045a843a471d04d40d83438091c84e42b63af6",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

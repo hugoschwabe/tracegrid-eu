@@ -1,0 +1,25 @@
+{
+ "source_id": "BG:bulgartransgaz",
+ "publisher": "Bulgartransgaz",
+ "tier": "A",
+ "countries": [
+  "BG"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.bulgartransgaz.bg",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:20Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "f5e77e036f995736357cb2cfbb5db9680c950c93b60ca9136cee3836d93160b7",
+ "raw_file": "index.html",
+ "raw_bytes": 59869,
+ "sha256": "f5e77e036f995736357cb2cfbb5db9680c950c93b60ca9136cee3836d93160b7"
+}

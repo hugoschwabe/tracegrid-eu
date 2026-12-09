@@ -1,0 +1,31 @@
+{
+ "source_id": "BE:fluxys>287fb27d",
+ "publisher": "Fluxys",
+ "tier": "A",
+ "countries": [
+  "BE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-belgium/corporate/position-papers/insights-integrated-model/fluxys-belgium_2025_en_executive-summary.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "BE:fluxys",
+ "accessed_at": "2026-11-11T19:47:04Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "ee9a00379ec03495199c6586ddb9f94bd6322f03a6de3bacef48751f9647f450",
+ "used_ua": "browser",
+ "raw_file": "fluxys-belgium_2025_en_executive-summary.pdf",
+ "raw_bytes": 3558870,
+ "sha256": "c30034a31b2b83201db11d65b0c45b74b3e14cafdc3e2a311d0d103c7cad9b14",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>513c356a",
+ "publisher": "OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2025 - 2034 (232 kB)",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/urso_eus-tyndp-2025_2034.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:47:57Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "abc4b517f38cdbb6bf2d789c5d9258a52746b61856eb47c14e95704bf8da270c",
+ "used_ua": "browser",
+ "raw_file": "urso_eus-tyndp-2025_2034.pdf",
+ "raw_bytes": 278367,
+ "sha256": "3cdae9b581bc241d95d630e654e50fa7cf43d918cad43e68530d2ddc5e59b0b8",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

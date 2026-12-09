@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>ac043e5f",
+ "publisher": "OdpoveÄ ÃRSO k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2022 - 2031 (319 kB)",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_odpoved_urso_tyndp_2022_2031.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:47:58Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "b7d04c55f9f9205fbf047df6e4f4cad88cb0898442f4b23751cd79ba64b7aaa0",
+ "used_ua": "browser",
+ "raw_file": "eus_odpoved_urso_tyndp_2022_2031.pdf",
+ "raw_bytes": 326641,
+ "sha256": "ae37683abef149036b9e19c4136607ed08e65b4e9cc1bf4ff74e18ed70269bdd",
+ "pub_date": "2022-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

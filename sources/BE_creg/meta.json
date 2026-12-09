@@ -1,0 +1,25 @@
+{
+ "source_id": "BE:creg",
+ "publisher": "CREG",
+ "tier": "A",
+ "countries": [
+  "BE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.creg.be",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:19Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "4c2cf864cb6aa4149a9edd4f45b4e4d85e35bee84d4c436ff829a288a353d17f",
+ "raw_file": "index.html",
+ "raw_bytes": 9727,
+ "sha256": "4c2cf864cb6aa4149a9edd4f45b4e4d85e35bee84d4c436ff829a288a353d17f"
+}

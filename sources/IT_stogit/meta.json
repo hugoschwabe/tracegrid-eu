@@ -1,0 +1,25 @@
+{
+ "source_id": "IT:stogit",
+ "publisher": "Stogit (UGS)",
+ "tier": "A",
+ "countries": [
+  "IT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.stogit.it",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:21Z",
+ "http_status": 200,
+ "content_type": "text/html;charset=utf-8",
+ "sha256_head": "cfafaee7a0677dbbe9efb65f90a27bc246b7a20592b8c0fe36259c320648309a",
+ "raw_file": "index.html",
+ "raw_bytes": 46270,
+ "sha256": "cfafaee7a0677dbbe9efb65f90a27bc246b7a20592b8c0fe36259c320648309a"
+}

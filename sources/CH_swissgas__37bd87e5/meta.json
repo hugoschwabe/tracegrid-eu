@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>37bd87e5",
+ "publisher": "Erdgaseigenschaften 2022",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/Training/Cornelia/Erdgaseigenschaften_2022_SG_D.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "fd49952bd3f942cd5c51b91a1a1fe0b7a46441032a3ded3d3f1fa74b9223bc69",
+ "used_ua": "browser",
+ "raw_file": "Erdgaseigenschaften_2022_SG_D.pdf",
+ "raw_bytes": 135873,
+ "sha256": "da0084dae57e1429551f9ada6a35d0dd19a435709ec6b2aebf8509b370a9bc0b",
+ "pub_date": "2022-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

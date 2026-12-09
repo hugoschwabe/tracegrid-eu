@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>c44692c0",
+ "publisher": "âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2020 – 2029",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/rozvojove-plany/ntyndp20-29_cz_191209.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:11Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "249c4375308673f12aafb42509353b7aee1dde964737cfea6982d2057f8aa44a",
+ "used_ua": "browser",
+ "raw_file": "ntyndp20-29_cz_191209.pdf",
+ "raw_bytes": 1799369,
+ "sha256": "421bcef19c9d913708b3d4d7d67f7b3964778632173501c7723f25ffb90a5ea5",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

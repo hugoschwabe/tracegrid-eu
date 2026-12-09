@@ -1,0 +1,25 @@
+{
+ "source_id": "BE:fluxys",
+ "publisher": "Fluxys",
+ "tier": "A",
+ "countries": [
+  "BE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.fluxys.com",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:18Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "270f8b78f7cf623cd12bd81cda792f01397319e764fef45c7ae0b73d35cb8a81",
+ "raw_file": "index.html",
+ "raw_bytes": 73463,
+ "sha256": "7ba6ce854be40eda2be28dcb633930f77cad31fbd1d0bd7dd6c6ac22dee5c33d"
+}

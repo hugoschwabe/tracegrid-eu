@@ -1,0 +1,22 @@
+{
+ "source_id": "entsog_maps",
+ "publisher": "ENTSOG Maps",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "cs"
+ ],
+ "url": "https://www.entsog.eu/maps",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "1a269ec6730dc3a7ddfd9d80299e6c7b6fb655d7abed31b0ac33d570a06af2a4",
+ "raw_file": "maps",
+ "raw_bytes": 53550,
+ "sha256": "1a269ec6730dc3a7ddfd9d80299e6c7b6fb655d7abed31b0ac33d570a06af2a4"
+}

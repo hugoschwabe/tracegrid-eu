@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>e96e4f38",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/report/report-2025-odm-best-practices.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:04Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "49d11b5a82119fabd283c95e5ac3c66a5e10fc9a66e68a9523f7fd971ae0ec21",
+ "used_ua": "browser",
+ "raw_file": "report-2025-odm-best-practices.pdf",
+ "raw_bytes": 1494747,
+ "sha256": "3dc173092f2546b402de5653d6a0e7be7006bf5a8d9c65ab47c986eaacac310b",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

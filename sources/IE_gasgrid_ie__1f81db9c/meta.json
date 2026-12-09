@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>1f81db9c",
+ "publisher": "Gas Networks Ireland Governance Framework",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2025-08/GNI-Governance-Framework.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:16Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "d140bc87461d2c7884ae9144599334b462c1e6ad3777effcd3020665d405820f",
+ "used_ua": "browser",
+ "raw_file": "GNI-Governance-Framework.pdf",
+ "raw_bytes": 367091,
+ "sha256": "116d2c53280cf5e276875f22a9de7d58a21ad5782eeb11fd87ae12a1c5c48057",
+ "pub_date": "2025-07-24",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

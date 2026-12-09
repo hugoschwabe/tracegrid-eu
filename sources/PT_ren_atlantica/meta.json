@@ -1,0 +1,25 @@
+{
+ "source_id": "PT:ren_atlantica",
+ "publisher": "RNT Atlântica",
+ "tier": "A",
+ "countries": [
+  "PT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ren.pt",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "193498c3e97608fc476d6c7d376a6545c58d4e0a3a3b519fbf9b73931cce2ebb",
+ "raw_file": "index.html",
+ "raw_bytes": 171884,
+ "sha256": "2ff2bcf83b3a3b64e463fe60daf53ed53d03a8a22f1660ea83bbd4035b1ad38a"
+}

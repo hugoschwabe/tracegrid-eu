@@ -1,0 +1,25 @@
+{
+ "source_id": "LU:creos",
+ "publisher": "Creos",
+ "tier": "A",
+ "countries": [
+  "LU"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.creos.net",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:24Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "ba107b0746a3cfbd1fd3023e0c6ec4968559f8ec44081ec4cb2ae0c2d6d7cbfe",
+ "raw_file": "index.html",
+ "raw_bytes": 68981,
+ "sha256": "ec43ad8f1b4c5490b2f6415766f907d545e0fee397fbb5a96f50cdd8ff80ecc3"
+}

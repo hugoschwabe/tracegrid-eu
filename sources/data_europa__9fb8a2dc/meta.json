@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>9fb8a2dc",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/report/report-measuring-open-data-impact_0.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:02Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "b8cff1b640ce57b0cb14296f163cfd04ffaa432e8873c6497887656f10d4cd06",
+ "used_ua": "browser",
+ "raw_file": "report-measuring-open-data-impact_0.pdf",
+ "raw_bytes": 1630813,
+ "sha256": "6a72ea537297e04e7948b5cb7dc34b336940068ad85b1df0b170341922e951c6",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>fd411eb5",
+ "publisher": "Download pathway to a net zero carbon network",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/docs/renewable/Pathway-to-a-Net-Zero-Carbon-Network.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:21Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "b42d502b4ea238824a704ce8cbc4c00a5c4bc098decab36b45a5407cdc45a718",
+ "used_ua": "browser",
+ "raw_file": "Pathway-to-a-Net-Zero-Carbon-Network.pdf",
+ "raw_bytes": 2000391,
+ "sha256": "1361df3b25ed0ef0227768b75d5470631b4699019fa5929762a871ce0575bb60",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

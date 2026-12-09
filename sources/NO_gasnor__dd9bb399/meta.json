@@ -1,0 +1,31 @@
+{
+ "source_id": "NO:gasnor>dd9bb399",
+ "publisher": "Last ned kartet i PDF",
+ "tier": "A",
+ "countries": [
+  "NO"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://gassco.eu/wp-content/uploads/2026/07/Gassco-Plakat50x70-2026-v2_04.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "NO:gasnor",
+ "accessed_at": "2026-11-11T19:47:22Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "1c5f87b5910fba640530155a7906805fe65b401d3edb13dd56181c59342ff19c",
+ "used_ua": "browser",
+ "raw_file": "Gassco-Plakat50x70-2026-v2_04.pdf",
+ "raw_bytes": 256988,
+ "sha256": "0e676f6bf0ae5663295687694f9b3d95b5f521b60be41eb6067a42513ef6e6a3",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

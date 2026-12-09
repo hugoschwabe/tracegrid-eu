@@ -1,0 +1,31 @@
+{
+ "source_id": "FI:gasgrid>f045f114",
+ "publisher": "Call for Tender for Balancing Services July 2026 (pdf)",
+ "tier": "A",
+ "countries": [
+  "FI"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://gasgrid.fi/wp-content/uploads/2026/06/Call-for-Tender-for-Balancing-Services-July-2026.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "FI:gasgrid",
+ "accessed_at": "2026-11-11T19:47:16Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "1c9407527a196a482eaaa230b230cc2703d893755ee9c47ab8c2868a9f08a5a6",
+ "used_ua": "browser",
+ "raw_file": "Call-for-Tender-for-Balancing-Services-July-2026.pdf",
+ "raw_bytes": 90751,
+ "sha256": "7f696ad2c0bed1dcb0bc7589e8e9ff001efeb2762f949c5f15e181bdc7bf72f1",
+ "pub_date": "2026-06-15",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

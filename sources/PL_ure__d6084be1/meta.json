@@ -1,0 +1,31 @@
+{
+ "source_id": "PL:ure>d6084be1",
+ "publisher": "Generuj PDF z tej stronie",
+ "tier": "A",
+ "countries": [
+  "PL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ure.gov.pl/pl/energia-elektryczna/plany-rozwoju/8004,Wytyczne-Prezesa-Urzedu-Regulacji-Energetyki-co-do-kierunku-rozwoju-sieci-i-real.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "PL:ure",
+ "accessed_at": "2026-11-11T19:47:29Z",
+ "http_status": 200,
+ "content_type": "application/octet-stream",
+ "sha256_head": "6ddf5c2023a2af4b4bae0212e39ff7bb2c36f47791a0224b2956bb67854d23c4",
+ "used_ua": "browser",
+ "raw_file": "8004_Wytyczne-Prezesa-Urzedu-Regulacji-Energetyki-co-do-kier",
+ "raw_bytes": 63147,
+ "sha256": "5b2185a0b358465f23486a66bb6b55408c392cf33a70dd1bbb9df79b3fe6944b",
+ "pub_date": "2026-11-11",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,25 @@
+{
+ "source_id": "FR:terega",
+ "publisher": "Terega",
+ "tier": "A",
+ "countries": [
+  "FR"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.terega.fr",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:23Z",
+ "http_status": 200,
+ "content_type": "text/html",
+ "sha256_head": "4e97b0ee3481d033e2281e6cf1921b33c71bd535bbd0060e50182a68561e1559",
+ "raw_file": "index.html",
+ "raw_bytes": 645045,
+ "sha256": "8e1c5619a6b1b7440ab30e15d9a83e2e1d75fb7cae9b34d11422d3bfa7f94f7e"
+}

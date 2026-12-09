@@ -1,0 +1,31 @@
+{
+ "source_id": "BE:fluxys>636fc633",
+ "publisher": "Fluxys",
+ "tier": "A",
+ "countries": [
+  "BE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-belgium/corporate/finance/annualfinancialreport/2025/fluxys_belgium_ra_2025_en_lowres.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "BE:fluxys",
+ "accessed_at": "2026-11-11T19:47:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "36db1d974eb48a41aa6273df22e48dc3af46b1772e49481c8c830c310a998e99",
+ "used_ua": "browser",
+ "raw_file": "fluxys_belgium_ra_2025_en_lowres.pdf",
+ "raw_bytes": 7058873,
+ "sha256": "241ea97eeb0e9f1a9213337549c6a2a42297bbf7b692f4ba9f8a2928ab09b006",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

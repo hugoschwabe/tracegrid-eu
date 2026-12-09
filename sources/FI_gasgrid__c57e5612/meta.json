@@ -1,0 +1,31 @@
+{
+ "source_id": "FI:gasgrid>c57e5612",
+ "publisher": "TÃ¤smennykset tasehallintapalvelujen soveltamisesta (pdf)",
+ "tier": "A",
+ "countries": [
+  "FI"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://gasgrid.fi/wp-content/uploads/2026/03/TSO_250220.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "FI:gasgrid",
+ "accessed_at": "2026-11-11T19:47:15Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "ebc67c05a3bf8db51f5a03161e9e2b16da9c0662fbffb3d00ac1b56398e4d128",
+ "used_ua": "browser",
+ "raw_file": "TSO_250220.pdf",
+ "raw_bytes": 121566,
+ "sha256": "862781796b89018447194d23794e58de29a7852354db4597c9f4f733b13fc049",
+ "pub_date": "2020-02-25",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

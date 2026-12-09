@@ -1,0 +1,31 @@
+{
+ "source_id": "PL:ure>760d429d",
+ "publisher": "Kwestionariusz            pdf, 289.84 KB, 30.01.2026",
+ "tier": "A",
+ "countries": [
+  "PL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ure.gov.pl/download/9/16019/Kwestionariuszee.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "PL:ure",
+ "accessed_at": "2026-11-11T19:47:28Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "1c991619778b336706a03f9c7223ce692be94bede5fbae17c9d7bb964397dbbf",
+ "used_ua": "browser",
+ "raw_file": "Kwestionariuszee.pdf",
+ "raw_bytes": 296795,
+ "sha256": "e1a5b9dc2fff64dd159f19870df36c4f17120e5dbed8f47a0b5da7bee11520e0",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

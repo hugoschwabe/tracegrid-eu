@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>ENTSOG - TP</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="entsog-poc/config/environment" content="%7B%22modulePrefix%22%3A%22entsog-poc%22%2C%22environment%22%3A%22production%22%2C%22rootURL%22%3A%22%2F%22%2C%22locationType%22%3A%22hash%22%2C%22settings%22%3A%7B%22format%22%3A%7B%22date%22%3A%22DD%2FMM%2FYYYY%22%2C%22datetime%22%3A%22DD%2FMM%2FYYYY%20HH%3Amm%22%2C%22time%22%3A%22HH%3Amm%22%7D%7D%2C%22FEATURES%22%3A%7B%22jquery-integration%22%3Atrue%7D%2C%22EmberENV%22%3A%7B%22EXTEND_PROTOTYPES%22%3A%7B%22Date%22%3Afalse%7D%2C%22FEATURES%22%3A%7B%7D%2C%22_APPLICATION_TEMPLATE_WRAPPER%22%3Afalse%2C%22_JQUERY_INTEGRATION%22%3Afalse%2C%22_NO_IMPLICIT_ROUTE_MODEL%22%3Atrue%2C%22_TEMPLATE_ONLY_GLIMMER_COMPONENTS%22%3Atrue%7D%2C%22APP%22%3A%7B%22name%22%3A%22entsog-poc%22%2C%22version%22%3A%220.0.0%2B3cf3f000%22%7D%2C%22api%22%3A%7B%22host%22%3A%22https%3A%2F%2Ftransparency.entsog.eu%22%2C%22namespace%22%3A%22api%2Fv1%22%7D%2C%22user%22%3A%7B%22host%22%3A%22https%3A%2F%2Ftransparency.entsog.eu%22%2C%22namespace%22%3A%22api%22%7D%2C%22umm%22%3A%7B%22host%22%3A%22https%3A%2F%2Ftransparency.entsog.eu%22%2C%22namespace%22%3A%22api%22%7D%7D" />
+
+    
+    <!-- jQuery FIRST -->
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+    <!-- Bootstrap 5 bundle (includes Popper v2) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2/dist/umd/popper.min.js"></script>
+
+    <!-- Bootstrap Datepicker -->
+    <link rel="stylesheet" href="https://unpkg.com/bootstrap-datepicker@1.9.0/dist/css/bootstrap-datepicker.min.css" />
+
+    <!-- Leaflet (modern version) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.fullscreen@1.6.0/Control.FullScreen.css"/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" ></script> 
+    <script src="https://unpkg.com/leaflet.fullscreen@1.6.0/Control.FullScreen.js" ></script>
+
+
+
+    <!-- Leaflet Coordinates -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.coordinates@0.1.5/dist/Leaflet.Coordinates-0.1.5.css" />
+    <!-- <script src="https://cdn.jsdelivr.net/npm/leaflet.coordinates@0.1.5/dist/Leaflet.Coordinates-0.1.5.min.js" defer></script>-->
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Lato:100,300,400,700,900,100italic,300italic,400italic,700italic,900italic">
+
+    <link rel="stylesheet" href="/assets/vendor.css" >
+    <link rel="stylesheet" href="/assets/entsog-poc.css" >
+    <link rel="stylesheet" href="/assets/css/operators_download.css" >
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/all.css">
+
+    
+
+    <!-- Matomo Analytics -->
+     <script>
+      var _paq = window._paq = window._paq || [];
+      _paq.push(['trackPageView']);
+      _paq.push(['enableLinkTracking']);
+      (function() {
+        var u = "//matomo.entsog.eu/";
+        _paq.push(['setTrackerUrl', u+'matomo.php']);
+        _paq.push(['setSiteId', '1']);
+        var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+        g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
+      })();
+    </script> 
+    <!-- End Matomo Code -->
+  </head>
+
+  <body>
+    
+    
+    <!--<script src="/assets/vendor.js" defer integrity="sha256-RGfCxDLKgru/cHDNUl28NgQOV6wFWo1mQ3BElzHoXjs= sha512-lP5rrQeSiFgfitFB6bXZzKZW9XaN57/4jj1i1/H39C5/5AL2fT6GL9tIf6Yderplwe1bmN2r0IBguzcDpWAhPQ==" ></script>
+    <script src="/assets/entsog-poc.js" defer integrity="sha256-gVZG5b2l3WXaWVjgagVGob0s1sFALwzKo0LBc+eTEWU= sha512-y3bcPVPSXTua3jj0Q+4XfRCavJJWnDqbB1Wi0blJarUY1rLEdVotUcDN4GecNg1hB7oaZhtM7mchhkni5/Ov7g==" ></script>-->
+    <!-- Ember vendor bundle FIRST -->
+    <script src="/assets/vendor.js" ></script>
+<script src="/assets/chunk.965.6f57c8320b555eb0aac9.js" ></script>
+<script src="/assets/chunk.524.fb8d15efa48f6ef4b211.js" ></script>
+  
+
+
+      <!-- Bootstrap AFTER vendor.js -->
+      
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jQuery-slimScroll/1.3.8/jquery.slimscroll.min.js"></script>
+    <script src="https://unpkg.com/bootstrap-datepicker@1.9.0/dist/js/bootstrap-datepicker.min.js"></script>
+
+
+
+    <!-- FullCalendar (v3 requires global moment + jQuery) -->
+    <link rel="stylesheet" href="https://unpkg.com/fullcalendar@3.10.1/dist/fullcalendar.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+    <script src="https://unpkg.com/fullcalendar@3.10.1/dist/fullcalendar.min.js"></script>
+
+    <script src="/assets/entsog-poc.js" defer ></script>
+
+    <div id="ember-bootstrap-wormhole"></div>
+    <script src="https://webapp-tp-chatbot-b8ama6chcnh4huez.westeurope-01.azurewebsites.net/static/widget.js"></script>
+
+  </body>
+</html>

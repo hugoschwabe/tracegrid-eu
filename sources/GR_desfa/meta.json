@@ -1,0 +1,31 @@
+{
+ "source_id": "GR:desfa",
+ "publisher": "DESFA",
+ "tier": "A",
+ "countries": [
+  "GR"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.desfa.gr",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T19:25:06Z",
+ "http_status": 200,
+ "rejection_reason": "HTTP 403",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "cfa8d0bb6369997f6017f00f895867f85bcbb45a30cae5cef16818c9d544bd9d",
+ "used_ua": "browser",
+ "raw_file": "index.html",
+ "raw_bytes": 243207,
+ "sha256": "11a90d3c149127ebb536d6d64f7710b6bd186a87170fe71844eaa57cd713e59b"
+}

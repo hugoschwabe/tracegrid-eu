@@ -1,0 +1,50 @@
+General comments on draft TYNDP 2024 projects,,,,,,
+,,,,,,
+Reporting NRA's Member State,General comments and remarks on projects listed in draft TYNDP 2024,ACER comments on the NRA input,,,,
+Croatia,"Latest Croatian 10-year NDP 2021-2030 was adopted by HERA in December 2020.
+
+Afterwards, Croatian TSO Plinacro Ltd. has proposed a draft of the new 10-year NDP 2023-2032 but it has been afterwards withdrawn by the Croatian TSO.
+
+Therefore, taking into account the latest 10-year NDP 2021-2030 approved by HERA and the relevant data in the Excel file Draft_TYNDP_2024_-_Project_Submissions, it results with discrepancy related to the Year of Commissioning for the Croatian projects with cross-border relevance, which are listed in the aforementioned  latest NDP 2021-2030 and in the draft Excel TYNDP 2024.","More specific inputs in the ""Project specific comments"" sheet",,,,
+Germany,"There is currently neither an approved integrated NDP for gas and hydrogen nor an approved hydrogen core network, nor has an application been submitted. A comparison and, above all, an assessment are therefore difficult. We must therefore refrain from commenting on individual projects (tabular feedback or similar).
+However, after comparing the listed natural gas projects for Germany, we have no reservations.
+We would like to point out that the naming and description of individual projects was often not sufficient for a review. This applies in particular to projects that were not (correctly) assigned to either the NDP or the draft application for a hydrogen core network. If, for example, the project H2L-A-863, Blue Danube, is about lorry transport of hydrogen, this does not represent a pipeline infrastructure and should not be included in the TYNDP in our opinion.",,,,,
+Portugal,"Most of TYNDP 2024 projects are included in the last NDP proposal  presented in 2023 according to the national legislation, but that proposal hasn't been approved._x000D_
+_x000D_
+Two of the portuguese projects in TYNDP 2024 were not known by ERSE until now and were not included in the last NDP proposal.",,,,,
+Spain,"CNMC has no powers in the H2 infrastructure planning and has not received information on H2 projects beyond the H2 road map and the Spanish National Energy and Climate Plan 2023-2030 Draft. The latter document introduces H2 production objectives for industry and transport and some references to the Iberian Hydrogen Corridor and H2MED projects. Spain does not have a NDP for the H2 yet. However, some of last year's law provisions have called for Spanish TSO, Enagas, to prepare a proposal for ten-year hydrogen backbone infrastructure plan that shall be turned into the Ministry for the Ecological Transition and the Demographic Challenge before April 29th, 2024.",,,,,
+Italy,"When it comes to the projects ""TRA-A-1194 - Sardinia Methanization"" and ""LNG-A-304- Italy-Sardinia Virtual Pipeline"", meant to provide natural gas to the island, it is worth noting that the expected investment costs could established once the infrastructure configuration is determined by implementing decree.",,,,,
+,,,,,,
+,,,,,,
+Project-specific comments on draft TYNDP 2024 projects,,,,,,
+Reporting NRA's Member State,Draft TYNDP 2024 Project code,Sheet in draft TYNDP 2024 project data file, Data field in draft TYNDP 2024 file,Data value in draft TYNDP 2024 file,Data value corrected by NRA,NRA comments on (corrected) data
+Austria,TRA-N-766,Project_Main_Info,NDP Number,"GCA2015/08,GCA 2020/02,GCA 2020/03,GCA 2020/04",GCA2015/08,"Listing all of these NDP-projects means, that they are competing with each other since all of them concerning a capacity increase at entrypoint Murfeld.  Furthermore has the NDP-project GCA2015/08 the highest CAPEX and is technically the most complex solution."
+Austria,TRA-N-766,TRA,Diameter (mm),700,600,
+Austria,H2T-N-1354,H2T,Nominal Diameter (mm),700,500,
+Austria,H2T-N-1354,H2T,Comissioning Year,2030,2035,
+Austria,H2T-N-1354,H2T,New/Repurposed,New,Repurposed,
+Austria,H2T-A-757,Project_Main_Info,NDP Number,"GCA 2022/02, GCA 2022/03","GCA 2022/02, GCA 2022/03, GCA 2022/05",
+Austria,H2T-A-757,Project_Main_Info,Project CAPEX  (in million €),912,741,Due to synergy effects with project GCA 2022/01 cost reductions might be possible.
+Austria,H2T-A-757,H2T,New/Repurposed,New,New & Repurposed,The pipeline for H2-transportation consists partly of new build but also of repurposed pipeline
+Austria,H2T-A-757,H2T,Section Length (km),200,340,"The total length consists of 340 km, the new build 200 km."
+Croatia,TRA-A-86,Project_Main_Info,Project Commissioning Year Last,2030,2024,According to the last approved NDP 2021-2030
+Croatia,TRA-A-75,Project_Main_Info,Project Commissioning Year Last,2026,2028,According to the last approved NDP 2021-2030
+Croatia,TRA-N-1058,Project_Main_Info,Project Commissioning Year Last,2030,2028,According to the last approved NDP 2021-2030
+Croatia,H2T-A-302,Project_Main_Info,Project Commissioning Year Last,2026,2024,According to the last approved NDP 2021-2030
+Croatia,H2T-A-303,Project_Main_Info,Project Commissioning Year Last,2028,2027,According to the last approved NDP 2021-2030
+Croatia,H2T-A-66,Project_Main_Info,Project Commissioning Year Last,2027,2026,According to the last approved NDP 2021-2030
+Croatia,H2T-A-68,Project_Main_Info,Project Commissioning Year Last,2029,2025,According to the last approved NDP 2021-2030
+Croatia,H2T-A-70,Project_Main_Info,Project Commissioning Year Last,2030,2028,According to the last approved NDP 2021-2030
+Croatia,TRA-A-86,CBCA_and_CEF,CBCA Decision,"No, we have not submitted an investment request yet, and we have not yet decided whether we will submit or not","Yes, we have submitted an investment request and have received a decision",
+Croatia,TRA-A-86,CBCA_and_CEF,CBCA Decision Date,,45162,
+Croatia,TRA-A-86,CBCA_and_CEF,CBCA decision website,,https://www.hera.hr/hr/docs/2023/CBCA_Statement_2023-09-28.pdf,
+Croatia,TRA-A-86,CBCA_and_CEF,Benefiting Countries,,"Croatia, Slovenia, Austria",
+Croatia,TRA-A-86,CBCA_and_CEF,Grant for works,,Yes,
+Croatia,TRA-A-86,CBCA_and_CEF,Amount received for works (mil. EUR),,0,
+Croatia,TRA-A-86,CBCA_and_CEF,Intention to apply for CEF,,Already applied,
+Germany, H2L-A-863,,,,,"The project H2L-A-863, Blue Danube, is about lorry transport of hydrogen, this does not represent a pipeline infrastructure and should not be included in the TYNDP in our opinion."
+Hungary,H2T-A-1206,H2T,,,,"Note: The CAPEX amount submitted by FGSZ to the draft TYNDP2024 is different than what's noted on the latest NDP. However, after discussion with FGSZ, the correct CAPEX is the one in this draft TYNDP."
+Hungary,H2T-A-1259,H2T,,,,"Note: The CAPEX amount submitted by FGSZ to the TYNDP2024 is different than what's noted on the latest NDP. However, after discussion with FGSZ, the correct CAPEX is the one in this draft TYNDP."
+Latvia,H2T-A-1280,H2T,----,"""Time Schedule"" sheet, Column ""H"" - 05.01.2024.",2023.,"PreFeasibility studies starts 05.01.2024., but in NDP mentioned - 2023."
+Latvia,H2T-A-1280,H2T,----,"""Time Schedule"" sheet, Column ""U'' - 09.2027.",2026.,"Construction starts 09.2027., but in NDP - 2026."
+Italy,TRA-F-439,Project_Main_Info,Project Commissioning Year First,2022,2026,"According to SGI development plan, the date of commissioning is expected in december 2026."

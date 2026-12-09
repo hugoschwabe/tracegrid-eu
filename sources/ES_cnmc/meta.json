@@ -1,0 +1,25 @@
+{
+ "source_id": "ES:cnmc",
+ "publisher": "CNMC",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:21Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "46d8c69bc729b1c682a39fa97b508d3add7c15cd6dca5898d06f035a12bf04ca",
+ "raw_file": "index.html",
+ "raw_bytes": 140273,
+ "sha256": "9219f8a30ed34eb3420724949a05d2fe1a8fec4a68d33990809898380ac9742e"
+}

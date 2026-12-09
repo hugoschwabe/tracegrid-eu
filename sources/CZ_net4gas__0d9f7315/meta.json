@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>0d9f7315",
+ "publisher": "âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2021 - 2030",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/rozvojove-plany/ntyndp21-30_cz_201110schvalen.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:30Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "b94cc42f3c65bd3d4aa365be198e2859fee0ff4febc802d5422daad500fea954",
+ "used_ua": "browser",
+ "raw_file": "ntyndp21-30_cz_201110schvalen.pdf",
+ "raw_bytes": 1754711,
+ "sha256": "3bc1bd8824bbdd75a62d31d6c2f0f214c7e3b828cb23c43e16cf05f918dab3a1",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

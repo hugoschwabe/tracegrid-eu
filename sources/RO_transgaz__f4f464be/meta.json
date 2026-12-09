@@ -1,0 +1,31 @@
+{
+ "source_id": "RO:transgaz>f4f464be",
+ "publisher": "Descarca",
+ "tier": "A",
+ "countries": [
+  "RO"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.transgaz.ro/sites/default/files/Downloads/plan_de_mentenanta_planificat_2021-cdt-roen.xls",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "RO:transgaz",
+ "accessed_at": "2026-11-11T20:40:51Z",
+ "wayback_url": "http://web.archive.org/web/20230803093255/https://www.transgaz.ro/sites/default/files/Downloads/plan_de_mentenanta_planificat_2021-cdt-roen.xls",
+ "wayback_ts": "20230803093255",
+ "rejection_reason": "HTTP 503 - via wayback",
+ "pub_date": "2021-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false,
+ "raw_file": "plan_de_mentenanta_planificat_2021-cdt-roen.xls",
+ "raw_bytes": 9437,
+ "content_type": "text/html",
+ "sha256": "f164b8a0e423d0dbd79d8fec6b6c25b63c2f22c73cfaa893d1afb44a14ba591c"
+}

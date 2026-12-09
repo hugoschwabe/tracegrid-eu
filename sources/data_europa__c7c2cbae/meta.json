@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>c7c2cbae",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/report/report-odm-assessment-method-study.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:02Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "3516cad73b06f45a5251670789f66b25f6f35e95380b86c05cfe222c1ca46964",
+ "used_ua": "browser",
+ "raw_file": "report-odm-assessment-method-study.pdf",
+ "raw_bytes": 978298,
+ "sha256": "ade88aba086dc0732aee232bc16311e998998edb713238fa599b2a0aab08b186",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>3e10b338",
+ "publisher": "NEWS4SHIPPERS Äerven 2026",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/images/cz/home/aktuality-pro-obchodniky/news4shippers-cerven-2026/news4shippers_june2026_screenversion.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:08Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "0aaf156b3f7be6de7fadd09e4debc6d956b4708ee64df061bbd84e139c610af6",
+ "used_ua": "browser",
+ "raw_file": "news4shippers_june2026_screenversion.pdf",
+ "raw_bytes": 2674795,
+ "sha256": "65fbb45dc27c0016460d04cd25afd0da887d4c1fdd0478d8a65bb9f6df447ee4",
+ "pub_date": "2026-06-25",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

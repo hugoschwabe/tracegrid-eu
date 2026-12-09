@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>a7983a8c",
+ "publisher": "âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2019 - 2028 Dokument schvÃ¡len ERÃ dne 19.12.2018.",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/rozvojove-plany/ntyndp19-28_cz_181031schvalen.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:09Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "214c29afe6b82349217f909c3bbbdb77ff4954648777f67c5ba636fc345825c8",
+ "used_ua": "browser",
+ "raw_file": "ntyndp19-28_cz_181031schvalen.pdf",
+ "raw_bytes": 1750176,
+ "sha256": "97c7f3b79c4878f68d4ce44ade7c45a8813fb9a82ced36667253e36c798cb365",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

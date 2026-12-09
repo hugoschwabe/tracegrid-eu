@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>66785704",
+ "publisher": "Download meter location and reinstatement guide",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/docs/meter/Meter-Location-and-Reinstatement-Guide.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:17Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "e52b3224fe35ebd8f7a0fe77256be23616ff123717e134ef4dc850c2287f7c1a",
+ "used_ua": "browser",
+ "raw_file": "Meter-Location-and-Reinstatement-Guide.pdf",
+ "raw_bytes": 616671,
+ "sha256": "38d136a2d530113eff38da5f8b60548190bd5dfb37cc6517b5101090db096122",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

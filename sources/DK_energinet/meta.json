@@ -1,0 +1,25 @@
+{
+ "source_id": "DK:energinet",
+ "publisher": "Energinet",
+ "tier": "A",
+ "countries": [
+  "DK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.energinet.dk",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:19Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "6b759abb5778c1a0c86c7f854fb7d887ade7982ae8cebfc0ee489983892d1fc3",
+ "raw_file": "index.html",
+ "raw_bytes": 48214,
+ "sha256": "6b759abb5778c1a0c86c7f854fb7d887ade7982ae8cebfc0ee489983892d1fc3"
+}

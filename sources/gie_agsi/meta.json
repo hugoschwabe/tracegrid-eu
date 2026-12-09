@@ -1,0 +1,21 @@
+{
+ "source_id": "gie_agsi",
+ "publisher": "GIE AGSI+ (gas storage)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "ugs"
+ ],
+ "url": "https://agsi.gie.eu",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "77e2d128ffc0ba64009e436ef6a52014215d177764fbf31b27949f865a35a141",
+ "raw_file": "index.html",
+ "raw_bytes": 14160,
+ "sha256": "1d7bc6e816e4a5e0765f61cb467588abe124ac3ad163010b303bbabd4cd80090"
+}

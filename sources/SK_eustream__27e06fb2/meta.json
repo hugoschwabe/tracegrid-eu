@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>27e06fb2",
+ "publisher": "Stanovisko EUSTREAMU k odpovedi ÃRSO  k PlÃ¡nu rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2020 – 2029 (371 kB)",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_stanovisko_eustream_k_odpovedi_urso.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:47:56Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "da74a95b5d6a45663f26b32606b59a04f9d8d52ca62f3a62c7575576519dbc42",
+ "used_ua": "browser",
+ "raw_file": "eus_stanovisko_eustream_k_odpovedi_urso.pdf",
+ "raw_bytes": 379602,
+ "sha256": "26b4d8fe479180e7f04ce4678ef636f9eb6ccb64ed5e449cc5d1b9fa2da01839",
+ "pub_date": "2020-04-15",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

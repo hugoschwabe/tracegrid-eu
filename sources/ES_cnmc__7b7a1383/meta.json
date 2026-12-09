@@ -1,0 +1,31 @@
+{
+ "source_id": "ES:cnmc>7b7a1383",
+ "publisher": "Plan de ActuaciÃ³n 2021-2022",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/20210507_Plan%20de%20Actuaciones_def.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "ES:cnmc",
+ "accessed_at": "2026-11-11T19:47:12Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "908549e41f7e09ba47e4eb74fb18e10d1646c96b0fd2a5f196190a78535171ed",
+ "used_ua": "browser",
+ "raw_file": "20210507_Plan_20de_20Actuaciones_def.pdf",
+ "raw_bytes": 1744549,
+ "sha256": "e8a7a5fcefb8f6cca220beb325658300dcc971bcc894a1619c2d9b4240b0f6ff",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

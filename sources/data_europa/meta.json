@@ -1,0 +1,23 @@
+{
+ "source_id": "data_europa",
+ "publisher": "data.europa.eu open data portal",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "e713e3024a3c652e3b764e9fc6153f0d1a4dd6cd1d3cd7c0d7f1f57d34eff4b5",
+ "raw_file": "index.html",
+ "raw_bytes": 114219,
+ "sha256": "cf06f420fd414caf024eda1995ba4e37063cb74e86411b651da49c8ee69238c7"
+}

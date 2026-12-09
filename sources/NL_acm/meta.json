@@ -1,0 +1,25 @@
+{
+ "source_id": "NL:acm",
+ "publisher": "ACM",
+ "tier": "A",
+ "countries": [
+  "NL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.acm.nl",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:24Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=UTF-8",
+ "sha256_head": "eba143a97133e68a59af21b2f75a89dc003acfde51bc0f7e77260fb21ea66974",
+ "raw_file": "index.html",
+ "raw_bytes": 84298,
+ "sha256": "84cb968aebbe54ab87ae6195345cb49c0ceb87d207d7ac4e61dd063609db17c5"
+}

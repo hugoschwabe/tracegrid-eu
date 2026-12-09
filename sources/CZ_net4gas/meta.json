@@ -1,0 +1,25 @@
+{
+ "source_id": "CZ:net4gas",
+ "publisher": "Net4Gas",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:21Z",
+ "http_status": 200,
+ "content_type": "text/html;charset=utf-8",
+ "sha256_head": "88b20ce6e60af6bb79b024b2b6965812b8f6a565ac4532debdcae40d5add6733",
+ "raw_file": "index.html",
+ "raw_bytes": 44018,
+ "sha256": "fd32dc60a0a2f839035ff914dcf0fcf192c0216f71d89a1072a5054a3558f6dd"
+}

@@ -1,0 +1,63 @@
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,H2S,,,,,,,,,,,
+,Code,,Project Name,,Promoter,Maturity Status,New/Repurposed,Working Gas Volume (GWh),Geomitrical Volume (Nm3),Compressor Power (MW),Commissioning Yeay,Sourcing Country
+,H2S-F-887,,HYDRA,,STORAG Etzel GmbH,FID,New,331,1200000,,2027,
+,H2S-F-887,,HYDRA,,STORAG Etzel GmbH,FID,New,680,2465942,,2028,
+,H2S-F-887,,HYDRA,,STORAG Etzel GmbH,FID,New,1030,3731884,,2029,
+,H2S-F-887,,HYDRA,,STORAG Etzel GmbH,FID,New,1380,4997827,,2030,
+,H2S-F-1304,,HYPSTER ,,STORENGY,FID,Repurposed,0.11,0.11,0.03,2023,
+,H2S-A-508,,H2 storage North-1,,Enagás Infraestructuras de Hidrógeno,Advanced,New,272,77000000,60,2029,Portugal
+,H2S-A-508,,H2 storage North-1,,Enagás Infraestructuras de Hidrógeno,Advanced,New,272,77000000,30,2029,Portugal
+,H2S-A-508,,H2 storage North-1,,Enagás Infraestructuras de Hidrógeno,Advanced,New,544,154000000,60,2034,Portugal
+,H2S-A-565,,GeoH2,,Géométhane,Advanced,New,250,583493,12,2029,
+,H2S-A-749,,EWE Hydrogen Storage Huntorf,,EWE GASSPEICHER,Advanced,Repurposed,77,440000,10,2029,
+,H2S-A-761,,EWE Hydrogen Storage Jemgum,,EWE GASSPEICHER,Advanced,New,435,1350000,20,2029,
+,H2S-A-761,,EWE Hydrogen Storage Jemgum,,EWE GASSPEICHER,Advanced,New,580,1800000,20,2032,
+,H2S-A-767,,RWE H2 Storage expansion Gronau-Epe,,RWE Gas Storage West GmbH,Advanced,Repurposed,154,530000,13,2028,any kind of H2 production
+,H2S-A-802,,RWE H2 Storage Staßfurt,,RWE Gas Storage West GmbH,Advanced,Repurposed,198,680000,22,2028,any kind of H2 production
+,H2S-A-805,,Project Hydrogen Infrastructure Storage and Distribution (HENRI),,NAFTA a.s. (joint stock company),Advanced,New,0,0,0,2027,
+,H2S-A-818,,RWE H2 Storage Xanten ,,RWE Gas Storage West GmbH,Advanced,Repurposed,138,433000,22,2029,any kind of H2 production
+,H2S-A-839,,EWE Hydrogen Storage Huntorf_IPCEI,,EWE GASSPEICHER,Advanced,Repurposed,60,340000,5,2027,
+,H2S-A-1152,,H2 storage North-2,,Enagás Infraestructuras de Hidrógeno,Advanced,New,164,46000000,15,2029,Portugal
+,H2S-A-1152,,H2 storage North-2,,Enagás Infraestructuras de Hidrógeno,Advanced,New,328,92000000,30,2034,Portugal
+,H2S-A-1152,,H2 storage North-2,,Enagás Infraestructuras de Hidrógeno,Advanced,New,492,138000000,45,2036,Portugal
+,H2S-A-1152,,H2 storage North-2,,Enagás Infraestructuras de Hidrógeno,Advanced,New,656,184000000,60,2038,Portugal
+,H2S-A-1238,,DK Hydrogen Storage,,Energinet,Advanced,Repurposed,100,400000,2,2027,
+,H2S-A-1244,,UST Hydrogen Storage Krummhörn,,Uniper Energy Storage GmbH,Advanced,New,250,600000,20,2029,"Norway; Germany, Denmark and any other kind of H2 production worldwide possible"
+,H2S-A-1279,,Hystock Opslag H2,,N.V.Nederlandse Gasunie,Advanced,New,206,,,2027,
+,H2S-A-1279,,Hystock Opslag H2,,N.V.Nederlandse Gasunie,Advanced,New,644,,,2031,
+,H2S-A-1284,,RWE H2 Storage Gronau-Epe,,RWE Gas Storage West GmbH,Advanced,Repurposed,134.52,440000,8.2,2026,any kind of H2 production
+,H2S-A-1287,,RWE H2 Storage Gronau-Epe - 2nd expansion,,RWE Gas Storage West GmbH,Advanced,Repurposed,85,300000,9,2028,any kind of H2 production
+,H2S-A-1352,,HySoW storage (Hydrogen South West corridor of France storage),,Teréga (TSO+SSO company),Advanced,New,500,2168800,3.5,2029,
+,H2S-N-385,,South Kavala Underground Hydrogen Storage facility,,Hellenic Republic Asset Development Fund,Less-Advanced,,,,,,
+,H2S-N-425,,UGS Lab - H2,,NAFTA a.s. (joint stock company),Less-Advanced,Repurposed,29510,2707000,31.7,2030,Caspia/Azerbaijan; Norway; 
+,H2S-N-574,,EWE Hydrogen Storage Ruedersdorf,,EWE GASSPEICHER,Less-Advanced,New,220,800000,10,2032,
+,H2S-N-574,,EWE Hydrogen Storage Ruedersdorf,,EWE GASSPEICHER,Less-Advanced,Repurposed,235,700000,10,2032,
+,H2S-N-671,,Gasunie SpHyGER Etzel (GSE),,Gasunie Energy Development GmbH,Less-Advanced,,,,,,
+,H2S-N-775,,EWE Hydrogen Storage Nuettermoor,,EWE GASSPEICHER,Less-Advanced,Repurposed,250,900000,20,2032,
+,H2S-N-823,,Development of the Green Hydrogen Cretan Value Chain (Cretan H2SF),,"Eunice Laboratories, single member Société Anonyme",Less-Advanced,New,26.2,8750000,3.75,2026,"Germany, Norway, France, Italy (equipment manufacturers)"
+,H2S-N-861,,NWKG H2 Storage,,Nord-West Kavernengesellschaft mbH,Less-Advanced,Repurposed,350,120000000,,2027,
+,H2S-N-861,,NWKG H2 Storage,,Nord-West Kavernengesellschaft mbH,Less-Advanced,New,3000,1000000000,,2030,
+,H2S-N-861,,NWKG H2 Storage,,Nord-West Kavernengesellschaft mbH,Less-Advanced,Repurposed,1400,430000000,,2035,
+,H2S-N-862,,Development of the Green Hydrogen Cypriot Value Chain (Cyprus H2SF),,"Eunice Laboratories, single member Société Anonyme",Less-Advanced,New,26.2,8750000,3.75,2026,"Germany, Norway, France, Italy (equipment manufacturers)"
+,H2S-N-907,,SaltHy Harsefeld II A+B,,Storengy Deutschland GmbH,Less-Advanced,New,306,750000,31.5,2033,see [353]
+,H2S-N-907,,SaltHy Harsefeld II A+B,,Storengy Deutschland GmbH,Less-Advanced,New,306,750000,31.5,2035,see [353]
+,H2S-N-934,,SaltHy Harsefeld,,Storengy Deutschland GmbH,Less-Advanced,New,205,500000,25,2030,See [247]
+,H2S-N-981,,Damasławek Hydrogen Storage,,GAZ-SYSTEM S.A.,Less-Advanced,New,,240000000,,2036,
+,H2S-N-981,,Damasławek Hydrogen Storage,,GAZ-SYSTEM S.A.,Less-Advanced,New,,240000000,,2039,
+,H2S-N-981,,Damasławek Hydrogen Storage,,GAZ-SYSTEM S.A.,Less-Advanced,New,,240000000,,2042,
+,H2S-N-981,,Damasławek Hydrogen Storage,,GAZ-SYSTEM S.A.,Less-Advanced,New,,240000000,,2045,
+,H2S-N-981,,Damasławek Hydrogen Storage,,GAZ-SYSTEM S.A.,Less-Advanced,New,,240000000,,2048,
+,H2S-N-981,,Damasławek Hydrogen Storage,,GAZ-SYSTEM S.A.,Less-Advanced,New,,240000000,,2051,
+,H2S-N-1189,,Fiume Treste Livello F Underground Hydrogen Storage,,STOGIT,Less-Advanced,New,5,1700000,0.06,2029,Algeria; Tunisia
+,H2S-N-1189,,Fiume Treste Livello F Underground Hydrogen Storage,,STOGIT,Less-Advanced,New,340,114000000,17,2033,Algeria; Tunisia
+,H2S-N-1282,,H2 storage Yela ,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,Repurposed,1740,489823495,30,2039,"Spain, Portugal, North Africa"
+,H2S-N-1288,,RWE H2 Storage Xanten (expansion),,RWE Gas Storage West GmbH,Less-Advanced,Repurposed,96,308000,0,2030,any kind of H2 production
+,H2S-N-1295,,UST Hydrogen Storage Epe ,,Uniper Energy Storage GmbH,Less-Advanced,New,180,500000,20,2030,"Norway; Germany, Denmark, Netherlands and any other kind of H2 production worldwide possible"
+,H2S-N-1296,,StorgrHyn,,Storengy France,Less-Advanced,New,50,114000,3,2033,
+,H2S-N-1297,,StorgrHyn_2,,Storengy France,Less-Advanced,New,100,228000,5,2033,
+,H2S-N-1319,,StorgrHyn_3,,Storengy France,Less-Advanced,New,100,228000,5,2033,
+,H2S-N-1320,,HyPSTER_2,,Storengy France,Less-Advanced,Repurposed,1.7,7000,0.35,2026,
+,H2S-N-1321,,HyPSTER_3,,Storengy France,Less-Advanced,New,252,570000,7,2030,
+,,,,,,,,,,,,

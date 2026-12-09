@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>88ec5988",
+ "publisher": "Datenbezugsformular",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Baugesuche/Datenbezugsformular.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:05Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "61149b6d605c025d55176df81ac75338b3fedc0735e8306b520a996f8161b620",
+ "used_ua": "browser",
+ "raw_file": "Datenbezugsformular.pdf",
+ "raw_bytes": 260304,
+ "sha256": "e33ab9ce01ca71685d19dee162d322a11a8814a19e2d5d3605248f447299e01b",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

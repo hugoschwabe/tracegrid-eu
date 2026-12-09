@@ -1,0 +1,31 @@
+{
+ "source_id": "PL:ure>4b3d8866",
+ "publisher": "ZaÅÄcznik 4. Wzorzec - ModuÅ planu finansowego            xls, 244 KB, 31.07.2024",
+ "tier": "A",
+ "countries": [
+  "PL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ure.gov.pl/download/9/14816/Zal4WzorzecModulplanfinansowyee.xls",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "PL:ure",
+ "accessed_at": "2026-11-11T19:47:26Z",
+ "http_status": 200,
+ "content_type": "application/vnd.ms-excel",
+ "sha256_head": "5fbe3c80f1578a0b2c58da108c4e0dff1fb09bd0fcd774262cc03edd4c728c7f",
+ "used_ua": "browser",
+ "raw_file": "Zal4WzorzecModulplanfinansowyee.xls",
+ "raw_bytes": 249856,
+ "sha256": "93d048c1480ce44fb807cff630a82fa0cebfedfca7fd87ff09fa0d4915713fed",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

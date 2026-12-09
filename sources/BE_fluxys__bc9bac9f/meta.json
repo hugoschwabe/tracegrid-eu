@@ -1,0 +1,31 @@
+{
+ "source_id": "BE:fluxys>bc9bac9f",
+ "publisher": "Fluxys",
+ "tier": "A",
+ "countries": [
+  "BE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.fluxys.com/-/media/project/fluxys/public/corporate/fluxyscom/documents/fluxys-group/corporate/annual-report/en/2024_annualreport_fluxyssa_en.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "BE:fluxys",
+ "accessed_at": "2026-11-11T19:47:09Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "7008b100f9f8b2005b521b0cd1cb70c102ed4ed704a0e7872d7f3dbcf4628de2",
+ "used_ua": "browser",
+ "raw_file": "2024_annualreport_fluxyssa_en.pdf",
+ "raw_bytes": 7308701,
+ "sha256": "fcf3459e3f5909ed9a02c6acc6a93a3f243f47c7d41b57f100c0d9b1fbcba66b",
+ "pub_date": "2024-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

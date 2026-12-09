@@ -1,0 +1,27 @@
+{
+ "source_id": "api:tyndp2026_annexC1",
+ "publisher": "ENTSOG TYNDP 2026 Annex C1 (CH4 capacities, draft)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.entsog.eu/sites/default/files/2026-10/AnnexC1_CH4_TYNDP2026.xlsx",
+ "status": "extracted",
+ "origin": "api",
+ "accessed_at": "2026-11-11T20:56:38Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "raw_file": "AnnexC1_CH4_TYNDP2026.xlsx",
+ "raw_bytes": 1064174,
+ "sha256": "21067ab1e39f032b155610a1f45d5e49c0a76ae2145ef217a3f462097088d1b5",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": false,
+ "date_scope": "latest"
+}

@@ -1,0 +1,31 @@
+{
+ "source_id": "SK:eustream>2f89e093",
+ "publisher": "PlÃ¡n rozvoja prepravnej siete spoloÄnosti EUSTREAM na obdobie 2026 - 2035 (1,11 MB)",
+ "tier": "A",
+ "countries": [
+  "SK"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.eustream.sk/files/sk/transparency/rozvoj-siete/plany-rozvoja-siete/eus_tyndp_2026_2035.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "SK:eustream",
+ "accessed_at": "2026-11-11T19:47:57Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "048b2810fe9534ea5adc491c94c58b8d3f311f9cbc48f145e67ca147bfb808a0",
+ "used_ua": "browser",
+ "raw_file": "eus_tyndp_2026_2035.pdf",
+ "raw_bytes": 1164763,
+ "sha256": "c0873bba9d1688dc52933f01c3daa98ed50a9e0573c371fb5e21559e874f3f8e",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

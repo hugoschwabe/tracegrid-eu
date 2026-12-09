@@ -1,0 +1,31 @@
+{
+ "source_id": "PL:ure>7176ed2b",
+ "publisher": "ZaÅÄcznik 2. Wzorzec - ModuÅ raportu z wykonania planu inwestycyjnego            xlsx, 341.54 KB, 31.07.2026",
+ "tier": "A",
+ "countries": [
+  "PL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ure.gov.pl/download/9/16354/Zal2WzorzecModulraportzwykonaniaplanuinwestycyjnegoee-zaldoplanurozwoju.xlsx",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "PL:ure",
+ "accessed_at": "2026-11-11T19:47:27Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "sha256_head": "b3237d8265dddf1e9addb5ad6370482968922dc1407e253517c97f5782b2b264",
+ "used_ua": "browser",
+ "raw_file": "Zal2WzorzecModulraportzwykonaniaplanuinwestycyjnegoee-zaldop",
+ "raw_bytes": 349742,
+ "sha256": "09b6db0d28192572f41776ca32fe9e6183f5eb28ab85e31f659fe440aee9cdad",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

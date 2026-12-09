@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>1dc4a282",
+ "publisher": "Anti-Fraud Bribery and Corruption Policy",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2026-09/PD-107-Anti-Fraud-Bribery-and-Corruption-Policy.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:16Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "d98e7d5554c219d6fe9f169f7c5710117a86fcdcda4c4ddd9014691bc43c8a62",
+ "used_ua": "browser",
+ "raw_file": "PD-107-Anti-Fraud-Bribery-and-Corruption-Policy.pdf",
+ "raw_bytes": 495197,
+ "sha256": "bd8f7682f123b65124f5808628178498bbca600f8a7e5f79eca0203748e66f25",
+ "pub_date": "2026-07-10",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

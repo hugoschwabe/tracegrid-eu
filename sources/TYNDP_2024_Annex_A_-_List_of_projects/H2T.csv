@@ -1,0 +1,411 @@
+,H2T,,,,,,,,,,,,
+,Code,Project Name,,Promoter,Maturity Status,New/Repurposed,Section Name,Section Length (km),Nominal Diameter (mm),Compressor Power (MW),Max Operating Pressure (bar),Commissioning Year,Sourcing Country
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,New,Eemshaven - Oude Statenzijl,25.1,1000,,,2027,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,Repurposed,Eemshaven - Oude Statenzijl,41.5,1000,,,2027,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,Repurposed,Eemshaven - Vlieghuis,76.5,1100,,,2027,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,New,Eemshaven - Vlieghuis,49.1,1100,,,2027,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,Repurposed,Rotterdam - Amsterdam,81.2,900,,,2028,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,New,Rotterdam - Zeeland,27.3,800,,,2028,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,Repurposed,Rotterdam - Zeeland,82.5,800,,,2028,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,New,Eemshaven - Limburg Chemelot,41.5,1000,,,2029,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,Repurposed,Eemshaven - Limburg Chemelot,303,1000,,,2029,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,New,Eemshaven - Rotterdam,115.9,1000,,,2029,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,Repurposed,Eemshaven - Rotterdam,254.1,1000,,,2029,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,New,Rotterdam - Zevenaar,117.8,1000,,,2029,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-468,National H2 Backbone,,N.V. Nederlandse Gasunie,FID,Repurposed,Rotterdam - Zevenaar,90.4,1000,,,2029,"Norway; Denmark, South Africa, Namibia, Chile, Brazil, Oman, Saudi Arabia, USA"
+,H2T-F-899,mosaHYc - Mosel Saar Hydrogen Conversion,,GRTgaz,FID,New,Bouzonville - cross border,3,600,,28,2027,
+,H2T-F-899,mosaHYc - Mosel Saar Hydrogen Conversion,,GRTgaz,FID,New,Carling – cross border,3,150,,28,2027,
+,H2T-F-899,mosaHYc - Mosel Saar Hydrogen Conversion,,GRTgaz,FID,Repurposed,Carling -Bouzonville - Perl,46,250,,28,2027,
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,GetH2 Bad Bentheim-Ledgen,31.3,400,,,2025,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,GetH2 Emsbüren-Bad Bentheim,14.5,400,,,2025,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,New,GetH2 Heek-Epe,11,400,,,2025,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,New,GetH2 Dorsten-Marl,9,300,,,2027,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,GetH2 Legden-Dorsten,44.6,400,,,2027,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,New,H2ercules Nordsee-Ruhr-Link (NRL IV),22,1200,,,2027,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Gescher-Werne,56.3,900,,,2030,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,New,H2ercules BelgienC,64.4,1000,,,2031,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Gersten-Emsbüren,22.7,400,,,2031,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Glehn-Voigtslach,35.3,800,,,2031,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Paffrath-Niederkassel,23.6,900,,,2031,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Voigtslach-Paffrath,23.1,900,,,2031,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Werne-Paffrath,104.2,1000,,,2031,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,New,Bottrop-Gladbeck,7,400,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,New,Delta-Rhine-Corridor (DRC),236,900,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,Finsing-Schnaitsee,48.6,900,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Birlinghoven-WiesbadenC,117,900,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Gernsheim-Rimpar,110.1,1000,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,New,H2ercules Krefeld-Neumühl,53,1000,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Niederkassel-Birlinghoven,14.7,900,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Niederkassel-Wesseling,8.7,250,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Rimpar-Rothenstadt,183,1000,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Werne-Ummeln,72.9,600,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Westhofen-Herdecke,11.9,400,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,Leitung Misburg- Ahlten,6.1,500,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,Leitung Vinnhorst-Misburg,15.1,600,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,Repurposed,Schnaitsee-Lengthal,40.6,800,,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-0,OGE H2ercules Central ,,Open Grid Europe GmbH,Advanced,New,Verdichterstation Forchheim,,,41,,2032,"e.g. Norway, Netherlands, Belgium, Iberian Peninsula; North Africa"
+,H2T-A-66,Interconnection Croatia-Bosnia and Herzegovina (Slobodnica-Bosanski Brod),,Plinacro Ltd,Advanced,New,Slobodnica-B.Brod (BiH),5,700,,75,2027,
+,H2T-A-68,Ionian Adriatic Pipeline,,Plinacro Ltd,Advanced,New,IAP ALBANIA,167,800,,85,2029,
+,H2T-A-68,Ionian Adriatic Pipeline,,Plinacro Ltd,Advanced,New,IAP CROATIA,250,800,,75,2029,
+,H2T-A-68,Ionian Adriatic Pipeline,,Plinacro Ltd,Advanced,New,IAP MONTENEGRO,94,800,,75,2029,
+,H2T-A-70,Interconnection Croatia/Serbia (Slobodnica-Sotin-Bačko Novo Selo),,Plinacro Ltd,Advanced,New,Negoslavci-Sotin-B.N.Selo (Srb.),15,800,,75,2027,"it will be H2 from Croatian transport system, Croatian LH2"
+,H2T-A-70,Interconnection Croatia/Serbia (Slobodnica-Sotin-Bačko Novo Selo),,Plinacro Ltd,Advanced,New,Vukovar-Osijek,30,500,,50,2027,"it will be H2 from Croatian transport system, Croatian LH2"
+,H2T-A-70,Interconnection Croatia/Serbia (Slobodnica-Sotin-Bačko Novo Selo),,Plinacro Ltd,Advanced,New,Slobodnica-Negoslavci,87,800,,75,2030,"it will be H2 from Croatian transport system, Croatian LH2"
+,H2T-A-224,Northern Interconnection BiH/CRO ,,Gas Production and Transport Company BH-GAS Sarajevo,Advanced,New,Brod - Zenica,140,500,0,75,2028,Expected hydrogen production in BiH/Neighbouring countries/EU
+,H2T-A-302,Interconnection Croatia-Bosnia and Herzegovina (South),,Plinacro Ltd,Advanced,New,Zagvozd-Imotski-Posušje,22,500,,75,2026,
+,H2T-A-303,Interconnection Croatia-Bosnia and Herzegovina (west),,Plinacro Ltd,Advanced,New,Licka Jesenica-Rakovica-Croatian/Bosnian and Herzegovinian border,30,500,,75,2028,
+,H2T-A-418,Connection Fiume Treste Livello F,,Snam Rete Gas Spa,Advanced,New,,57,1050,0,75,2029,Algeria; Tunisia
+,H2T-A-443,Nordic-Baltic Hydrogen Corridor - FI section - Pipeline,,Gasgrid Finland Oy,Advanced,New,NBHC Finnish section,970,1200,420,80,2029,
+,H2T-A-444,HySoW Mediterranean ,,Teréga,Advanced,New,Barbaira to Lias,136,600,,55,2029,da
+,H2T-A-444,HySoW Mediterranean ,,Teréga,Advanced,New,"Compressor Station of Barbaire. 
+Power of 9.5 MW.",,,9.5,,2029,da
+,H2T-A-444,HySoW Mediterranean ,,Teréga,Advanced,New,Cruzy to Barbaira pipeline,39,500,,50,2029,fragen
+,H2T-A-444,HySoW Mediterranean ,,Teréga,Advanced,New,Lias to Blagnac (Airbus),21,100,,50,2029,da
+,H2T-A-444,HySoW Mediterranean ,,Teréga,Advanced,New,Port-la-Nouvelle terminal to Barbaira,50,200,,45,2029,da
+,H2T-A-542,HyBRIDS ,,SGI S.p.A.,Advanced,New,Upstream section,2,200,,70,2025,
+,H2T-A-542,HyBRIDS ,,SGI S.p.A.,Advanced,New,Downstream section,9,50,,41,2029,
+,H2T-A-555,Apulia H2 Backbone,,Snam S.p.A.,Advanced,Repurposed,Brindisi Branch,7.4,300,0,24,2027,Electrolysis
+,H2T-A-555,Apulia H2 Backbone,,Snam S.p.A.,Advanced,New,Connections,7,150,0,24,2027,Electrolysis
+,H2T-A-555,Apulia H2 Backbone,,Snam S.p.A.,Advanced,Repurposed,Palagiano Brindisi  Repurposing,77,450,0,24,2027,Electrolysis
+,H2T-A-555,Apulia H2 Backbone,,Snam S.p.A.,Advanced,New,Taranto Branch,17,600,0,24,2027,Electrolysis
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Irsching-Kösching,9.8,500,0,60,2026,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Burghausen/Lengthal-Burgkirchen,9.2,300,0,70,2027,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,New,Forchheim-Irsching,12,800,0,100,2027,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Haiming-Burghausen/Lengthal,3.7,700,0,95,2027,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Münchsmünster-Forchheim,8.4,700,0,67.5,2027,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Münchsmünster-Neustadt an der Donau,4.4,300,0,70,2027,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Bierwang-Finsing,47.3,500,0,70,2029,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Burgkirchen-Gröben,22.5,250,0,40,2029,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Finsing-Münchsmünster,65.1,700,0,67.5,2029,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Gröben-Bierwang,2.4,500,0,80,2029,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Kösching-Mailing,4.2,500,0,60,2029,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Mailing-Kötz,107,450,0,60,2029,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Schmidhausen-Moosburg,9.3,400,0,67.5,2029,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,New,Überackern-Haiming,2,700,0,100,2029,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,New,Bissingen-Wertingen,30.2,1000,0,100,2032,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Finsing-Schnaitsee,48.6,900,0,80,2032,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,New,Kötz-Hittistetten,17.3,500,0,100,2032,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,Repurposed,Schnaitsee-Lengthal,40.6,800,0,84,2032,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-642,HyPipe Bavaria – The Hydrogen Hub,,bayernets GmbH,Advanced,New,Verdichterstation Forchheim,,,41,,2032,"Algeria; Norway; Transit from all geographical directions i.a. from North Africa, Ukraine, Spain and other european regions"
+,H2T-A-666,H2Coastlink,,Gastransport Nord GmbH,Advanced,New,Emden-Ost-Nüttermoor,24,400,0,80,2027,Netherland
+,H2T-A-666,H2Coastlink,,Gastransport Nord GmbH,Advanced,Repurposed,Huntorf-Rastede,20,600,0,80,2027,Netherland
+,H2T-A-666,H2Coastlink,,Gastransport Nord GmbH,Advanced,Repurposed,Huntorf-Sandkrug,32,200,0,80,2027,Netherland
+,H2T-A-666,H2Coastlink,,Gastransport Nord GmbH,Advanced,New,Nüttermoor-Bunde,7,600,0,80,2027,Netherland
+,H2T-A-666,H2Coastlink,,Gastransport Nord GmbH,Advanced,New,Rastede-Westerstede,19,600,0,80,2027,Netherland
+,H2T-A-666,H2Coastlink,,Gastransport Nord GmbH,Advanced,Repurposed,Sande-Jemgum,73,600,0,100,2027,Netherland
+,H2T-A-666,H2Coastlink,,Gastransport Nord GmbH,Advanced,New,UGS Huntorf-Sandkrug,5,200,0,80,2027,Netherland
+,H2T-A-757,H2 Backbone WAG + Penta West ,,GAS CONNECT AUSTRIA GmbH,Advanced,New,H2 Backbone WAG + Penta West,200,1200,16,,2029,"No restriction concerning potential supply sources, especially in case of LH2  "
+,H2T-A-757,H2 Backbone WAG + Penta West ,,GAS CONNECT AUSTRIA GmbH,Advanced,Repurposed,H2 Backbone WAG + Penta West,140,1200,,,2029,"No restriction concerning potential supply sources, especially in case of LH2  "
+,H2T-A-779,Pomeranian Green Hydrogen Cluster,,GAZ-SYSTEM S.A.,Advanced,New,Pomeranian Hydrogen Cluster - stage 1,298,,,,2029,
+,H2T-A-779,Pomeranian Green Hydrogen Cluster,,GAZ-SYSTEM S.A.,Advanced,New,Pomeranian Hydrogen Cluster - stage 1 – Gdańsk-Słupsk,128,,,,2029,
+,H2T-A-779,Pomeranian Green Hydrogen Cluster,,GAZ-SYSTEM S.A.,Advanced,New,Pomeranian Hydrogen Cluster - stage 2 – Goleniów-Słupsk,169,,,,2035,
+,H2T-A-788,H2 transmission system in Bulgaria,,Bulgartransgaz EAD,Advanced,New,From Kulata to the region of Sofia,250,1000,48,,2029,
+,H2T-A-821,Hydrogen Highway – Northern Section,,GAZ-SYSTEM S.A.,Advanced,New,"Connection of industrial off-takers (Plock, Wloclawek, Elblag)",50,,,,2029,
+,H2T-A-821,Hydrogen Highway – Northern Section,,GAZ-SYSTEM S.A.,Advanced,Repurposed,Section between Nordic-Baltic Hydrogen Corridor and Gdańsk/Kosakowo,251,,,,2029,
+,H2T-A-835,SK-HU H2 corridor,,"eustream, a.s.",Advanced,New,SK part,19,800,0,55,2029,
+,H2T-A-851,Southern Interconnection BiH/CRO,,Gas Production and Transport Company BH-GAS Sarajevo,Advanced,New,Posusje - Novi Travnik with branch to Mostar,168,500,0,75,2027,Expected hydrogen production in BiH/Neighbouring countries/EU
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,New,Kalscheuren-Wesseling,9.5,400,0,80,2029,Norway; Netherlands
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,New,Marsdorf-Stotzheim,3.4,400,0,80,2029,Norway; Netherlands
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,New,Oberaußem-Weiden,12.6,400,0,80,2029,Norway; Netherlands
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,Repurposed,Stotzheim-Kalscheuren,4,400,0,94,2029,Norway; Netherlands
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,Repurposed,Weiden-Marsdorf,3.6,400,0,94,2029,Norway; Netherlands
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,Repurposed,Elten-St. Hubert,68.1,900,0,70,2030,Norway; Netherlands
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,Repurposed,Glehn-Voigtslach,35.3,800,0,70,2030,Norway; Netherlands
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,Repurposed,St. Hubert-Glehn,29.6,900,0,70,2031,Norway; Netherlands
+,H2T-A-876,IP Elten/Zevenaar - Cologne,,Thyssengas GmbH,Advanced,Repurposed,Voigtslach-Paffrath,23.1,900,0,70,2031,Norway; Netherlands
+,H2T-A-906,Vlieghuis - Ochtrup,,Thyssengas GmbH,Advanced,Repurposed,Kalle-Ochtrup,49.1,600,0,70,2027,
+,H2T-A-906,Vlieghuis - Ochtrup,,Thyssengas GmbH,Advanced,Repurposed,Vlieghuis-Kalle,9.9,400,0,84,2027,
+,H2T-A-909,Connexion HY-FEN-GeoH2,,GRTgaz,Advanced,New,Manosque corridor,100,600,,67.7,2029,da
+,H2T-A-910,Western Interconnection BiH/CRO,,Gas Production and Transport Company BH-GAS Sarajevo,Advanced,New,Branches to Bihac and Velika Kladus,45,250,0,,2029,Expected hydrogen production in BiH/Neighbouring countries/EU
+,H2T-A-910,Western Interconnection BiH/CRO,,Gas Production and Transport Company BH-GAS Sarajevo,Advanced,New,Trzac - Bosanska Krupa,35,500,0,75,2029,Expected hydrogen production in BiH/Neighbouring countries/EU
+,H2T-A-917,Emsbüren - Leverkusen,,Thyssengas GmbH,Advanced,New,Emsbüren-Dorsten,87,1200,0,70,2027,Norway; Netherlands and any country to export hydrogen to the hub in Wilhelmshaven
+,H2T-A-917,Emsbüren - Leverkusen,,Thyssengas GmbH,Advanced,New,Dorsten-Recklinghausen,20,1200,0,80,2031,Norway; Netherlands and any country to export hydrogen to the hub in Wilhelmshaven
+,H2T-A-917,Emsbüren - Leverkusen,,Thyssengas GmbH,Advanced,New,Recklinghausen-Leverkusen,80.6,1000,0,80,2031,Norway; Netherlands and any country to export hydrogen to the hub in Wilhelmshaven
+,H2T-A-926,Baltic Sea Hydrogen Collector – Offshore Pipeline [BHC] – Sweden ,,Nordion Energi AB ,Advanced,New,Åland-Germany,1260,1200,,150,2029,
+,H2T-A-926,Baltic Sea Hydrogen Collector – Offshore Pipeline [BHC] – Sweden ,,Nordion Energi AB ,Advanced,New,Finland-Åland,100,1200,,150,2029,
+,H2T-A-926,Baltic Sea Hydrogen Collector – Offshore Pipeline [BHC] – Sweden ,,Nordion Energi AB ,Advanced,New,Sweden-Åland,200,1200,,150,2029,
+,H2T-A-933,Hyperlink 4-5 Wilhelmshaven - Emsbüren,,Gasunie Deutschland Transport Services GmbH ,Advanced,New,Barßel-Emsbüren,87.5,1200,,84,2027,Norway; 
+,H2T-A-933,Hyperlink 4-5 Wilhelmshaven - Emsbüren,,Gasunie Deutschland Transport Services GmbH ,Advanced,New,Wilhelmshaven-Wardenburg,77,1200,,84,2027,Norway; 
+,H2T-A-933,Hyperlink 4-5 Wilhelmshaven - Emsbüren,,Gasunie Deutschland Transport Services GmbH ,Advanced,New,CS Friesland,,,120,,2029,Norway; 
+,H2T-A-933,Hyperlink 4-5 Wilhelmshaven - Emsbüren,,Gasunie Deutschland Transport Services GmbH ,Advanced,New,Barßel-Wardenburg,27,1000,,84,2031,Norway; 
+,H2T-A-969,RHYn,,GRTgaz,Advanced,New,RHYn – phase 1 - Fessenheim – Ottmarsheim- Mulhouse,12,150,,30,2029,
+,H2T-A-969,RHYn,,GRTgaz,Advanced,Repurposed,RHYn – phase 1 - Fessenheim – Ottmarsheim- Mulhouse,26,400,,30,2029,
+,H2T-A-969,RHYn,,GRTgaz,Advanced,New,RHYn – phase 2 – Ottmarsheim -Basel Airport,21,250,,,2029,
+,H2T-A-969,RHYn,,GRTgaz,Advanced,Repurposed,RHYn – phase 3 – Fessenheim -Marckolsheim,38,400,,,2029,
+,H2T-A-969,RHYn,,GRTgaz,Advanced,New,RHYn – phase 4 – Fessenheim (FR) - Tunsel (DE),5,400,,30,2029,
+,H2T-A-978,Portuguese Hydrogen Backbone,,"REN - Gasodutos, S.A.",Advanced,Repurposed,Cantanhede-Mangualde,76,500,,84,2029,
+,H2T-A-978,Portuguese Hydrogen Backbone,,"REN - Gasodutos, S.A.",Advanced,Repurposed,Celorico da Beira-Monforte,217,300,,84,2029,
+,H2T-A-978,Portuguese Hydrogen Backbone,,"REN - Gasodutos, S.A.",Advanced,New,Figueira da Foz/Carriço UGS - Cantanhede,50,700,,100,2029,
+,H2T-A-978,Portuguese Hydrogen Backbone,,"REN - Gasodutos, S.A.",Advanced,Repurposed,Mangualde-Celorico da Beira,48,700,,84,2029,
+,H2T-A-986,H2 Readiness of the TAG pipeline system,,Trans Austria Gasleitung GmbH,Advanced,Repurposed,H2 Readiness of the TAG pipeline system,380,1050,60,50,2029,Algeria; Tunesia
+,H2T-A-987,mosaHYc (Mosel Saar Hydrogen Conversion) - Germany,,Creos Deutschland Wasserstoff GmbH,Advanced,New,cross border - Dillingen,17,600,,28,2027,
+,H2T-A-987,mosaHYc (Mosel Saar Hydrogen Conversion) - Germany,,Creos Deutschland Wasserstoff GmbH,Advanced,Repurposed,crossborder - Perl,7,250,,28,2027,
+,H2T-A-987,mosaHYc (Mosel Saar Hydrogen Conversion) - Germany,,Creos Deutschland Wasserstoff GmbH,Advanced,Repurposed,Fenne-Fürstenhausen- cross border,19,200,,28,2027,
+,H2T-A-990,Czech H2 Backbone SOUTH,,"NET4GAS, s.r.o.",Advanced,Repurposed,SK/CZ border – CZ/DE South border,403,1400,,73.5,2029,"Algeria; Turkey; H2 from Ukraine, North Africa and Balkans."
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Achim-Eckel,73.3,450,,70,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,New,Achim-Lehringen,39,1400,,80,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Bunder Tief-Achim,131,600,,70,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Eckel-Leversen,5.6,500,,70,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Ganderkesee-Stahlwerke Bremen,23.2,400,,70,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Kolshorn-Avacon Peine,26.9,400,,,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Luttum-Lehringen,8.8,600,,,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Nüttermoor-EWE / Mooräcker,0.8,400,,84,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Nüttermoor-Folmhusen,12.6,750,,80,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Oude Statenzijl-Bunder Tief,1.3,750,,70,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,New,Peine-Salzgitter,23,800,,70,2027,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Lehringen-Kolshorn,70.5,800,,80,2029,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Weser-Lehringen,22.4,700,,,2030,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,New,Barßel-Achim,97,1200,,,2031,"Domestic Production, Netherlands "
+,H2T-A-1000,Hyperlink,,Gasunie Deutschland Transport Services GmbH,Advanced,New,CS Bunde,,,25,,2032,"Domestic Production, Netherlands "
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Elbe-Nord-Heist,8.3,600,,70,2028,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Elbe-Süd-Elbe-Nord,2.7,750,,70,2028,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Fockbek-Ellund,63.5,900,,80,2028,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Fockbek-Quarnstedt,47,700,,80,2028,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Heidenau-Elbe-Süd,37.5,600,,70,2028,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,New,Klein Offenseth-Heist,15,900,,80,2028,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Quarnstedt-Klein Offeseth,16,750,,80,2028,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Achim-Heidenau,52.6,750,,70,2031,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,New,Brunsbüttel-Hemingstedt,37.5,600,,80,2031,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,New,Ellund-Niebüll,29.6,400,,80,2031,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,Repurposed,Heidenau-Elbe-Süd,40.2,600,,80,2031,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,New,CS Achim,,,16,,2032,
+,H2T-A-1001,Danish-German  Hydrogen  Network; German Part - HyPerLink Phase III,,Gasunie Deutschland Transport Services GmbH,Advanced,New,CS Ellund,,,31,,2032,
+,H2T-A-1014,Giurgiu Nădlac hydrogen corridor with new H2 interconnector,,SNTGN Transgaz SA,Advanced,New,Giurgiu - Nadlac,663,800,100,75,2029,"Greece, Domestic production along the transport corridor"
+,H2T-A-1015,New Hydrogen pipeline from Black Sea area to Podișor ,,SNTGN Transgaz SA,Advanced,New,Black Sea area - Podișor,310,800,50,75,2029,
+,H2T-A-1034,Czech H2 Backbone WEST,,"NET4GAS,s.r.o.",Advanced,Repurposed,CZ/DE North border – CZ/DE South border,163,1400,,73.5,2029,"Norway; H2 from areas in Northern Germany, Baltics and Nordics."
+,H2T-A-1035,Franco-Belgian H2 corridor,,GRTgaz,Advanced,New,H2 network on the Port of Dunkirk,25,500,0,0,2027,da
+,H2T-A-1035,Franco-Belgian H2 corridor,,GRTgaz,Advanced,New,Valenciennes – Mons cross-border network,40,400,0,,2028,"da, fragen"
+,H2T-A-1035,Franco-Belgian H2 corridor,,GRTgaz,Advanced,Repurposed,Extension to the Parisian region from Taisnières FR/BE interconnection point,200,750,,,2030,da
+,H2T-A-1035,Franco-Belgian H2 corridor,,GRTgaz,Advanced,Repurposed,Extension to the Grand-Est Region,265,550,,,2034,da
+,H2T-A-1035,Franco-Belgian H2 corridor,,GRTgaz,Advanced,New,French-Belgian H2 connection close to Dunkirk,25,,,,2034,da
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,H2ercules Nordsee-Ruhr-Link (NRL I),18,1400,,,2027,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,H2ercules Nordsee-Ruhr-Link (NRL II),78,1400,,,2027,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,H2ercules Nordsee-Ruhr-Link (NRL III),121,1200,,,2027,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,H2ercules Nordsee-Ruhr-Link (NRL V),1,1000,,,2027,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,H2ercules Wilhelmshaven-Küsten-Leitung (WKL),15,1200,,,2027,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,AQD Schillig-Dykhausen,24,1400,,,2029,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Albachten-Ascheberg,19.5,1000,,,2029,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Ascheberg-Werne,8.8,800,,,2029,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,H2ercules Hamborn-Neumühl,6,1000,,,2029,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,H2ercules Neumühl-Werne,72,1000,,,2029,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,New,H2ercules Werne-Hamm,17,1000,,,2029,The Netherlands
+,H2T-A-1037,H2ercules Network North,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Wettringen-Altbachten,43.6,800,,,2029,The Netherlands
+,H2T-A-1038,H2ercules Network West,,Open Grid Europe GmbH,Advanced,New,H2ercules Belgien A1,26.6,1000,,,2028,Belgium
+,H2T-A-1052,H2ercules Network South-West,,"Open Grid Europe GmbH, GRTgaz Deutschland GmbH",Advanced,New,H2ercules Gernsheim,4,800,,,2029,e.g. Iberian Peninsula; North Africa via Iberian Peninsula
+,H2T-A-1052,H2ercules Network South-West,,"Open Grid Europe GmbH, GRTgaz Deutschland GmbH",Advanced,Repurposed,H2ercules Gernsheim-Nord-Gernsheim-Süd,3.4,800,,,2029,e.g. Iberian Peninsula; North Africa via Iberian Peninsula
+,H2T-A-1052,H2ercules Network South-West,,"Open Grid Europe GmbH, GRTgaz Deutschland GmbH",Advanced,Repurposed,H2ercules Medelsheim-Mittelbrunn,37.3,900,,,2029,e.g. Iberian Peninsula; North Africa via Iberian Peninsula
+,H2T-A-1052,H2ercules Network South-West,,"Open Grid Europe GmbH, GRTgaz Deutschland GmbH",Advanced,Repurposed,H2ercules Mittelbrunn-Gernsheim,97.6,1100,,,2029,e.g. Iberian Peninsula; North Africa via Iberian Peninsula
+,H2T-A-1052,H2ercules Network South-West,,"Open Grid Europe GmbH, GRTgaz Deutschland GmbH",Advanced,Repurposed,H2ercules Rüsselsheim-Lampertheim,47.2,800,,,2029,e.g. Iberian Peninsula; North Africa via Iberian Peninsula
+,H2T-A-1052,H2ercules Network South-West,,"Open Grid Europe GmbH, GRTgaz Deutschland GmbH",Advanced,Repurposed,H2ercules Wiesbaden-RüsselsheimSW,18,900,,,2029,e.g. Iberian Peninsula; North Africa via Iberian Peninsula
+,H2T-A-1052,H2ercules Network South-West,,"Open Grid Europe GmbH, GRTgaz Deutschland GmbH",Advanced,New,Wiesbaden-Frankfurt,15,500,,,2029,e.g. Iberian Peninsula; North Africa via Iberian Peninsula
+,H2T-A-1055,H2ercules Network South-East,,Open Grid Europe GmbH; GRTgaz Deutschland GmbH,Advanced,New,H2ercules Rothenstadt-Forchheim,102,1000,,,2029,"e.g. Ukraine, North Africa via Italy"
+,H2T-A-1055,H2ercules Network South-East,,Open Grid Europe GmbH; GRTgaz Deutschland GmbH,Advanced,Repurposed,H2ercules Rothenstadt-Waidhaus,28.5,1100,,,2029,"e.g. Ukraine, North Africa via Italy"
+,H2T-A-1065,UAHU hydrogen corridor,,FGSZ Ltd.,Advanced,Repurposed,Endrőd-Városföld,72.5,600,24,63,2029,Import
+,H2T-A-1065,UAHU hydrogen corridor,,FGSZ Ltd.,Advanced,Repurposed,Hajdúszoboszló - Nemesbikk,61,600,0,63,2029,Import
+,H2T-A-1065,UAHU hydrogen corridor,,FGSZ Ltd.,Advanced,New,Nemesbikk-Tiszaújváros,8.5,600,0,63,2029,Import
+,H2T-A-1065,UAHU hydrogen corridor,,FGSZ Ltd.,Advanced,Repurposed,UA/HU border - Endrőd,211,800,24,63,2029,Import
+,H2T-A-1075,H2ercules Network North-West,,Open Grid Europe GmbH,Advanced,New,GetH2  Dorsten-Hamborn,42,600,,,2027,The Netherlands
+,H2T-A-1075,H2ercules Network North-West,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Gescher-Dorsten,31.6,800,,,2029,The Netherlands
+,H2T-A-1075,H2ercules Network North-West,,Open Grid Europe GmbH,Advanced,Repurposed,H2ercules Vreden-Gescher,13.1,1000,,,2029,The Netherlands
+,H2T-A-1091,Connection of DESFA's transmission system with East Med pipeline,,DESFA S.A.,Advanced,New,Agioi Theodoroi -Megalopoli,143,760,,,2036,Cyprus
+,H2T-A-1091,Connection of DESFA's transmission system with East Med pipeline,,DESFA S.A.,Advanced,New,Komnina-Florovouni,262,760,,,2036,Cyprus
+,H2T-A-1092,Metering and Regulating Station at UΗS South Kavala,,DESFA S.A.,Advanced,New,NA,0,0,,,2029,
+,H2T-A-1096,RHYn Interco ,,terranets bw GmbH,Advanced,New,Section 1 - Rhine crossing,15,400,,,2029,
+,H2T-A-1096,RHYn Interco ,,terranets bw GmbH,Advanced,Repurposed,Section 2 - Tunsel to Freiburg,20,400,,,2029,
+,H2T-A-1096,RHYn Interco ,,terranets bw GmbH,Advanced,Repurposed,Section 3 - Freiburg area,10,400,,,2029,
+,H2T-A-1096,RHYn Interco ,,terranets bw GmbH,Advanced,Repurposed,Section 4 - Freiburg to Offenburg,60,400,,,2035,
+,H2T-A-1096,RHYn Interco ,,terranets bw GmbH,Advanced,New,Section 5 - Offenburg to Kehl,18,250,,,2035,
+,H2T-A-1136,Nordic Hydrogen Route – Bothnian Bay – Finnish section - Pipeline,,Gasgrid Finland Oy,Advanced,New,Finnish section of the NHR pipeline,470,1200,204,80,2029,
+,H2T-A-1137,Central European Hydrogen Corridor (UKR part),,LLC Gas TSO of Ukraine,Advanced,Repurposed,СS Bogorodchany to IP Uzhhorod,221.5,1400,,30,2029,Ukraine
+,H2T-A-1137,Central European Hydrogen Corridor (UKR part),,LLC Gas TSO of Ukraine,Advanced,New,СS Bogorodchany to IP Uzhhorod,,,25,,2029,Ukraine
+,H2T-A-1144,Nordic-Baltic Hydrogen Corridor - PL section,,GAZ-SYSTEM S.A.,Advanced,New,Nordic-Baltic Hydrogen Corridor - PL section,717,,,,2029,
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,New,Axis 1: Cornisa Cantabrica,465,914.4,,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,New,Axis 1: Levante link (New),195,762,,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,Repurposed,Axis 1: Levante link (Repurposed),301,762,,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,New,Axis 1: Valle del Ebro link,545,914.4,,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,New,Axis 1: Villar de Arnedo compressor station,,,31.3,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,Repurposed,Axis 2:  Via de la Plata link (Repurposed),334,762,,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,New,Axis 2: Coruña-Zamora link,263,762,,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,New,Axis 2: Puertollano link,192,660.4,,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,New,Axis 2: Via de la Plata link (New),549,762,,,2029,Portugal
+,H2T-A-1149,Spanish Hydrogen Backbone 2030,,Enagás Infraestructuras de Hidrógeno,Advanced,New,Axis 2: Zamora compressor station,,,72.2,,2029,Portugal
+,H2T-A-1156,H2Med/CelZa ,,"REN - Gasodutos, S.A.",Advanced,New,Celorico da Beira - Spanish border,162,700,,100,2029,
+,H2T-A-1171,Nordic Hydrogen Route - Bothnian Bay- Swedish section - Pipeline,,Nordion Energi AB,Advanced,New,Swedish section of the NHR,526,1200,220,80,2029,
+,H2T-A-1205,Italian H2 Backbone ,,Snam Rete Gas S.p.A.,Advanced,New,Compressor Station,0,0,100,75,2029,Algeria; Caspia/Azerbaijan; Libya; Tunisia and Liquefied H2
+,H2T-A-1205,Italian H2 Backbone ,,Snam Rete Gas S.p.A.,Advanced,New,New Pipeline,636,850,0,75,2029,Algeria; Caspia/Azerbaijan; Libya; Tunisia and Liquefied H2
+,H2T-A-1205,Italian H2 Backbone ,,Snam Rete Gas S.p.A.,Advanced,Repurposed,Pipeline Repurposed,1697,1200,0,75,2029,Algeria; Caspia/Azerbaijan; Libya; Tunisia and Liquefied H2
+,H2T-A-1206,HU/SK hydrogen corridor ,,FGSZ Ltd.,Advanced,New,HU/SK border - Vecsés,92,800,0,75,2029,"Import from Slovakia direction and upstream countries eg. North Africa>IT>AT>SK; import from UA, import from RO direction."
+,H2T-A-1206,HU/SK hydrogen corridor ,,FGSZ Ltd.,Advanced,New,Vecsés-Ősi,104,600,0,75,2029,"Import from Slovakia direction and upstream countries eg. North Africa>IT>AT>SK; import from UA, import from RO direction."
+,H2T-A-1236,"DK Hydrogen Pipeline, West DK Hydrogen System",,Energinet,Advanced,Repurposed,Ellund-Egtved,93,750,,45,2028,
+,H2T-A-1236,"DK Hydrogen Pipeline, West DK Hydrogen System",,Energinet,Advanced,New,"Fredericia-Esbjerg
+Esbjerg-Ll. Torup Storage",271,915,,90,2028,
+,H2T-A-1250,NWH2,,Nord-West Oelleitung GmbH (NWO),Advanced,Repurposed,NWH2,55,1000,,,2027,Norway; indicate others  ammonia sourced globally
+,H2T-A-1259,HU/RO hydrogen corridor ,,FGSZ Ltd.,Advanced,New,RO/HU border - Vecsés,203,800,32,75,2029,Turkey; Import from Romania direction and upstream countries  from direction South  East .
+,H2T-A-1264,Slovak Hydrogen Backbone,,"eustream,a.s.",Advanced,New,Compressor station Plavecký Peter,0,0,60,55,2029,Algeria; from Ukraine
+,H2T-A-1264,Slovak Hydrogen Backbone,,"eustream,a.s.",Advanced,New,Compressor station Veľké Kapušany,0,0,60,55,2029,Algeria; from Ukraine
+,H2T-A-1264,Slovak Hydrogen Backbone,,"eustream,a.s.",Advanced,Repurposed,Section Košice - UA/SK border,72,1200,0,47,2029,Algeria; from Ukraine
+,H2T-A-1264,Slovak Hydrogen Backbone,,"eustream,a.s.",Advanced,Repurposed,Section Nitra - Veľké Zlievce,112,1200,0,47,2029,Algeria; from Ukraine
+,H2T-A-1264,Slovak Hydrogen Backbone,,"eustream,a.s.",Advanced,Repurposed,Section Plavecký Peter - Baumgarten,45,900,0,45,2029,Algeria; from Ukraine
+,H2T-A-1264,Slovak Hydrogen Backbone,,"eustream,a.s.",Advanced,Repurposed,Section Plavecký Peter - Lanžhot,40,900,0,45,2029,Algeria; from Ukraine
+,H2T-A-1264,Slovak Hydrogen Backbone,,"eustream,a.s.",Advanced,Repurposed,Section Plavecký Peter - Nitra,73,1200,0,47,2029,Algeria; from Ukraine
+,H2T-A-1264,Slovak Hydrogen Backbone,,"eustream,a.s.",Advanced,Repurposed,Section Veľké Zlievce - Košice,158,1200,0,47,2029,Algeria; from Ukraine
+,H2T-A-1280,Nordic-Baltic Hydrogen Corridor - LV section,,"Conexus Baltic Grid, JSC",Advanced,New,,288,700,,,2029,
+,H2T-A-1291,Hynframed,,GRTgaz,Advanced,New,phase 1 - Fos Lavera La Mede loop,50,400,,67.7,2029,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,New,Interconnection BE-NL,106,600,,,2026,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,New,Interconnection BE-FR (Mons),52,400,,,2028,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,New,Interconnection BE-DE,223,900,,,2029,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,New,Interconnection BE-FR (Blaregnies),115,1000,,,2030,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,New,Import Zeebruges to Ghent,6,1000,,,2032,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,Repurposed,Import Zeebruges to Ghent,52,1000,,,2032,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,Repurposed,Interconnection BE-FR (Alveringem),74,900,,,2034,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,New,Interconnection BE-UK,231,1000,,,2034,
+,H2T-A-1311,Belgian Hydrogen Backbone,,Fluxys Hydrogen,Advanced,New,Interconnection BE-LU,95,600,,,2035,
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,Repurposed,Captieux to Lussagnet,57,700,,59,2029,da
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,New,Castillon to Captieux,71,600,,60,2029,"ja, aber nicht direkt nach Captieux, sondern halbweg"
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,New,Compressor Station of Lussagnet. Power of 4 MW.,,,4,,2029,da
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,New,HySoW storage (Dax) to Lussagnet,62,500,,60,2029,da
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,New,Lacq to HySoW storage (Dax),51,400,,45,2029,da
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,Repurposed,Lussagnet to Lussan,87,600,,55,2029,wo ist Lussan?
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,New,Lussan to Lias,33,600,,55,2029,da
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,New,Port de Bordeaux terminal to Castillon,56,100,,50,2029,da
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,New,Compressor Station of Lussagnet reinforce for newly built interconnector in Irun,,,36,,2039,da
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,New,Lussagnet to Irun (Interconnector FR-ES),147,900,,80,2039,da
+,H2T-A-1327,HySoW Atlantic,,Teréga,Advanced,Repurposed,Lussagnet to Larrau,123,650,,44,2041,da
+,H2T-A-1355,Baltic Sea Hydrogen Collector – Offshore Pipeline [BHC] – Finland,,Gasgrid Finland Oy,Advanced,New,Åland - Germany,1260,1200,,150,2029,
+,H2T-A-1355,Baltic Sea Hydrogen Collector – Offshore Pipeline [BHC] – Finland,,Gasgrid Finland Oy,Advanced,New,Finland - Åland,100,1200,,150,2029,
+,H2T-A-1355,Baltic Sea Hydrogen Collector – Offshore Pipeline [BHC] – Finland,,Gasgrid Finland Oy,Advanced,New,Sweden -Åland,200,1200,,150,2029,
+,H2T-N-569,HY-FEN – H2 Corridor Spain – France – Germany connection,,GRTgaz,Less-Advanced,Repurposed,Cervilles / Obergailbach,113,900,,67,229,da
+,H2T-N-569,HY-FEN – H2 Corridor Spain – France – Germany connection,,GRTgaz,Less-Advanced,Repurposed,Etrez / Voisines,204,1200,13,67,2029,da
+,H2T-N-569,HY-FEN – H2 Corridor Spain – France – Germany connection,,GRTgaz,Less-Advanced,New,Fos sur Mer / Etrez,403,900,13,67,2029,da
+,H2T-N-569,HY-FEN – H2 Corridor Spain – France – Germany connection,,GRTgaz,Less-Advanced,New,HyFen / MosaHyc,20,750,,30,2029,da
+,H2T-N-569,HY-FEN – H2 Corridor Spain – France – Germany connection,,GRTgaz,Less-Advanced,Repurposed,Lanevelotte / Chalampé,170,450,,36.5,2029,da
+,H2T-N-569,HY-FEN – H2 Corridor Spain – France – Germany connection,,GRTgaz,Less-Advanced,New,Voisines / Cervilles,136,900,89,67,2029,da
+,H2T-N-572,Project Union - East,,National Gas Transmission ,Less-Advanced,New,Bacton to Wisbech Nene,97.2,900,45,60,2032,United Kingdom
+,H2T-N-572,Project Union - East,,National Gas Transmission ,Less-Advanced,Repurposed,Wisbech Nene to Hatton,81.7,900,,60,2032,United Kingdom
+,H2T-N-572,Project Union - East,,National Gas Transmission ,Less-Advanced,New,Bacton to Wisbech Nene phase 2,97.2,1000,75,60,2045,United Kingdom
+,H2T-N-572,Project Union - East,,National Gas Transmission ,Less-Advanced,New,Wisbech Nene to Hatton Phase 2,81.7,1000,,60,2045,United Kingdom
+,H2T-N-573,UK-BE H2 Interconnector,,National Gas & Fluxys,Less-Advanced,New,Phase 1,231,1000,83,,2032,
+,H2T-N-573,UK-BE H2 Interconnector,,National Gas & Fluxys,Less-Advanced,New,Phase 2,,,274,,2045,
+,H2T-N-619,H2 interconnection Croatia/Slovenia (Lučko-Zabok-Rogatec),,PLINACRO Ltd.,Less-Advanced,New,Lučko-Zabok,36,700,,50,2026,Croatia
+,H2T-N-619,H2 interconnection Croatia/Slovenia (Lučko-Zabok-Rogatec),,PLINACRO Ltd.,Less-Advanced,New,Zabok-Jezerišće-Sotla (Rogatec),38,700,,50,2035,Croatia
+,H2T-N-667,MidHY,,GRTgaz,Less-Advanced,New,Cruzy-Saint-Martin,220,600,,67,2029,da
+,H2T-N-735,North Africa Hydrogen Corridor,,Sea Corridor S.r.l.,Less-Advanced,Repurposed,Cap Bon – Mazara del Vallo,155,500,0,114,2029,Algeria; Tunisia
+,H2T-N-735,North Africa Hydrogen Corridor,,Sea Corridor S.r.l.,Less-Advanced,Repurposed,Cap Bon – Mazara del Vallo,155,630,0,114,2029,Algeria; Tunisia
+,H2T-N-735,North Africa Hydrogen Corridor,,Sea Corridor S.r.l.,Less-Advanced,New,Cap Bon – Mazara del Vallo,155,900,0,114,2029,Algeria; Tunisia
+,H2T-N-735,North Africa Hydrogen Corridor,,Sea Corridor S.r.l.,Less-Advanced,New,compressor station,0,0,273,0,2029,Algeria; Tunisia
+,H2T-N-735,North Africa Hydrogen Corridor,,Sea Corridor S.r.l.,Less-Advanced,New,compressor station 2,0,0,245,0,2029,Algeria; Tunisia
+,H2T-N-735,North Africa Hydrogen Corridor,,Sea Corridor S.r.l.,Less-Advanced,New,Saf Saf and Gabes – Cap Bon,590,1200,0,75,2029,Algeria; Tunisia
+,H2T-N-738,Delta Rhine Corridor H2 Germany,,Open Grid Europe GmbH,Less-Advanced,New,Delta-Rhine-Corridor (DRC)D,50,900,,,2029,The Netherlands
+,H2T-N-738,Delta Rhine Corridor H2 Germany,,Open Grid Europe GmbH,Less-Advanced,Repurposed,H2ercules  Elten-St.Hubert,68.1,900,,,2029,The Netherlands
+,H2T-N-738,Delta Rhine Corridor H2 Germany,,Open Grid Europe GmbH,Less-Advanced,Repurposed,H2ercules St. Hubert-Glehn,29.6,900,,,2029,The Netherlands
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,New,Au am Rhein - Schwarzach,33,1000,,70,2040,
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,New,Barbelroth - Au am Rhein,23,1000,,70,2040,
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,New,Eckartsweier - Hügelheim,85.4,1000,,70,2040,
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,Repurposed,Hügelheim - Hüsingen,31.5,900,,70,2040,
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,New,Hüsingen - Wallbach,14.8,900,,70,2040,
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,Repurposed,Mittelbrunn - Barbelroth,56,1000,,70,2040,
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,Repurposed,Schwarzach - Eckartsweier,28.6,1000,,70,2040,
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,New,Mittelbrunn Compressor station,,,27.8,,2046,
+,H2T-N-740,Alpine HyWay,,Fluxys TENP GmbH & Open Grid Europe GmbH,Less-Advanced,New,Schwarzach Compressor station,,,27.8,,2050,
+,H2T-N-777,H2 transmission system in Bulgaria (Phase 2 of SEE H2 Priority Corridor),,Bulgartansgaz EAD,Less-Advanced,New,Sofia - Ruse,330,1000,72,80,2029,
+,H2T-N-796,FLOW - Making Hydrogen Happen (East) ,,GASCADE Gastransport GmbH,Less-Advanced,Repurposed,pipeline section North,283,1400,,,2025,"Scandinavian Baltic Sea, national production in Germany"
+,H2T-N-796,FLOW - Making Hydrogen Happen (East) ,,GASCADE Gastransport GmbH,Less-Advanced,Repurposed,pipeline section South,197,1400,,,2029,"Scandinavian Baltic Sea, national production in Germany"
+,H2T-N-796,FLOW - Making Hydrogen Happen (East) ,,GASCADE Gastransport GmbH,Less-Advanced,New,pipeline to the German-Polish border near Schwedt,49,,,,2029,"Scandinavian Baltic Sea, national production in Germany"
+,H2T-N-800,H2 Interconnector Bornholm-Lubmin (IBL),,GASCADE Gastransport GmbH,Less-Advanced,New,H2 Interconnector Bornholm-Lubmin,140,1000,30,,2028,Onshore and Offshore Windparks and Onshore Electrolysis on Bornholm Island
+,H2T-N-849,FLOW - Making Hydrogen Happen (West),,GASCADE Gastransport GmbH,Less-Advanced,Repurposed,JAGAL-South 1,205,1200,,,2025,"Scandinavian Baltic Sea, national production in Germany, via reverse flow from France and Austria "
+,H2T-N-849,FLOW - Making Hydrogen Happen (West),,GASCADE Gastransport GmbH,Less-Advanced,Repurposed,JAGAL-South2,134,1200,,,2028,"Scandinavian Baltic Sea, national production in Germany, via reverse flow from France and Austria "
+,H2T-N-849,FLOW - Making Hydrogen Happen (West),,GASCADE Gastransport GmbH,Less-Advanced,Repurposed,MIDAL-South,282,800,,,2028,"Scandinavian Baltic Sea, national production in Germany, via reverse flow from France and Austria "
+,H2T-N-849,FLOW - Making Hydrogen Happen (West),,GASCADE Gastransport GmbH,Less-Advanced,New,pipeline from Lampertheim to Ludwigshafen,10,800,,,2028,"Scandinavian Baltic Sea, national production in Germany, via reverse flow from France and Austria "
+,H2T-N-849,FLOW - Making Hydrogen Happen (West),,GASCADE Gastransport GmbH,Less-Advanced,Repurposed,STEGAL-LOOP,97,1000,,,2028,"Scandinavian Baltic Sea, national production in Germany, via reverse flow from France and Austria "
+,H2T-N-849,FLOW - Making Hydrogen Happen (West),,GASCADE Gastransport GmbH,Less-Advanced,Repurposed,STEGAL-West,215,800,,,2028,"Scandinavian Baltic Sea, national production in Germany, via reverse flow from France and Austria "
+,H2T-N-849,FLOW - Making Hydrogen Happen (West),,GASCADE Gastransport GmbH,Less-Advanced,New,pipeline from Ludwigshafen to Wörth,50,800,,,2030,"Scandinavian Baltic Sea, national production in Germany, via reverse flow from France and Austria "
+,H2T-N-849,FLOW - Making Hydrogen Happen (West),,GASCADE Gastransport GmbH,Less-Advanced,New,pipeline from Wörth to Karlsruhe,10,800,,,2030,"Scandinavian Baltic Sea, national production in Germany, via reverse flow from France and Austria "
+,H2T-N-854,H2 Interconnector Bornholm-Lubmin (Energinet),,Energinet/Gascade,Less-Advanced,,,,,,,,
+,H2T-N-856,Baltic Sea Hydrogen Collector - tie-in to the Polish system,,GAZ-SYSTEM S.A.,Less-Advanced,New,Baltic Sea Hydrogen Collector - tie-in to the Polish system,95,,,,2031,
+,H2T-N-884,CHE Pipeline,,Equinor ASA and Gassco AS,Less-Advanced,New,CHE Pipeline - West coast of Norway to Draupner,300,1016,,145,2030,Norway; Reforming of natural gas
+,H2T-N-884,CHE Pipeline,,Equinor ASA and Gassco AS,Less-Advanced,Repurposed,CHE Pipeline- Draupner to Denmark,235,1016,,120,2030,Norway; Reforming of natural gas
+,H2T-N-884,CHE Pipeline,,Equinor ASA and Gassco AS,Less-Advanced,Repurposed,CHE Pipeline-Denmark to Germany,25,1016,,105,2030,Norway; Reforming of natural gas
+,H2T-N-884,CHE Pipeline,,Equinor ASA and Gassco AS,Less-Advanced,Repurposed,CHE Pipeline-Germany to Dornum/ Wilhelmshaven,400,1016,,100,2030,Norway; Reforming of natural gas
+,H2T-N-970,Internal hydrogen infrastructure in Greece towards the Bulgarian border,,DESFA S.A.,Less-Advanced,New,Internal hydrogen infrastructure in Greece towards the Bulgarian border,540,1000,60,,2029,
+,H2T-N-983,Hydrogen Highway - Southern Section,,GAZ-SYSTEM S.A.,Less-Advanced,New,Hydrogen Highway - Southern Section,1274,,,,2039,
+,H2T-N-989,doing hydrogen,,ONTRAS Gastransport GmbH,Less-Advanced,Repurposed,Pipeline Berlin to Leipzig,160,,,,2027,Electrolysis
+,H2T-N-989,doing hydrogen,,ONTRAS Gastransport GmbH,Less-Advanced,Repurposed,Pipeline Berlin to Blumberg,55,,,,2028,Electrolysis
+,H2T-N-989,doing hydrogen,,ONTRAS Gastransport GmbH,Less-Advanced,New,Pipeline Rostock to Güstrow,56,,,,2028,Electrolysis
+,H2T-N-989,doing hydrogen,,ONTRAS Gastransport GmbH,Less-Advanced,New,Pipeline Güstrow to Berlin,205,,,,2029,Electrolysis
+,H2T-N-989,doing hydrogen,,ONTRAS Gastransport GmbH,Less-Advanced,New,Pipeline Berlin to Eisenhüttenstadt,140,,,,2030,Electrolysis
+,H2T-N-991,AquaDuctus,,GASCADE Gastransport GmbH ,Less-Advanced,New,AquaDuctus - SEN-1 connection,203,1200,,,2029,"German Exclusive Economic Zone of the North Sea, UK, Belgium, Scotland, Norway, Denmark and the Netherlands"
+,H2T-N-991,AquaDuctus,,GASCADE Gastransport GmbH ,Less-Advanced,New,AquaDuctus AWZ connection,92,1400,,,2029,"German Exclusive Economic Zone of the North Sea, UK, Belgium, Scotland, Norway, Denmark and the Netherlands"
+,H2T-N-991,AquaDuctus,,GASCADE Gastransport GmbH ,Less-Advanced,New,AquaDuctus AWZ connection,221,1200,,,2029,"German Exclusive Economic Zone of the North Sea, UK, Belgium, Scotland, Norway, Denmark and the Netherlands"
+,H2T-N-996,Green Octopus Mitteldeutschland,,ONTRAS Gastransport GmbH and VNG Gasspeicher GmbH,Less-Advanced,Repurposed,Northern branch Leipzig,43,,,,2027,Electrolysis
+,H2T-N-996,Green Octopus Mitteldeutschland,,ONTRAS Gastransport GmbH and VNG Gasspeicher GmbH,Less-Advanced,Repurposed,Southern branch Leipzig,60,,,,2027,Electrolysis
+,H2T-N-996,Green Octopus Mitteldeutschland,,ONTRAS Gastransport GmbH and VNG Gasspeicher GmbH,Less-Advanced,New,Pipeline from Salzgitter to Wefensleben,67,,,,2028,Electrolysis
+,H2T-N-996,Green Octopus Mitteldeutschland,,ONTRAS Gastransport GmbH and VNG Gasspeicher GmbH,Less-Advanced,Repurposed,Pipeline from Wefensleben to Bad Lauchstädt,131,,,,2028,Electrolysis
+,H2T-N-1011,HyONE ,,N.V. Nederlandse Gasunie,Less-Advanced,New,Eastern leg,160,1066,,,,
+,H2T-N-1011,HyONE ,,N.V. Nederlandse Gasunie,Less-Advanced,New,Interconnector NL-DE,100,1066,,,,
+,H2T-N-1011,HyONE ,,N.V. Nederlandse Gasunie,Less-Advanced,New,Western leg,220,1066,,,,
+,H2T-N-1017,H2Poseidon Pipeline,,Natural Gas Submarine Interconnector Greece-Italy Poseidon S.A,Less-Advanced,New,H2Poiseidon Pipeline onshore,130,915,0,,2034,"Israel; Cyprus and Crete resources. MENA area, among which Saudi Arabia, Egypt and Jordan sources. Worldwide potential supply through"
+,H2T-N-1017,H2Poseidon Pipeline,,Natural Gas Submarine Interconnector Greece-Italy Poseidon S.A,Less-Advanced,New,H2Poseidon Pipeline offshore,210,915,100,,2034,"Israel; Cyprus and Crete resources. MENA area, among which Saudi Arabia, Egypt and Jordan sources. Worldwide potential supply through"
+,H2T-N-1122,Nordic-Baltic Hydrogen Corridor - EE section,,Elering AS,Less-Advanced,New,Nordic-Baltic Hydrogen Coridor – EE section - offshore,40,1200,,,2029,
+,H2T-N-1122,Nordic-Baltic Hydrogen Corridor - EE section,,Elering AS,Less-Advanced,New,Nordic-Baltic Hydrogen Coridor – EE section - onshore,250,1200,,,2029,
+,H2T-N-1151,H2Med-BarMar,,Enagás Infraestructuras de Hidrógeno/Terega/GRTgaz/Open Grid Europe,Less-Advanced,New,Barcelone/Fos-Sur-Mer,450,1050,140,210,2029,Morocco (>2030)
+,H2T-N-1178,Rostock - Wrangelsburg,,GASCADE Gastransport GmbH,Less-Advanced,New,Rostock-Wrangelsburg,105,1000,,80,2028,several supply sources worldwide
+,H2T-N-1179,Edesbüttel - Bobbau,,GASCADE Gastransport GmbH,Less-Advanced,New,Edesbüttel-Bobbau,142,1200,,80,2029,Hydrogen that will be injected into the national core grid. This hydrogen will derive from various sources throughout Europe 
+,H2T-N-1187,HY4Link (FR),,GRTgaz,Less-Advanced,New,border - Thionville; Thionville - Bouzonville,92,600,,67.7,2030,n/a
+,H2T-N-1187,HY4Link (FR),,GRTgaz,Less-Advanced,New,Thionville-Cerville,93,600,,67.7,2034,n/a
+,H2T-N-1237,Croatia-Slovenia-Austria H2 corridor,,Plinovodi d.o.o.,Less-Advanced,Repurposed,M1/1,58,800,,70,2029,Other sources in region.
+,H2T-N-1239,Nordic-Baltic Hydrogen Corridor - LT section,,AB Amber Grid,Less-Advanced,New,LT section,500,,,,,
+,H2T-N-1245,AtlantHYc,,GRTgaz,Less-Advanced,New,microgrid,10,400,,30,2029,da
+,H2T-N-1245,AtlantHYc,,GRTgaz,Less-Advanced,New,Dorsale,450,800,,50,2032,da
+,H2T-N-1245,AtlantHYc,,GRTgaz,Less-Advanced,New,offshore,100,,,,2032,da
+,H2T-N-1251,Czech H2 Backbone NORTH,,"NET4GAS, s.r.o.",Less-Advanced,Repurposed,SK/CZ border – CZ/DE North border,381,1000,,73.5,2029,"Algeria; Norway; Turkey; H2 from Ukraine, North Africa, Balkans, Turkey, Baltics and Nordics."
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Axis 1: Paterna compressor station,,,36.4,,2039,"Portugal, North Africa"
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Axis 1: Tivissa compressor station,,,86.7,,2039,"Portugal, North Africa"
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Axis 2: Cáceres compressor station,,,26.7,,2039,"Portugal, North Africa"
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Axis 2: Salamanca compressor station,,,38.9,,2039,"Portugal, North Africa"
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Axis 3: Alcazar compressor station,,,115.9,,2039,"Portugal, North Africa"
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Axis 3: Cordoba compressor station,,,66.1,,2039,"Portugal, North Africa"
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,Repurposed,Axis 3: Meshing of central area,931,812.8,,,2039,"Portugal, North Africa"
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,"Axis 4: North Africa imports link, Algeciras link",335,812.8,,,2039,"Portugal, North Africa"
+,H2T-N-1252,Spanish hydrogen backbone 2040,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Axis 4: Transversal link,265,762,,,2039,"Portugal, North Africa"
+,H2T-N-1255,H2 repurposing interconnection HR-HU,,PLINACRO Ltd.,Less-Advanced,Repurposed,Slobodnica-Donji Miholjac,80,800,,50,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,New,Bosiljevo-Sisak-Kozarac,122,800,,75,2026,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,New,Kozarac-Slobodnica,128,800,,50,2030,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Beničanci-Našice,25.5,300,,30,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Donji Miholjac-Beničanci,12.5,300,,30,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Donji Miholjac-Osijek,51,300,,30,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Lučko-Ivanja Reka,20,700,,50,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Ludbreg-Varaždin,20,300,,30,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Našice-Slavonski Brod,35,300,,30,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Virovitica-Kutina,80,500,,30,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Zabok-Ludbreg,67,500,,30,2040,
+,H2T-N-1274,H2 backbone Croatia - North,,Plinacro Ltd.,Less-Advanced,Repurposed,Zagreb Istok-Kutina,67,600,,50,2040,
+,H2T-N-1281,HUSI hydrogen corridor,,FGSZ Ltd.,Less-Advanced,New,HU/SI border - Nagykanizsa - Ősi,201,600,20,75,2035,"Turkey; North Africa source, Croatian H2 source, Croatian green ammonia sorce from KRK island,  Hungarian H2 productions."
+,H2T-N-1283,H2 Larrau,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,H2 interconnector Larrau,146,660.4,,,2041,"Portugal, North Africa"
+,H2T-N-1285,H2 Irún,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Compressor Station Vergara,,,44.7,,2039,"Portugal, North Africa"
+,H2T-N-1285,H2 Irún,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Pipeline,82,660.4,,,2039,"Portugal, North Africa"
+,H2T-N-1286,Alpine H2 Corridor,,Fluxswiss sagl,Less-Advanced,Repurposed,Converted pipeline Däniken to Wallbach,35,900,0,67.5,2032,"Algeria; Italy, Iberian Peninsula (Portugal, Spain)"
+,H2T-N-1286,Alpine H2 Corridor,,Fluxswiss sagl,Less-Advanced,Repurposed,Converted pipeline Ruswil to Däniken,38,1200,0,67.5,2032,"Algeria; Italy, Iberian Peninsula (Portugal, Spain)"
+,H2T-N-1286,Alpine H2 Corridor,,Fluxswiss sagl,Less-Advanced,New,H2 pipeline Passo Gries to Ruswil,94,600,0,75,2032,"Algeria; Italy, Iberian Peninsula (Portugal, Spain)"
+,H2T-N-1286,Alpine H2 Corridor,,Fluxswiss sagl,Less-Advanced,New,H2 pipeline Oltingue to Lostorf,55,900,0,67.5,2039,"Algeria; Italy, Iberian Peninsula (Portugal, Spain)"
+,H2T-N-1286,Alpine H2 Corridor,,Fluxswiss sagl,Less-Advanced,Repurposed,Converted pipeline Passo Gries to Ruswil,94,1200,0,67.5,2043,"Algeria; Italy, Iberian Peninsula (Portugal, Spain)"
+,H2T-N-1294,HY4Link,,Creos Luxembourg S.A.,Less-Advanced,New,"(1) Bras-Frisange 
+(2) Service Network",80,600,,67.7,2035,
+,H2T-N-1307,H2 backbone Croatia - South,,Plinacro Ltd.,Less-Advanced,Repurposed,Bosiljevo-Split,297,500,,50,2040,Croatia
+,H2T-N-1307,H2 backbone Croatia - South,,Plinacro Ltd.,Less-Advanced,Repurposed,Pula-Rijeka,90,500,,50,2040,Croatia
+,H2T-N-1307,H2 backbone Croatia - South,,Plinacro Ltd.,Less-Advanced,Repurposed,Rijeka-Karlovac,100,500,,50,2040,Croatia
+,H2T-N-1307,H2 backbone Croatia - South,,Plinacro Ltd.,Less-Advanced,Repurposed,Zadar-Benkovac,37,300,,50,2040,Croatia
+,H2T-N-1310,Nordic-Baltic Hydrogen Corridor - DE section,,ONTRAS Gastransport GmbH,Less-Advanced,New,Construction of H2-IP at the border PL/DE,0.1,,,,2029,Electrolysis
+,H2T-N-1310,Nordic-Baltic Hydrogen Corridor - DE section,,ONTRAS Gastransport GmbH,Less-Advanced,New,Pipeline from Eisenhüttenstadt to broder DE/PL,10.4,,,,2029,Electrolysis
+,H2T-N-1315,H2 interconnection DE-PL (FLOW East),,GASCADE Gastransport GmbH,Less-Advanced,New,Biesenbrow-Schwedt,16,,,,2029,Electrolysis
+,H2T-N-1315,H2 interconnection DE-PL (FLOW East),,GASCADE Gastransport GmbH,Less-Advanced,New,Construction of H2-IP at the border PL/DE,0.1,,,,2029,Electrolysis
+,H2T-N-1315,H2 interconnection DE-PL (FLOW East),,GASCADE Gastransport GmbH,Less-Advanced,New,Schwedt-Mescherin,33,,,,2029,Electrolysis
+,H2T-N-1324,H2Med-CelZa (Enagás),,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Zamora - Portuguese border pipeline,86,700,,,2029,
+,H2T-N-1324,H2Med-CelZa (Enagás),,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Zamora compressor station,,,24.6,100,2029,
+,H2T-N-1328,TSO connection capacities to RWE H2 Storage Staßfurt (H2S-N-802),,ONTRAS Gastransport GmbH,Less-Advanced,New,Pipeline to connect storage,12,,,,2032,Cannot be specified
+,H2T-N-1329,TSO connection capacities to EWE Hydrogen Storage Ruedersdorf (H2S-N-574),,ONTRAS Gastransport GmbH,Less-Advanced,New,Pipeline to connect storage,4,,,,2032,Cannot be specified
+,H2T-N-1354,H2 Backbone Murfeld,,Gas Connect Austria GmbH,Less-Advanced,New,SOL New,26.1,500,0,,2030,"No restriction concerning potential supply sources, especially in case of LH2  "
+,H2T-N-1356,Italy-Slovenia-Hungary H2 corridor,,Plinovodi d.o.o.,Less-Advanced,Repurposed,M1/1,20,800,,70,2029,North Africa region
+,H2T-N-1356,Italy-Slovenia-Hungary H2 corridor,,Plinovodi d.o.o.,Less-Advanced,Repurposed,M2/1,105,800,,70,2029,North Africa region
+,H2T-N-1356,Italy-Slovenia-Hungary H2 corridor,,Plinovodi d.o.o.,Less-Advanced,New,M3/1,100,800,,70,2035,North Africa region
+,H2T-N-1356,Italy-Slovenia-Hungary H2 corridor,,Plinovodi d.o.o.,Less-Advanced,New,R15/1 Pince - Lendava - Kidričevo,75,500,,70,2035,North Africa region
+,H2T-N-1360,H2 offshore pipeline between Morocco and Spain,,Enagás Infraestructuras de Hidrógeno,Less-Advanced,New,Offhshore pipeline,50,508,,100,2039,Morocco

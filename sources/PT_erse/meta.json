@@ -1,0 +1,25 @@
+{
+ "source_id": "PT:erse",
+ "publisher": "ERSE",
+ "tier": "A",
+ "countries": [
+  "PT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.erse.pt",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:25Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "8f8448b1579fb843eecf6b541a000cebdaa6b0b09cc05b29da7811a78db75e07",
+ "raw_file": "index.html",
+ "raw_bytes": 58841,
+ "sha256": "8f8448b1579fb843eecf6b541a000cebdaa6b0b09cc05b29da7811a78db75e07"
+}

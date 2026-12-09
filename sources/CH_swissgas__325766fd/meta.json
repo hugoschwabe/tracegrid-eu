@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>325766fd",
+ "publisher": "Erdgaseigenschaften 2021",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/Erdgaseigenschaften/Erdgaseigenschaften_2021_SG_D.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:04Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "113fb636b5c95eaccf5cb3d327fa0ab0a2a67bde96aeaa29952cc5e76517add2",
+ "used_ua": "browser",
+ "raw_file": "Erdgaseigenschaften_2021_SG_D.pdf",
+ "raw_bytes": 199347,
+ "sha256": "1f87ae0cd26fa44a565e92e585008b28e835f0f2e74499603592f811b85483ea",
+ "pub_date": "2021-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

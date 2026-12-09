@@ -1,0 +1,31 @@
+{
+ "source_id": "ES:cnmc>7b881ffb",
+ "publisher": "Informe de cumplimiento del Plan de ActuaciÃ³n 2021-2022",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/Resumen%20cumplimiento%20PA%202021-2022.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "ES:cnmc",
+ "accessed_at": "2026-11-11T19:47:12Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "fdbd061e4f8b3153fb8821f304a3cd28ccff0acb06bebabda98629c1a545eafe",
+ "used_ua": "bot",
+ "raw_file": "Resumen_20cumplimiento_20PA_202021-2022.pdf",
+ "raw_bytes": 242327,
+ "sha256": "3eaf56d9afc188250a596748f5d7f06f3804c012ac021942948e9506307fd595",
+ "pub_date": "2022-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

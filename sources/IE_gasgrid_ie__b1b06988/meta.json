@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>b1b06988",
+ "publisher": "Protected Disclosures Policy",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2026-09/PD-09-Protected-Disclosures-Policy.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:20Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "7f4115f1a5728014b19be8c6aa199a9337df169f199df3e7da5ae353fda05db6",
+ "used_ua": "browser",
+ "raw_file": "PD-09-Protected-Disclosures-Policy.pdf",
+ "raw_bytes": 454603,
+ "sha256": "81ad32e4b697fcd93aeb9d0cf0d451cafd8ce8877869fe4475c78b71d8904fa3",
+ "pub_date": "2026-03-23",
+ "date_source": "meta",
+ "date_scope": "portal",
+ "stale_flag": false
+}

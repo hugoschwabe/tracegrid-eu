@@ -1,0 +1,31 @@
+{
+ "source_id": "ES:cnmc>1997b5b7",
+ "publisher": "Informe de cumplimiento del Plan de ActuaciÃ³n 2024",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/2025_Resumen%20cumplimiento%20PA%202024.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "ES:cnmc",
+ "accessed_at": "2026-11-11T19:47:10Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "befcc54270039b08f843e1410e70367c5af4dab8a48db180ab34219c4f17fb93",
+ "used_ua": "browser",
+ "raw_file": "2025_Resumen_20cumplimiento_20PA_202024.pdf",
+ "raw_bytes": 148112,
+ "sha256": "a2a92d2474aadb23da1bfa73f6f536dc7581d0e457d68d5fb570f9a594efbb1e",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

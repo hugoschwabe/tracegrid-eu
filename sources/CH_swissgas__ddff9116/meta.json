@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>ddff9116",
+ "publisher": "Anlage zum Rahmenbericht - StÃ¶rfallbetrachtungen",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/swissgas/downloads/St%C3%B6rfallbetrachtungen_grosse_%C3%9Cberdeckung_Doppelrohr_D.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:06Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "81c362060ed8c1e6775f110a364086e60acca7a61ea912faa3551471f616bb00",
+ "used_ua": "browser",
+ "raw_file": "St_C3_B6rfallbetrachtungen_grosse__C3_9Cberdeckung_Doppelroh",
+ "raw_bytes": 195193,
+ "sha256": "97c7c0883d0830a05c7722139a2f8fb5c85d81d45a99d1f2225ebf1b32f44f81",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

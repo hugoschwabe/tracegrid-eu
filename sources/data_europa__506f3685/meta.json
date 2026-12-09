@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>506f3685",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/2025-12/2015-2025_odm_scores.xlsx",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:01Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "sha256_head": "480d5165c68a786e38786a7dd120f6792fcc9843179d8bbb55519994603dfc64",
+ "used_ua": "browser",
+ "raw_file": "2015-2025_odm_scores.xlsx",
+ "raw_bytes": 344091,
+ "sha256": "aa4ceed29a7e4e837a02d78b0bfc4b4182be9bd65b259100fbdcb5ffc7d21b88",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

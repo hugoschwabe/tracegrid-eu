@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<title>Amber Grid</title>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="GENERATOR" content="EasyWeb4" />
+<meta name="AUTHOR" content="Fresh Media" />
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<meta name="robots" content="" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="twitter:image" content="https://ambergrid.lt/static/themes/site/img/site_logo_share.png" /><meta property="og:title" content="Amber Grid" />
+<meta property="og:url" content="https://ambergrid.lt/" />
+<meta property="og:image" content="https://ambergrid.lt/static/themes/site/img/site_logo_share.png"><meta property="og:description" content="" />
+<meta property="og:site_name" content="Amber Grid" />
+<meta name="CERT-LT-verification" content="ecb6850c1891d9fa91a82bfadd8e38a48e0c0c2d4cc4206ee0721e4337213ae2" />
+<link rel="shortcut icon" sizes="16x16 32x32 48x48 64x64 128x128" href="/static/themes/site/img/favicon_new.ico" type="image/x-icon" />
+<link rel="icon" href="/static/themes/site/img/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="/static/themes/site/img/apple-touch-icon.png" />
+<link rel="preload" as="font" type="font/woff2" href="/static/themes/site/fonts/nunitosans/nunito-sans-v19-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/static/themes/site/fonts/nunitosans/nunito-sans-v19-latin-ext.woff2" crossorigin />
+<link rel="canonical" href="https://ambergrid.lt/" />
+<link href="/static/themes/site/css/fonts.css?v1.3.117" type="text/css" rel="stylesheet" />
+<link href="/static/themes/site/css/icons.css?v1.3.117" type="text/css" rel="stylesheet" />
+<link href="/static/themes/site/css/style.css?v1.3.117" type="text/css" rel="stylesheet" />
+</head>
+<body class="device_desktop" data-ng-app="EwSiteApp">
+<div class="loader-holder" data-html2canvas-ignore><div class="custom-loader"></div></div><div class="header_container">
+	<header class="container-fluid global_container">
+		<div class='header-holder'>
+			<div class="left-side">
+				<a class="logo_link" href="https://ambergrid.lt/" title="Amber Grid">
+					<img src="/static/themes/site//img/site_logo.svg" alt="*alt_site_homepage_image*" class="original" />
+					<img src="/static/themes/site//img/site_logo_white.svg" alt="*alt_site_homepage_image*" class="white" />
+				</a> 
+			</div>
+			<div class="right-side">
+									<a href='https://ambergrid.lt/klientams/savitarna/892' aria-label='Savitarna' class='self-service mygtukas'>Savitarna</a>
+								<div class="header_icons">
+										<a href="#" title="Paieška" aria-label="Paieška" class='search' id='search-widget-call'><span class="icon-search"></span></a>
+				</div>
+				<div class="langs">
+																													<a href="https://ambergrid.lt/en" class="lang" aria-label="*aria_label_en_select_lang*">En</a>
+															</div>
+				<div class='menu-activate'>
+					<span class='title'>Meniu</span>
+					<div class="menu-icon">
+						<span></span>
+						<span></span>
+						<span></span>
+					</div>
+				</div>
+			</div>
+		</div>    
+	</header>
+	<div class="search-widget">
+		<div class='search-holder'>
+			<div class="global_container container-fluid">
+				<span class='icon-close close-widget'></span>
+				<div class="widget-holder">
+					
+<script type="text/ng-template" id="search/title_description.html">
+	<a href="{{data.display_options.url}}" class="suggest-search__result-link">
+		<span ng-bind="data.display_options.vars.title" class="title"></span>
+	</a>
+</script>
+<script type="text/ng-template" id="search/img_title.html">
+	<a href="{{data.display_options.url}}" class="suggest-search__result-link">
+		<span ng-bind="data.display_options.vars.title" class="title"></span>
+	</a>
+</script>
+<script type="text/ng-template" id="search/img_title_description.html">
+	<a href="{{data.display_options.url}}" class="suggest-search__result-link">
+		<span ng-bind="data.display_options.vars.title" class="title"></span>
+	</a>
+</script>
+<script type="text/ng-template" id="search/module_gallery.html">
+	<a href="javascript:void(0);" id="album{{data.display_options.vars.albumid}}" ng-click="changeLocationHash(data, 'album', 'albumid');" data-url="{{data.display_options.url}}" class="suggest-search__result-link">
+		<span ng-bind="data.display_options.vars.title" class="title"></span>
+	</a>
+</script>
+<script type="text/ng-template" id="search/module_youtubegallery.html">
+	<a href="javascript:void(0);" id="yt{{data.display_options.vars.youtubeid}}" ng-click="changeLocationHash(data, 'yt', 'youtubeid');" data-url="{{data.display_options.url}}" class="suggest-search__result-link">
+		<span ng-bind="data.display_options.vars.title" class="title"></span>
+	</a>
+</script>
+<script type="text/ng-template" id="search/kardoctors.html">
+	<a href="{{data.display_options.url}}" class="suggest-search__result-link">
+		<span class="title">{{data.display_options.vars.title}} <span ng-bind="data.display_options.vars.speciality" class="spec"></span></span>
+	</a>
+</script>
+
+<div data-suggest-search-container="" data-ng-controller="SuggestSearchCtrl" data-search-url="/search/suggestdata" data-ng-cloak>
+	<div>
+		<form aria-label="*aria_label_search_form*" action="/search/search" method="post">
+			<div class="input-holder">
+				<h2>Paieška</h2>
+				<input type="hidden" name="SITEXSRF141" value="1x5zs442u6432s68yxy2yr7typg2sa8e"/>
+				<input type="text" name="text" data-ng-model="sdquery" data-ng-change="find();" placeholder="Įveskite frazę" autocomplete="off" title="*title_atr_search_form_input*" aria-label="*aria_label_search_form_input*"/>
+			</div>
+			<div data-ng-if="searchresults.length>0" class="suggest-search-results" data-ng-class="searchresults.length>0 ? 'showres' : ''">
+				<div class="search_results">
+					<div class="suggest-search__block">
+						<div data-ng-repeat="data in searchresults | limitTo:4" data-ng-include="getDataTemplate(data);" class="suggest-search__result"></div>
+					</div>
+				</div>
+				<div class='search-bottom'>
+					<a data-ng-href="{{search_url}}" class='mygtukas transparent right-icon'>Visi rezultatai</a>
+				</div>
+			</div>
+		</form>
+	</div>
+</div>				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class='side-menu'>
+	<div class="container-fluid global_container">
+		<div class='side-menu__header'>
+			<div class="left-side">
+				<a class="logo_link" href="https://ambergrid.lt/" title="Amber Grid">
+					<img src="/static/themes/site//img/site_logo.svg" alt="*alt_site_homepage_image*" />
+				</a> 
+			</div>
+			<div class="right-side">
+				<div class='menu-activate'>
+					<div class="menu-icon">
+						<span></span>
+						<span></span>
+						<span></span>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class='menu-holder'>
+			<div class='main-menu'>
+				<ul>
+			<li class="has-childs ">
+			<a class="" href="/mes/1">
+				<span class='icon icon-plus'></span>
+				Mes			</a>
+							<ul>
+			<li class="has-childs ">
+			<a class="" href="/mes/amber-grid/6">
+				<span class='icon icon-plus'></span>
+				Amber Grid			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/mes/amber-grid/kas-mes/2">
+				<span class='icon icon-plus'></span>
+				Kas mes?			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/amber-grid/vadovybe/3">
+				<span class='icon icon-plus'></span>
+				Vadovybė			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/amber-grid/veiklos-tikslai/13">
+				<span class='icon icon-plus'></span>
+				Veiklos tikslai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/amber-grid/strategija/14">
+				<span class='icon icon-plus'></span>
+				Strategija			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/amber-grid/politikos/15">
+				<span class='icon icon-plus'></span>
+				Politikos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/amber-grid/ataskaitos/118">
+				<span class='icon icon-plus'></span>
+				Ataskaitos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/amber-grid/organizacijos-struktura/16">
+				<span class='icon icon-plus'></span>
+				Organizacijos struktūra			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/amber-grid/asociacijos/17">
+				<span class='icon icon-plus'></span>
+				Asociacijos			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/mes/investuotojams/19">
+				<span class='icon icon-plus'></span>
+				Investuotojams			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/informacija-investuotojams/658">
+				<span class='icon icon-plus'></span>
+				Informacija investuotojams			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/esminiai-ivykiai/53">
+				<span class='icon icon-plus'></span>
+				Esminiai įvykiai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/finansines-ataskaitos-ir-pranesimai/657">
+				<span class='icon icon-plus'></span>
+				Finansinės ataskaitos ir pranešimai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/finansiniai-rodikliai/747">
+				<span class='icon icon-plus'></span>
+				Finansiniai rodikliai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/prekyba-akcijomis/654">
+				<span class='icon icon-plus'></span>
+				Prekyba akcijomis			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/istorine-prekybos-informacija/655">
+				<span class='icon icon-plus'></span>
+				Istorinė prekybos informacija			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/kalendorius/121">
+				<span class='icon icon-plus'></span>
+				Kalendorius			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/visuotiniai-akcininku-susirinkimai/656">
+				<span class='icon icon-plus'></span>
+				Visuotiniai akcininkų susirinkimai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/sandoriai-su-susijusiomis-salimis/119">
+				<span class='icon icon-plus'></span>
+				Sandoriai su susijusiomis šalimis			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/dividendai/605">
+				<span class='icon icon-plus'></span>
+				Dividendai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/investuotojams/kontaktai/606">
+				<span class='icon icon-plus'></span>
+				Kontaktai			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/mes/atsakomybe/18">
+				<span class='icon icon-plus'></span>
+				Atsakomybė			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/mes/atsakomybe/tvarumas/52">
+				<span class='icon icon-plus'></span>
+				Tvarumas			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/atsakomybe/aplinkosauga/123">
+				<span class='icon icon-plus'></span>
+				Aplinkosauga			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/atsakomybe/energijos-sutaupymai/126">
+				<span class='icon icon-plus'></span>
+				Energijos sutaupymai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/atsakomybe/korupcijos-prevencija/125">
+				<span class='icon icon-plus'></span>
+				Korupcijos prevencija			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/atsakomybe/pasitikejimo-linija/807">
+				<span class='icon icon-plus'></span>
+				Pasitikėjimo linija			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/mes/atsakomybe/vidinis-pranesimu-kanalas/1242">
+				<span class='icon icon-plus'></span>
+				Vidinis pranešimų kanalas			</a>
+					</li>
+	</ul>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/klientams/11">
+				<span class='icon icon-plus'></span>
+				Klientams			</a>
+							<ul>
+			<li class="has-childs ">
+			<a class="" href="/klientams/perdavimo-sistema/12">
+				<span class='icon icon-plus'></span>
+				Perdavimo sistema			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-sistema/lietuvos-perdavimo-sistema/578">
+				<span class='icon icon-plus'></span>
+				Lietuvos perdavimo sistema			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-sistema/strateginiai-projektai/587">
+				<span class='icon icon-plus'></span>
+				Strateginiai projektai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-sistema/ismanioji-infrastruktura/1108">
+				<span class='icon icon-plus'></span>
+				Išmanioji infrastruktūra			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-sistema/infrastrukturos-pletra/579">
+				<span class='icon icon-plus'></span>
+				Infrastruktūros plėtra			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-sistema/remontu-grafikas/740">
+				<span class='icon icon-plus'></span>
+				Remontų grafikas			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-sistema/bim-taikymas-amber-grid-projektuose/1007">
+				<span class='icon icon-plus'></span>
+				BIM taikymas Amber Grid projektuose			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/klientams/perdavimo-paslaugos/20">
+				<span class='icon icon-plus'></span>
+				Perdavimo paslaugos			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/naudojimosi-perdavimo-sistema-taisykles/595">
+				<span class='icon icon-plus'></span>
+				Naudojimosi perdavimo sistema taisyklės			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/sutartys/596">
+				<span class='icon icon-plus'></span>
+				Sutartys			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/kainos-ir-mokesciai/599">
+				<span class='icon icon-plus'></span>
+				Kainos ir mokesčiai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/kainu-skaiciuokle/129">
+				<span class='icon icon-plus'></span>
+				Kainų skaičiuoklė			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/pajegumai-ir-duju-srautai/598">
+				<span class='icon icon-plus'></span>
+				Pajėgumai ir dujų srautai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/duju-kokybe/1290">
+				<span class='icon icon-plus'></span>
+				Dujų kokybė			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/balansavimas/21">
+				<span class='icon icon-plus'></span>
+				Balansavimas			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/sgdt-lesu-administravimas/22">
+				<span class='icon icon-plus'></span>
+				SGDT lėšų administravimas			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/perdavimo-sistemos-naudotojai/597">
+				<span class='icon icon-plus'></span>
+				Perdavimo sistemos naudotojai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/amber-gas-corridor/1230">
+				<span class='icon icon-plus'></span>
+				Amber Gas Corridor			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/perdavimo-paslaugos/dazniausiai-uzduodami-klausimai/1065">
+				<span class='icon icon-plus'></span>
+				Dažniausiai užduodami klausimai			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/klientams/prisijungimas-prie-perdavimo-sistemos/1033">
+				<span class='icon icon-plus'></span>
+				Prisijungimas prie perdavimo sistemos			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/klientams/prisijungimas-prie-perdavimo-sistemos/vartotoju-ir-duju-sistemos-operatoriu-prijungimas/954">
+				<span class='icon icon-plus'></span>
+				Vartotojų ir dujų sistemos operatorių prijungimas			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/prisijungimas-prie-perdavimo-sistemos/biometano-gamintoju-prijungimas/938">
+				<span class='icon icon-plus'></span>
+				Biometano gamintojų prijungimas			</a>
+					</li>
+	</ul>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/atviri-duomenys/24">
+				<span class='icon icon-plus'></span>
+				Atviri duomenys			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/klientams/savitarna/892">
+				<span class='icon icon-plus'></span>
+				Savitarna			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="https://transparency.entsog.eu/#/umm/unavailabilitiesgasfacilities" target="_blank">
+				<span class='icon icon-plus'></span>
+				UMM žinutės			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/saugumas/27">
+				<span class='icon icon-plus'></span>
+				Saugumas			</a>
+							<ul>
+			<li class="has-childs ">
+			<a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/580">
+				<span class='icon icon-plus'></span>
+				Darbai perdavimo sistemos objektuose			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/darbu-duju-aplinkoje-kategorijos/585">
+				<span class='icon icon-plus'></span>
+				Darbų dujų aplinkoje kategorijos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/sutikimo-dirbti-suteikimo-tvarka/582">
+				<span class='icon icon-plus'></span>
+				Sutikimo dirbti suteikimo tvarka			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/kvalifikaciniai-reikalavimai/584">
+				<span class='icon icon-plus'></span>
+				Kvalifikaciniai reikalavimai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/prasymas-del-sutikimo-vykdyti-darbus/127">
+				<span class='icon icon-plus'></span>
+				Prašymas dėl sutikimo vykdyti darbus			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/saugos-reikalavimu-atmintine/998">
+				<span class='icon icon-plus'></span>
+				Saugos reikalavimų atmintinė			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/dujotiekio-statybos-paso-ir-jo-pildymo-formos/1217">
+				<span class='icon icon-plus'></span>
+				Dujotiekio statybos paso ir jo pildymo formos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/blaivumo-tikrinimas-amber-grid-objektuose/1361">
+				<span class='icon icon-plus'></span>
+				Blaivumo tikrinimas „Amber Grid" objektuose			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/saugumas/zemes-savininkams/39">
+				<span class='icon icon-plus'></span>
+				Žemės savininkams			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/saugumas/zemes-savininkams/saugok-save-ir-dujotieki/884">
+				<span class='icon icon-plus'></span>
+				Saugok save ir dujotiekį			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/zemes-savininkams/ka-svarbu-zinoti-apie-duju-perdavimo-sistema/865">
+				<span class='icon icon-plus'></span>
+				Ką svarbu žinoti apie dujų perdavimo sistemą?			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/zemes-savininkams/apsaugos-zonos/866">
+				<span class='icon icon-plus'></span>
+				Apsaugos zonos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/zemes-savininkams/vietoves-klasiu-teritorijos/867">
+				<span class='icon icon-plus'></span>
+				Vietovės klasių teritorijos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/zemes-savininkams/apsaugos-zonu-ir-vietoves-klasiu-teritoriju-planai/868">
+				<span class='icon icon-plus'></span>
+				Apsaugos zonų ir vietovės klasių teritorijų nustatymo planai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/zemes-savininkams/kompensacijos/869">
+				<span class='icon icon-plus'></span>
+				Kompensacijos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/zemes-savininkams/dazniausiai-uzduodami-klausimai/883">
+				<span class='icon icon-plus'></span>
+				Dažniausiai užduodami klausimai			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/saugumas/apsauga/1246">
+				<span class='icon icon-plus'></span>
+				Apsauga			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/saugumas/apsauga/dronu-skrydziu-draudziamojoje-geografineje-zonoje-tvarka/1247">
+				<span class='icon icon-plus'></span>
+				Dronų skrydžių draudžiamojoje geografinėje zonoje tvarka			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/saugumas/apsauga/patekimo-i-amber-grid-objektus-leidimu-rezimo-taisykles/1263">
+				<span class='icon icon-plus'></span>
+				Patekimo į „Amber Grid“ objektus leidimų režimo taisyklės			</a>
+					</li>
+	</ul>
+					</li>
+	</ul>
+					</li>
+	</ul>
+				<div class='social-holder'>
+																	<a href="https://www.youtube.com/@ambergrid2784" class='social' aria-label='Youtube'><span class='icon-yt'></span></a>
+																		<a href="https://www.linkedin.com/company/amber-grid-ab/?originalSubdomain=lt" class='social' aria-label='Linked In'><span class='icon-ln'></span></a>
+										</div>
+			</div>
+			<div class='alt-menu'>
+				<ul>
+			<li class="has-childs ">
+			<a class="" href="/zaliosios-dujos/4">
+				<span class='icon icon-plus'></span>
+				Žaliosios dujos			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/zaliosios-dujos/zaliasis-startas/607">
+				<span class='icon icon-plus'></span>
+				Žaliasis startas			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/zaliosios-dujos/vandenilis/5">
+				<span class='icon icon-plus'></span>
+				Vandenilis			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/zaliosios-dujos/biometanas/33">
+				<span class='icon icon-plus'></span>
+				Biometanas			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/zaliosios-dujos/zaliasis-co2/1003">
+				<span class='icon icon-plus'></span>
+				Žaliasis CO2			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/zaliosios-dujos/zaliuju-duju-kilmes-garantijos/34">
+				<span class='icon icon-plus'></span>
+				Žaliųjų dujų kilmės garantijos			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/ziniasklaidai/44">
+				<span class='icon icon-plus'></span>
+				Žiniasklaidai			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/ziniasklaidai/naujienos/130">
+				<span class='icon icon-plus'></span>
+				Naujienos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/ziniasklaidai/kontaktai-ziniasklaidai/757">
+				<span class='icon icon-plus'></span>
+				Kontaktai žiniasklaidai			</a>
+					</li>
+	</ul>
+					</li>
+			<li class="has-childs ">
+			<a class="" href="/karjera/727">
+				<span class='icon icon-plus'></span>
+				Karjera			</a>
+							<ul>
+			<li class=" ">
+			<a class="" href="/karjera/jaunesniuju-inzinieriu-programa/1136">
+				<span class='icon icon-plus'></span>
+				Jaunesniųjų inžinierių programa			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/karjera/isiprasmink-energetikoje-su-amber-grid/933">
+				<span class='icon icon-plus'></span>
+				Įsiprasmink energetikoje su „Amber Grid“			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="https://careers.smartrecruiters.com/EPSOG/ambergrid" target="_blank">
+				<span class='icon icon-plus'></span>
+				Atviros pozicijos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/karjera/stipendijos/38">
+				<span class='icon icon-plus'></span>
+				Stipendijos			</a>
+					</li>
+	</ul>
+					</li>
+	</ul>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="fixed_header Fixed">
+	<div class="header-holder">
+		<a class="logo_link" href="https://ambergrid.lt/" title="Amber Grid">
+			<img src="/static/themes/site//img/site_logo.svg" alt="*alt_site_homepage_image*" class="original" />
+		</a>
+		<div class="icons">
+			<a href="https://ambergrid.lt/search" title="Paieška" aria-label="Paieška" class='search' id='search-widget-call-mobile'><span class="icon-search"></span></a>
+			<div class="lang-mobile">
+																								<a href="https://ambergrid.lt/en" class="lang" aria-label="*aria_label_en_select_lang*">En</a>
+												</div>
+			<span class="mobile-menu">
+				<span class='title'>Meniu</span>
+				<a id="hamburger" class="menu_toggle" href="#mobile_menu" title="*title_atr_mobile_navigation*" aria-label="*aria_label_mobile_navigation*"><span></span></a>
+			</span>
+		</div>
+	</div>
+	</div>
+	<div class="slidesbg" data-aos='fade-in'>
+		<div class="container-fluid global_container">
+			<div class="slidesbackground">
+								<div id="title_slides">
+																		<div class="video-holder">
+								<video preload="auto" autoplay muted loop>
+									<source src="/data/public/uploads/2024/04/amber-grid-lt.mp4" type="video/mp4">
+								</video>
+							</div>
+															</div>
+			</div>
+		</div>
+	</div>
+
+<div class="container-fluid global_container homepage_container">
+	<div class="row">
+		<div class="col-md-12">	
+											<div class="one_widget under_slides">
+					<h2 class="h1 widget_title"><span>Mūsų paslaugos</span></h2><div class="widget-blocks" aria-label="*promoblock_description_aria*">
+			<div class='item'>
+							<a href="https://ambergrid.lt/klientams/perdavimo-paslaugos/20" title="Dujų perdavimo paslaugos" class="">
+					<img src="/data/public/uploads/2024/12/perdavimas.png" alt="Dujų perdavimo paslaugos" width="566" height="568" />					<span class='title'>Dujų perdavimo paslaugos</span>
+									</a>
+						
+		</div>
+			<div class='item'>
+							<a href="https://ambergrid.lt/klientams/prisijungimas-prie-perdavimo-sistemos/1033" title="Prijungimas prie dujų perdavimo sistemos" class="">
+					<img src="/data/public/uploads/2024/12/d1_prijungimas.png" alt="Prijungimas prie dujų perdavimo sistemos" width="566" height="566" />					<span class='title'>Prijungimas prie dujų perdavimo sistemos</span>
+									</a>
+						
+		</div>
+			<div class='item'>
+							<a href="/zaliosios-dujos/zaliuju-duju-kilmes-garantijos/34" title="Kilmės garantijų registras" class="">
+					<img src="/data/public/uploads/2024/12/savitarna.png" alt="Kilmės garantijų registras" width="566" height="566" />					<span class='title'>Kilmės garantijų registras</span>
+									</a>
+						
+		</div>
+			<div class='item'>
+							<a href="https://ambergrid.lt/klientams/perdavimo-sistema/remontu-grafikas/740" title="Remonto darbai" class="">
+					<img src="/data/public/uploads/2024/12/balansavimas.png" alt="Remonto darbai" width="566" height="569" />					<span class='title'>Remonto darbai</span>
+									</a>
+						
+		</div>
+			<div class='item'>
+							<a href="https://transparency.entsog.eu/#/umm/unavailabilitiesgasfacilities?events=Active&from=2024-01-01&operator=Amber%20Grid&to=2029-12-31" title="UMM pranešimai" class="">
+					<img src="/data/public/uploads/2024/12/registras.png" alt="UMM pranešimai" width="566" height="564" />					<span class='title'>UMM pranešimai</span>
+									</a>
+						
+		</div>
+	</div>
+			</div>
+										<div class="powerbi-holder">
+					<div class="iframe_wrapper"><iframe title="DAPDS_WEB v5 NOVIAN FULL titulinis  EN - EN Žemėlapis" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiN2IwOWZhMDYtYmUyOC00MGIzLWFjNzctNWJjZDg2ZjdiNWE2IiwidCI6ImU1NDI4OWM2LWI2MzAtNDIxNS1hY2M1LTU3ZWVjMDEyMTJkNiIsImMiOjl9" frameborder="0" allowFullScreen="true"></iframe></div>
+				</div>
+			
+			
+							<div class="homepage-news-holder">
+					<h2>Naujienos</h2>
+					<div class="news_list homepage-news">
+																					<a class="one_new list_item equalheight" href="/ziniasklaidai/naujienos/lietuvos-duju-rinka-antrus-metus-is-eiles-tarp-geriausiai-ivertintu-europoje/1408" aria-label="Nuoroda į vieną naujieną" data-aos="fade-up">
+																			<div class="image">
+											<img src="/data/public/thumbnails/2026/11/crop_328x200_foto-28.jpg" alt="Lietuvos dujų rinka antrus metus iš eilės tarp geriausiai įvertintų Europoje"/>
+										</div>
+																		<span class="meta_info">
+										<span class="date">2026-11-11</span>
+										<span class="title_container">Lietuvos dujų rinka antrus metus iš eilės tarp geriausiai įvertintų Europoje</span>
+									</span>
+								</a>
+																												<a class="one_new list_item equalheight" href="/ziniasklaidai/naujienos/amber-grid-2026-m.-devyniu-menesiu-rezultatai-pajamos-augo-30-proc./1403" aria-label="Nuoroda į vieną naujieną" data-aos="fade-up">
+																			<div class="image">
+											<img src="/data/public/thumbnails/2026/11/crop_328x200_pasvalio_rajonas-26.jpg" alt="„Amber Grid“ 2026 m. devynių mėnesių rezultatai: pajamos augo 30 proc."/>
+										</div>
+																		<span class="meta_info">
+										<span class="date">2026-11-06</span>
+										<span class="title_container">„Amber Grid“ 2026 m. devynių mėnesių rezultatai: pajamos augo 30 proc.</span>
+									</span>
+								</a>
+																												<a class="one_new list_item equalheight" href="/ziniasklaidai/naujienos/amber-grid-atnaujins-duju-sudeties-matavimo-iranga-matuos-ir-vandenili/1400" aria-label="Nuoroda į vieną naujieną" data-aos="fade-up">
+																			<div class="image">
+											<img src="/data/public/thumbnails/2026/11/crop_328x200_amber_grid_asociatyvi_nuotrauka-2.jpg" alt="„Amber Grid“ atnaujins dujų sudėties matavimo įrangą: matuos ir vandenilį"/>
+										</div>
+																		<span class="meta_info">
+										<span class="date">2026-11-05</span>
+										<span class="title_container">„Amber Grid“ atnaujins dujų sudėties matavimo įrangą: matuos ir vandenilį</span>
+									</span>
+								</a>
+																		</div>
+											<div class="button-holder">
+							<a class="mygtukas transparent right-icon" href="/ziniasklaidai/naujienos/130" aria-label="Visos naujienos">Visos naujienos</a>
+						</div>
+									</div>
+											<div class="one_widget actual_info">
+					<h2 class="h1 widget_title"><span>Pagrindiniai faktai</span></h2><div class="widget-blocks" aria-label="*promoblock_description_aria*">
+			<div class='item'>
+							<a href="javascript:void(0)" title="2288 km - magistralinių dujotiekių ilgis Lietuvoje" class=" pe-0">
+					<img src="/data/public/uploads/2023/01/asset-41.png" alt="2288 km - magistralinių dujotiekių ilgis Lietuvoje" width="88" height="87" />					<span class='title'>2288 km - magistralinių dujotiekių ilgis Lietuvoje</span>
+									</a>
+						
+		</div>
+			<div class='item'>
+							<a href="javascript:void(0)" title="345 - tiek žmonių dirba Amber Grid" class=" pe-0">
+					<img src="/data/public/uploads/2023/01/asset-48.png" alt="345 - tiek žmonių dirba Amber Grid" width="88" height="88" />					<span class='title'>345 - tiek žmonių dirba Amber Grid</span>
+									</a>
+						
+		</div>
+			<div class='item'>
+							<a href="javascript:void(0)" target="_blank" title="66% - tiek sumažinsime savo veiklos pėdsaką iki 2030 metų" class=" pe-0">
+					<img src="/data/public/uploads/2023/02/d1_asset-43.png" alt="66% - tiek sumažinsime savo veiklos pėdsaką iki 2030 metų" width="87" height="87" />					<span class='title'>66% - tiek sumažinsime savo veiklos pėdsaką iki 2030 metų</span>
+									</a>
+						
+		</div>
+			<div class='item'>
+							<a href="javascript:void(0)" title="55 TWh - tiek dujų transportavome 2024 m." class=" pe-0">
+					<img src="/data/public/uploads/2023/01/asset-34.png" alt="55 TWh - tiek dujų transportavome 2024 m." width="87" height="88" />					<span class='title'>55 TWh - tiek dujų transportavome 2024 m.</span>
+									</a>
+						
+		</div>
+			<div class='item'>
+							<a href="javascript:void(0)" title="6,4 mln. EUR - investicijos į perdavimo tinklą 2024 m." class=" pe-0">
+					<img src="/data/public/uploads/2023/01/asset-29.png" alt="6,4 mln. EUR - investicijos į perdavimo tinklą 2024 m." width="88" height="88" />					<span class='title'>6,4 mln. EUR - investicijos į perdavimo tinklą 2024 m.</span>
+									</a>
+						
+		</div>
+	</div>
+			</div>
+						<div class="banner-blocks-holder">
+				<div class="banner-blocks first">
+																																			
+													<div class='item' data-aos="slide-up">
+																<div class='image-holder' style='background-image: url(/data/public/thumbnails/2024/12/crop_890x417_0240_d1_20240530amber1399.jpg);'></div>
+								<div class='content'>
+																			<h2>Apie mus</h2>
+																												<div class="description">Vystome Lietuvos dujų perdavimo tinklą, savo sprendimais kuriame žalesnę aplinką ir užtikriname energetinę nepriklausomybę </div>
+																												<div class='button-holder'>
+											<a class="mygtukas right-icon hover-transparent" href="/lt/apie-mus/1">Plačiau</a>
+										</div>
+																	</div>
+							</div>
+																																									
+													<div class='item' data-aos="slide-up">
+																<div class='image-holder' style='background-image: url(/data/public/thumbnails/2024/10/resize_890x415_d2_amber-grid-ikona_h2-1_2.png);'></div>
+								<div class='content'>
+																			<h2>Šiaurės ir Baltijos šalių vandenilio koridorius</h2>
+																												<div class="description">„Amber Grid“ dalyvauja tarptautiniame „Šiaurės ir Baltijos šalių vandenilio koridoriaus“ projekte, kurio tikslas  sujungti žaliosios energijos gamybos regionus Šiaurės Europoje.</div>
+																												<div class='button-holder'>
+											<a class="mygtukas right-icon white" href="https://ambergrid.lt/zaliosios-dujos/vandenilis/siaures-ir-baltijos-saliu-vandenilio-koridorius/959">Plačiau</a>
+										</div>
+																	</div>
+							</div>
+																																									
+													<div class='item' data-aos="slide-up">
+																<div class='image-holder' style='background-image: url(/data/public/thumbnails/2026/02/resize_73x73_d1_asset-34.png);'></div>
+								<div class='content'>
+																			<h2>Amber Gas koridorius</h2>
+																												<div class="description">Amber Gas koridorius sujungia Suomijos ir Baltijos šalių dujų rinkas su Lenkija, sudarydama patikimą pagrindą dujų transportavimui abiem kryptimis tarp Suomijos, Baltijos šalių, Lenkijos bei Centrinės ir Rytų Europos.</div>
+																												<div class='button-holder'>
+											<a class="mygtukas right-icon white" href="https://ambergrid.lt/klientams/perdavimo-paslaugos/amber-gas-corridor/1230">Plačiau</a>
+										</div>
+																	</div>
+							</div>
+															</div>
+			</div>
+
+			<div class="banner-blocks-holder">
+				<div class="banner-blocks second">
+																																			
+													<div class='item' data-aos="slide-up">
+								<div class='image-holder' style='background-image: url(/data/public/thumbnails/2024/12/crop_890x417_0180_biometano-gamykla-2.jpg);'></div>
+								<div class='content'>
+																			<h2>Biometanas</h2>
+																												<div class="description">Biodujos – atsinaujinančio kuro rūšis. Gaminamos iš maisto atliekų, mėšlo ar žemės ūkio atliekų, jos yra žiedinės ekonomikos dalis ir laikomos viena pažangiausių atsinaujinančios energijos rūšių, aktyviai plėtojama daugelyje Europos valstybių.</div>
+																		<div class='buttons-container'>
+																					<div class='button-holder'>
+												<a aria-label='Plačiau' class="mygtukas right-icon hover-transparent" href="https://ambergrid.lt/zaliosios-dujos/biometanas/33">Plačiau</a>
+											</div>
+																													</div>
+								</div>
+							</div>
+															</div>
+			</div>
+
+
+
+			<div class="banner-blocks-holder">
+				<div class="banner-blocks third">
+																																			
+													<div class='item' data-aos="slide-up">
+								<div class='image-holder' style='background-image: url(/data/public/thumbnails/2024/12/crop_890x417_0203_rankos.jpeg);'></div>
+								<div class='content'>
+																			<h2>Prisijunk prie mūsų komandos</h2>
+																												<div class="description">Prisijunk prie daugiau nei 330 specialistų komandos ir #kartu kurkime energiją švariai ateičiai!</div>
+																												<div class='button-holder'>
+											<a class="mygtukas right-icon white" href="/karjera/727">Plačiau</a>
+										</div>
+																	</div>
+							</div>
+															</div>
+			</div>
+
+			
+			
+						<div class="clear"></div>
+	</div>
+</div>
+<div class="clear"></div>
+</div>
+
+<div class="footer_container">  
+	<footer class="container-fluid global_container">
+		<div class="footer-holder">
+			<div class="left-side">
+				<a class="logo_link" href="https://ambergrid.lt/" title="Amber Grid">
+					<img src="/static/themes/site//img/site_logo_footer.svg" alt="*alt_site_homepage_image*" class="white" />
+				</a>
+				<div class="company-info">
+					<p>AB „Amber Grid“</p>
+<p>Laisvės pr. 10, LT-04215 Vilnius<br>Įmonės kodas: 303090867<br>PVM mokėtojo kodas: LT100007844014</p>
+<p>Tel. (0 5) 236 0855<br>El. paštas: &#x69;&#x6E;&#x66;&#x6F;&#x40;&#x61;&#x6D;&#x62;&#x65;&#x72;&#x67;&#x72;&#x69;&#x64;&#x2E;&#x6C;&#x74;</p>
+<p> </p>
+				</div>
+			</div>
+			<div class="right-side">
+				<ul>
+			<li class=" ">
+			<a class="" href="/reguliuojamos-veiklos-rodikliai/9">
+				<span class='icon icon-plus'></span>
+				Reguliuojamos veiklos rodikliai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/viesieji-pirkimai/10">
+				<span class='icon icon-plus'></span>
+				Viešieji pirkimai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/standartiniai-reikalavimai-tiekejams-rangovams/996">
+				<span class='icon icon-plus'></span>
+				Standartiniai reikalavimai tiekėjams, rangovams			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/skelbimai/682">
+				<span class='icon icon-plus'></span>
+				Skelbimai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/viesosios-konsultacijos/55">
+				<span class='icon icon-plus'></span>
+				Viešosios konsultacijos			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/kontaktai/98">
+				<span class='icon icon-plus'></span>
+				Kontaktai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/slapuku-naudojimas/57">
+				<span class='icon icon-plus'></span>
+				Slapukų naudojimas			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="/privatumo-pranesimai/58">
+				<span class='icon icon-plus'></span>
+				Privatumo pranešimai			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="https://ambergrid.lt/mes/atsakomybe/pasitikejimo-linija/807">
+				<span class='icon icon-plus'></span>
+				Pasitikėjimo linija			</a>
+					</li>
+			<li class=" ">
+			<a class="" href="https://ambergrid.lt/mes/atsakomybe/vidinis-pranesimu-kanalas/1242">
+				<span class='icon icon-plus'></span>
+				Vidinis pranešimų kanalas			</a>
+					</li>
+	</ul>
+			</div>
+							<div class="subscribtion-block">
+						<div class="one_widget">
+		<h5>Naujienų prenumerata</h5><form action="/newssubscription/subscribe" method="post" class="form_mod validate_form ng-non-bindable" id="subscription_form">
+	<input type="hidden" name="SITEXSRF141" value="1x5zs442u6432s68yxy2yr7typg2sa8e"/>
+	<div class="type_item">
+		<input type="email" name="email" value="" required="required" placeholder="El. paštas" />
+	</div>
+	<div class='sub_btn'>
+		<button type="submit">Užsisakyti</button>
+	</div>
+	<div class="clear"></div>
+</form>	</div>
+				</div>
+					</div>
+	</footer>
+</div>
+			
+<div id="mobile_menu" aria-label="Mobilus meniu - skirtas tik mobiliems įrenginiams">
+	<div class="mobile_menu_parent">
+					<a href='https://ambergrid.lt/klientams/savitarna/892' aria-label='Savitarna' class='self-service mygtukas'>Savitarna</a>
+				<ul>
+			<li ><a class="" href="/mes/1">Mes</a>
+							<ul>
+			<li ><a class="" href="/mes/amber-grid/6">Amber Grid</a>
+							<ul>
+			<li ><a class="" href="/mes/amber-grid/kas-mes/2">Kas mes?</a>
+					</li>
+			<li ><a class="" href="/mes/amber-grid/vadovybe/3">Vadovybė</a>
+					</li>
+			<li ><a class="" href="/mes/amber-grid/veiklos-tikslai/13">Veiklos tikslai</a>
+					</li>
+			<li ><a class="" href="/mes/amber-grid/strategija/14">Strategija</a>
+					</li>
+			<li ><a class="" href="/mes/amber-grid/politikos/15">Politikos</a>
+					</li>
+			<li ><a class="" href="/mes/amber-grid/ataskaitos/118">Ataskaitos</a>
+					</li>
+			<li ><a class="" href="/mes/amber-grid/organizacijos-struktura/16">Organizacijos struktūra</a>
+					</li>
+			<li ><a class="" href="/mes/amber-grid/asociacijos/17">Asociacijos</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/19">Investuotojams</a>
+							<ul>
+			<li ><a class="" href="/mes/investuotojams/informacija-investuotojams/658">Informacija investuotojams</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/esminiai-ivykiai/53">Esminiai įvykiai</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/finansines-ataskaitos-ir-pranesimai/657">Finansinės ataskaitos ir pranešimai</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/finansiniai-rodikliai/747">Finansiniai rodikliai</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/prekyba-akcijomis/654">Prekyba akcijomis</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/istorine-prekybos-informacija/655">Istorinė prekybos informacija</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/kalendorius/121">Kalendorius</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/visuotiniai-akcininku-susirinkimai/656">Visuotiniai akcininkų susirinkimai</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/sandoriai-su-susijusiomis-salimis/119">Sandoriai su susijusiomis šalimis</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/dividendai/605">Dividendai</a>
+					</li>
+			<li ><a class="" href="/mes/investuotojams/kontaktai/606">Kontaktai</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/mes/atsakomybe/18">Atsakomybė</a>
+							<ul>
+			<li ><a class="" href="/mes/atsakomybe/tvarumas/52">Tvarumas</a>
+					</li>
+			<li ><a class="" href="/mes/atsakomybe/aplinkosauga/123">Aplinkosauga</a>
+					</li>
+			<li ><a class="" href="/mes/atsakomybe/energijos-sutaupymai/126">Energijos sutaupymai</a>
+					</li>
+			<li ><a class="" href="/mes/atsakomybe/korupcijos-prevencija/125">Korupcijos prevencija</a>
+					</li>
+			<li ><a class="" href="/mes/atsakomybe/pasitikejimo-linija/807">Pasitikėjimo linija</a>
+					</li>
+			<li ><a class="" href="/mes/atsakomybe/vidinis-pranesimu-kanalas/1242">Vidinis pranešimų kanalas</a>
+					</li>
+	</ul>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/klientams/11">Klientams</a>
+							<ul>
+			<li ><a class="" href="/klientams/perdavimo-sistema/12">Perdavimo sistema</a>
+							<ul>
+			<li ><a class="" href="/klientams/perdavimo-sistema/lietuvos-perdavimo-sistema/578">Lietuvos perdavimo sistema</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-sistema/strateginiai-projektai/587">Strateginiai projektai</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-sistema/ismanioji-infrastruktura/1108">Išmanioji infrastruktūra</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-sistema/infrastrukturos-pletra/579">Infrastruktūros plėtra</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-sistema/remontu-grafikas/740">Remontų grafikas</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-sistema/bim-taikymas-amber-grid-projektuose/1007">BIM taikymas Amber Grid projektuose</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/20">Perdavimo paslaugos</a>
+							<ul>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/naudojimosi-perdavimo-sistema-taisykles/595">Naudojimosi perdavimo sistema taisyklės</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/sutartys/596">Sutartys</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/kainos-ir-mokesciai/599">Kainos ir mokesčiai</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/kainu-skaiciuokle/129">Kainų skaičiuoklė</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/pajegumai-ir-duju-srautai/598">Pajėgumai ir dujų srautai</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/duju-kokybe/1290">Dujų kokybė</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/balansavimas/21">Balansavimas</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/sgdt-lesu-administravimas/22">SGDT lėšų administravimas</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/perdavimo-sistemos-naudotojai/597">Perdavimo sistemos naudotojai</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/amber-gas-corridor/1230">Amber Gas Corridor</a>
+					</li>
+			<li ><a class="" href="/klientams/perdavimo-paslaugos/dazniausiai-uzduodami-klausimai/1065">Dažniausiai užduodami klausimai</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/klientams/prisijungimas-prie-perdavimo-sistemos/1033">Prisijungimas prie perdavimo sistemos</a>
+							<ul>
+			<li ><a class="" href="/klientams/prisijungimas-prie-perdavimo-sistemos/vartotoju-ir-duju-sistemos-operatoriu-prijungimas/954">Vartotojų ir dujų sistemos operatorių prijungimas</a>
+					</li>
+			<li ><a class="" href="/klientams/prisijungimas-prie-perdavimo-sistemos/biometano-gamintoju-prijungimas/938">Biometano gamintojų prijungimas</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/klientams/atviri-duomenys/24">Atviri duomenys</a>
+					</li>
+			<li ><a class="" href="/klientams/savitarna/892">Savitarna</a>
+					</li>
+			<li ><a class="" href="https://transparency.entsog.eu/#/umm/unavailabilitiesgasfacilities" target="_blank">UMM žinutės</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/saugumas/27">Saugumas</a>
+							<ul>
+			<li ><a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/580">Darbai perdavimo sistemos objektuose</a>
+							<ul>
+			<li ><a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/darbu-duju-aplinkoje-kategorijos/585">Darbų dujų aplinkoje kategorijos</a>
+					</li>
+			<li ><a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/sutikimo-dirbti-suteikimo-tvarka/582">Sutikimo dirbti suteikimo tvarka</a>
+					</li>
+			<li ><a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/kvalifikaciniai-reikalavimai/584">Kvalifikaciniai reikalavimai</a>
+					</li>
+			<li ><a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/prasymas-del-sutikimo-vykdyti-darbus/127">Prašymas dėl sutikimo vykdyti darbus</a>
+					</li>
+			<li ><a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/saugos-reikalavimu-atmintine/998">Saugos reikalavimų atmintinė</a>
+					</li>
+			<li ><a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/dujotiekio-statybos-paso-ir-jo-pildymo-formos/1217">Dujotiekio statybos paso ir jo pildymo formos</a>
+					</li>
+			<li ><a class="" href="/saugumas/darbai-perdavimo-sistemos-objektuose/blaivumo-tikrinimas-amber-grid-objektuose/1361">Blaivumo tikrinimas „Amber Grid" objektuose</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/saugumas/zemes-savininkams/39">Žemės savininkams</a>
+							<ul>
+			<li ><a class="" href="/saugumas/zemes-savininkams/saugok-save-ir-dujotieki/884">Saugok save ir dujotiekį</a>
+					</li>
+			<li ><a class="" href="/saugumas/zemes-savininkams/ka-svarbu-zinoti-apie-duju-perdavimo-sistema/865">Ką svarbu žinoti apie dujų perdavimo sistemą?</a>
+					</li>
+			<li ><a class="" href="/saugumas/zemes-savininkams/apsaugos-zonos/866">Apsaugos zonos</a>
+					</li>
+			<li ><a class="" href="/saugumas/zemes-savininkams/vietoves-klasiu-teritorijos/867">Vietovės klasių teritorijos</a>
+					</li>
+			<li ><a class="" href="/saugumas/zemes-savininkams/apsaugos-zonu-ir-vietoves-klasiu-teritoriju-planai/868">Apsaugos zonų ir vietovės klasių teritorijų nustatymo planai</a>
+					</li>
+			<li ><a class="" href="/saugumas/zemes-savininkams/kompensacijos/869">Kompensacijos</a>
+					</li>
+			<li ><a class="" href="/saugumas/zemes-savininkams/dazniausiai-uzduodami-klausimai/883">Dažniausiai užduodami klausimai</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/saugumas/apsauga/1246">Apsauga</a>
+							<ul>
+			<li ><a class="" href="/saugumas/apsauga/dronu-skrydziu-draudziamojoje-geografineje-zonoje-tvarka/1247">Dronų skrydžių draudžiamojoje geografinėje zonoje tvarka</a>
+					</li>
+			<li ><a class="" href="/saugumas/apsauga/patekimo-i-amber-grid-objektus-leidimu-rezimo-taisykles/1263">Patekimo į „Amber Grid“ objektus leidimų režimo taisyklės</a>
+					</li>
+	</ul>
+					</li>
+	</ul>
+					</li>
+	</ul>
+		<ul>
+			<li ><a class="" href="/zaliosios-dujos/4">Žaliosios dujos</a>
+							<ul>
+			<li ><a class="" href="/zaliosios-dujos/zaliasis-startas/607">Žaliasis startas</a>
+					</li>
+			<li ><a class="" href="/zaliosios-dujos/vandenilis/5">Vandenilis</a>
+					</li>
+			<li ><a class="" href="/zaliosios-dujos/biometanas/33">Biometanas</a>
+					</li>
+			<li ><a class="" href="/zaliosios-dujos/zaliasis-co2/1003">Žaliasis CO2</a>
+					</li>
+			<li ><a class="" href="/zaliosios-dujos/zaliuju-duju-kilmes-garantijos/34">Žaliųjų dujų kilmės garantijos</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/ziniasklaidai/44">Žiniasklaidai</a>
+							<ul>
+			<li ><a class="" href="/ziniasklaidai/naujienos/130">Naujienos</a>
+					</li>
+			<li ><a class="" href="/ziniasklaidai/kontaktai-ziniasklaidai/757">Kontaktai žiniasklaidai</a>
+					</li>
+	</ul>
+					</li>
+			<li ><a class="" href="/karjera/727">Karjera</a>
+							<ul>
+			<li ><a class="" href="/karjera/jaunesniuju-inzinieriu-programa/1136">Jaunesniųjų inžinierių programa</a>
+					</li>
+			<li ><a class="" href="/karjera/isiprasmink-energetikoje-su-amber-grid/933">Įsiprasmink energetikoje su „Amber Grid“</a>
+					</li>
+			<li ><a class="" href="https://careers.smartrecruiters.com/EPSOG/ambergrid" target="_blank">Atviros pozicijos</a>
+					</li>
+			<li ><a class="" href="/karjera/stipendijos/38">Stipendijos</a>
+					</li>
+	</ul>
+					</li>
+	</ul>
+	</div>
+</div>
+		
+
+<script>
+
+var translations=new Array();
+function onLoadFunctions(){
+}
+var secure_xsrf_name='SITEXSRF141';
+var site_name_trimmed='Amber';
+var current_lang='lt';
+var global_js_trans={"next":"Kitas","prev":"*prev*"};
+window.onload=onLoadFunctions;
+</script>
+<script src="/static/libs/_packed/pack.min.js?v1.3.117"></script>
+<script src="/static/libs/angular/angular.min.js?v1.8.3"></script>
+<script src="/static/libs/angular/i18n/angular-locale_lt.js?v1.8.3"></script>
+<script src="/static/libs/localization/messages_lt.js?v1.3.117"></script>
+<script src="/static/themes/site/js/script.js?v1.3.117"></script>
+<div data-ng-controller="EuCookieCtrl" data-ng-cloak="" data-ng-init="state=0;" data-store-url="/eucookie/savechoise" class="cookie_container" data-ng-show="showLine" aria-label="Slapukų pasirinkimo dialogas">
+	<div class="container-fluid global_container">
+		<div class="cookies_above">
+							<div class="cookie_text_above formatted_text">
+					<p>Norime Jus informuoti, kad šioje svetainėje naudojami slapukai (angl. cookies). Jeigu sutinkate, prašome, paspauskite mygtuką „Sutinku“ arba naršykite toliau. Prašome susipažinti su Privatumo politika.</p>
+				</div>
+						<div class="cookies_checkboxes">
+				<div class='labels_wrapper'>
+											<label class="one_variant input_group_parent disabled">
+							<input type="checkbox" disabled data-ng-model="data.privacy_1" data-ng-init="data.privacy_1=true" title="Būtini"/>
+							<span class="checkbox_design"></span>
+							Būtini
+						</label>
+											<label class="one_variant input_group_parent">
+							<input type="checkbox"  data-ng-model="data.privacy_2" data-ng-init="data.privacy_2=false" title="Funkciniai"/>
+							<span class="checkbox_design"></span>
+							Funkciniai
+						</label>
+											<label class="one_variant input_group_parent">
+							<input type="checkbox"  data-ng-model="data.privacy_3" data-ng-init="data.privacy_3=false" title="Statistiniai"/>
+							<span class="checkbox_design"></span>
+							Statistiniai
+						</label>
+											<label class="one_variant input_group_parent">
+							<input type="checkbox"  data-ng-model="data.privacy_4" data-ng-init="data.privacy_4=false" title="Reklaminiai"/>
+							<span class="checkbox_design"></span>
+							Reklaminiai
+						</label>
+										</div>
+				<button class="save_cookies" data-ng-class="loading ? 'loading':''" type="button" data-ng-click="storeChoises();">Sutinku</button>
+				<button class="save_cookies" data-ng-class="loading ? 'loading':''" type="button" data-ng-click="storeAllChoises();">Sutinku su visais slapukais</button>
+				<button class="save_cookies" data-ng-class="loading ? 'loading':''" type="button" data-ng-click="hiddeLine();">Nesutinku</button>
+				<div class="img_loading" data-ng-show="loading">
+					<img src="/static/themes/site/img/reused/loading32.gif" alt="Loading" width="32" height="32" />
+				</div>
+			</div>
+			<div class="error_message" data-ng-show="error">
+				<label class="error">Duomenų išsaugojimo klaida. Pabandykite vėliau.</label>
+			</div>
+			<button class="hide_cookie_bar" aria-label="Paslėpti slapukų pranešimą" type="button" data-ng-click="hiddeLine();"><span class="icon-ew4-close"></span></button>
+			
+			<div class="toggle_cookies_block" data-ng-class="pop ? 'open':'closed'" data-ng-click="showPop();">Rodyti informaciją<span class="icon-ew4-chevron"></span></div>
+		</div>
+		
+		<div class="cookies_pop" data-ng-show="pop">
+			<div class="sections_texts">
+				<div class="sections_padding">
+																		<div class="one_section formatted_text">
+								<h3>Būtini</h3>
+								<p>Būtini slapukai reikalingi, kad svetainė veiktų ir kad galėtumėte naudotis jos bent minimaliomis funkcijomis: ją naršyti, sutikti ar nesutikti su slapukų naudojimu. Šie slapukai negali būti išjungti.</p>
+<table style="height: 788px;">
+<thead>
+<tr style="height: 121px;">
+<td style="height: 100px; width: 206px;"><strong>Slapuko pavadinimas</strong></td>
+<td style="height: 100px; width: 387px;"><strong>Slapuko aprašymas</strong></td>
+<td style="height: 100px; width: 112px;"><strong>Slapuko galiojimo laikas</strong></td>
+<td style="height: 100px; width: 124.662px;"><strong>Slapukas nesaugomas, jeigu nesutinkate</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr style="height: 189px;">
+<td style="height: 98px; width: 206px;">EW4SITE</td>
+<td style="height: 98px; width: 387px;">Sesijos ID slapukas, naudojamas puslapio funkcionalumui užtikrinti (pvz., grįžimas atgal į paskutinę sąrašo vietą)</td>
+<td style="height: 98px; width: 112px;">Iki sesijos pabaigos</td>
+<td style="height: 98px; width: 124.662px;">Netaikoma</td>
+</tr>
+<tr style="height: 63px;">
+<td style="height: 63px; width: 206px;">SITEXSRF141</td>
+<td style="height: 63px; width: 387px;">POST XSRF apsauga</td>
+<td style="height: 63px; width: 112px;">Iki sesijos pabaigos</td>
+<td style="height: 63px; width: 124.662px;">Netaikoma</td>
+</tr>
+<tr style="height: 147px;">
+<td style="height: 72px; width: 206px;">privacy_2</td>
+<td style="height: 72px; width: 387px;">Atsimena lankytojo cookie politikos funkcinės kategorijos pasirinkimą. Galimos vertės 0. 1</td>
+<td style="height: 72px; width: 112px;">10 dienų</td>
+<td style="height: 72px; width: 124.662px;">Netaikoma</td>
+</tr>
+<tr style="height: 147px;">
+<td style="height: 76px; width: 206px;">privacy_3</td>
+<td style="height: 76px; width: 387px;">Atsimena lankytojo cookie politikos funkcinės kategorijos pasirinkimą. Galimos vertės 0. 1</td>
+<td style="height: 76px; width: 112px;">10 dienų</td>
+<td style="height: 76px; width: 124.662px;">Netaikoma</td>
+</tr>
+<tr style="height: 147px;">
+<td style="height: 75px; width: 206px;">privacy_4</td>
+<td style="height: 75px; width: 387px;">Atsimena lankytojo cookie politikos funkcinės kategorijos pasirinkimą. Galimos vertės 0. 1</td>
+<td style="height: 75px; width: 112px;">10 dienų</td>
+<td style="height: 75px; width: 124.662px;">Netaikoma</td>
+</tr>
+<tr style="height: 126px;">
+<td style="height: 74px; width: 206px;">privacy_verify</td>
+<td style="height: 74px; width: 387px;">Atsimena, kad lankytojas peržiūrėjo/pasirinko cookie politiką. Galimos vertės 0. 1</td>
+<td style="height: 74px; width: 112px;">10 dienų</td>
+<td style="height: 74px; width: 124.662px;">Netaikoma</td>
+</tr>
+<tr style="height: 84px;">
+<td style="height: 63px; width: 206px;">right_menu_cookie</td>
+<td style="height: 63px; width: 387px;">Skirtas svetainės šoninio meniu veikimui užtikrinti</td>
+<td style="height: 63px; width: 112px;">visada</td>
+<td style="height: 63px; width: 124.662px;">Netaikoma</td>
+</tr>
+<tr style="height: 126px;">
+<td style="height: 83px; width: 206px;">NID</td>
+<td style="height: 83px; width: 387px;">Apsaugoti formas nuo kenkėjiško siuntimo. Naudojamas google reCaptcha</td>
+<td style="height: 83px; width: 112px;"> 6 mėnesius</td>
+<td style="height: 83px; width: 124.662px;">Netaikoma</td>
+</tr>
+<tr style="height: 42px;">
+<td style="height: 42px; width: 206px;">ARRAffinity</td>
+<td style="height: 42px; width: 387px;">Tračiųjų šalių slapukas. Naudojamo Power Bi įskiepio. Naudojamas Azure  App servisų siekiant visas vartotojo užklausas siusti į tą patį servisą.</td>
+<td style="height: 42px; width: 112px;">Iki sesijos pabaigos</td>
+<td style="height: 42px; width: 124.662px;"> Netaikoma</td>
+</tr>
+<tr style="height: 42px;">
+<td style="height: 42px; width: 206px;">ARRAFinitySameSite</td>
+<td style="height: 42px; width: 387px;">Tračiųjų šalių slapukas. Naudojamas Power Bi įskiepio. Naudojamas Azure siekiant užtikrinti kad vartotojo visos užklausos bus siunčiamos per tą patį balansavimo servisą.</td>
+<td style="height: 42px; width: 112px;">Iki sesijos pabaigos</td>
+<td style="height: 42px; width: 124.662px;"> Netaikoma</td>
+</tr>
+</tbody>
+</table>
+<p><br><br></p>
+							</div>
+																								<div class="one_section formatted_text">
+								<h3>Funkciniai</h3>
+								<p>Šie slapukai leidžia svetainei įsiminti Jūsų pasirinkimus, nustatymus, nuo kurių priklauso, kaip ir ką matote svetainėje, pvz., kurią svetainės kalbinę vesriją Jums rodyti ir pan. Jie taip pat suteikia galimybę Jums rodyti suasmenintą informaciją. Jei išjungsite šiuos slapukus, kai kurios svetainės funkcijos gali neveikti.</p>
+<p><strong>Šiuo metu funkciniai slapukai yra nenaudojami.</strong></p>
+							</div>
+																								<div class="one_section formatted_text">
+								<h3>Statistiniai</h3>
+								<p>Šie slapukai naudojami analizuojant svetainės lankomumo statistiką. Jie leidžia skaičiuoti apsilankymus ir srauto šaltinius, kad galėtume išmatuoti svetainės efektyvumą ir ją tobulinti, siekdami ją padaryti kuo naudingesnę ir patogesnę lankytojams. Jie padeda mums sužinoti, kurie puslapiai yra labiausiai ar mažiausiai lankomi, sužinoti, kaip lankytojai vaikšto per svetainės puslapius. Visa informacija, kurią renka šie slapukai, yra anoniminė, nes saugom tik visų lankytojų bendri rodikliai.</p>
+<table style="height: 320px; width: 834px;" width="836">
+<thead>
+<tr style="height: 96px;">
+<td style="width: 132.969px; height: 96px;"><strong>Slapuko pavadinimas</strong></td>
+<td style="width: 384.645px; height: 96px;"><strong>Slapuko aprašymas</strong></td>
+<td style="width: 142.955px; height: 96px;"><strong>Slapuko galiojimo laikas</strong></td>
+<td style="width: 172.969px; height: 96px;"><strong>Slapukas nesaugomas, jeigu nesutinkate</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr style="height: 41px;">
+<td style="width: 132.969px; height: 41px;">__gid</td>
+<td style="width: 384.645px; height: 41px;">Registruoja unikalų ID apsilankymo sesijai. Tai leidžia rinkti duomenis apie lankytojų elgesį svetainėje statistiniais tikslais.</td>
+<td style="width: 142.955px; height: 41px;">24 val.</td>
+<td style="width: 172.969px; height: 41px;">Taip</td>
+</tr>
+<tr style="height: 49px;">
+<td style="width: 132.969px; height: 49px;">__ga</td>
+<td style="width: 384.645px; height: 49px;">Registruoja unikalų ID apsilankymo sesijai. Tai leidžia rinkti duomenis apie lankytojų elgesį svetainėje statistiniais tikslais.</td>
+<td style="width: 142.955px; height: 49px;">24 val.</td>
+<td style="width: 172.969px; height: 49px;">Taip</td>
+</tr>
+<tr style="height: 83px;">
+<td style="width: 132.969px; height: 83px;">__gat</td>
+<td style="width: 384.645px; height: 83px;">Naudojamas „Google Analytics“ užklausoms paspartinti.</td>
+<td style="width: 142.955px; height: 83px;">24 val.</td>
+<td style="width: 172.969px; height: 83px;">Taip</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+							</div>
+																								<div class="one_section formatted_text">
+								<h3>Reklaminiai</h3>
+								<p>Šiuos slapukus nustato trečiosios šalys, pvz., YouTube.com. Jos stebi jūsų elgesį su jų tiekiamu turiniu, pvz., peržiūrint vaizdo įrašus. Jei išjungsite šiuos slapukus, svetainėje negalėsite žiūrėti jų teikiamo turinio, pvz., YouTube.com vaizdo įrašų. Slapukų teikėjas gali naudoti šiuos slapukus, kad sektų jūsų pomėgius ir pagal juos Jums parinktų panašų turinį kitose svetainėse.</p>
+<p><strong>Šiuo metu reklaminiai slapukai yra nenaudojami.</strong></p>
+							</div>
+															</div>
+			</div>
+		</div>
+	</div>
+</div>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

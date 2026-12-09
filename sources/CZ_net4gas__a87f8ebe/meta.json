@@ -1,0 +1,31 @@
+{
+ "source_id": "CZ:net4gas>a87f8ebe",
+ "publisher": "âº DesetiletÃ½ plÃ¡n rozvoje pÅepravnÃ­ soustavy v ÄeskÃ© republice 2017 - 2026",
+ "tier": "A",
+ "countries": [
+  "CZ"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.net4gas.cz/files/rozvojove-plany/ntyndp17-26_a1_cz_2016_public_180122.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CZ:net4gas",
+ "accessed_at": "2026-11-11T19:47:10Z",
+ "http_status": 200,
+ "content_type": "application/pdf;charset=UTF-8",
+ "sha256_head": "61b5a0fb33a3fd0b270678b4ce250f92aa81320a8d76c1ea682bb782f2077fce",
+ "used_ua": "browser",
+ "raw_file": "ntyndp17-26_a1_cz_2016_public_180122.pdf",
+ "raw_bytes": 2983078,
+ "sha256": "9e58b15694ef3d78d6077ec2dd00bc8cdcc66e01365e6a313073b1e0169e2c7d",
+ "pub_date": "2016-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

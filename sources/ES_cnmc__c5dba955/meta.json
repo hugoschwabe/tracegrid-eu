@@ -1,0 +1,31 @@
+{
+ "source_id": "ES:cnmc>c5dba955",
+ "publisher": "Plan Actuaciones 2024",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/PortalTransparencia/2024_Plan%20de%20Actuaciones%202024.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "ES:cnmc",
+ "accessed_at": "2026-11-11T19:47:14Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "838125b7c107628a36ecc48d5a1bae0838331fd8495b7cbdc1f3d04163b4b3b6",
+ "used_ua": "bot",
+ "raw_file": "2024_Plan_20de_20Actuaciones_202024.pdf",
+ "raw_bytes": 6424539,
+ "sha256": "0a005467e38f6b3253f9bcff003d4b613d16348e603f6f0e2b181ee3fed725f0",
+ "pub_date": "2024-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,29 @@
+{
+ "source_id": "data_europa>de815a27",
+ "publisher": "Download",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://data.europa.eu/sites/default/files/2025-12/2025_odm_questionnaire_data_0.xlsx",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "data_europa",
+ "accessed_at": "2026-11-11T19:48:04Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "sha256_head": "bba31cf22ffa36121c7dd465dd8e648b703cd1b02e406ed21a09bea726276335",
+ "used_ua": "browser",
+ "raw_file": "2025_odm_questionnaire_data_0.xlsx",
+ "raw_bytes": 1533544,
+ "sha256": "add8309d94ef7116349d49da9934b46e6674952c13fd541a756826d925356f75",
+ "pub_date": "2025-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

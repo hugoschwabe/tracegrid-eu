@@ -1,0 +1,31 @@
+{
+ "source_id": "CH:swissgas>bcdc6517",
+ "publisher": "Merkblatt Bauvorhaben",
+ "tier": "A",
+ "countries": [
+  "CH"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.swissgas.ch/fileadmin/user_upload/Merkblatt_A4_Bauvorhaben_Dritter_D.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "CH:swissgas",
+ "accessed_at": "2026-11-11T19:47:06Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "ca562a0408bcf6461da12ccd653a5dff4692f22edebdd7a17c1cf607969eb268",
+ "used_ua": "browser",
+ "raw_file": "Merkblatt_A4_Bauvorhaben_Dritter_D.pdf",
+ "raw_bytes": 1822621,
+ "sha256": "ebedb67d708617da4c36ec89c9ade6d79618201213aed9ac7838d7363f5427d6",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

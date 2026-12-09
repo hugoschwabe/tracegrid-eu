@@ -1,0 +1,27 @@
+{
+ "source_id": "api:tyndp2024_annexC1",
+ "publisher": "ENTSOG TYNDP 2024 Annex C1 (CH4 capacities)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.entsog.eu/sites/default/files/2026-03/TYNDP%202024_Annex%20C1_Natural%20Gas%20Infrastructure%20Capacities.xlsx",
+ "status": "extracted",
+ "origin": "api",
+ "accessed_at": "2026-11-11T20:56:37Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "raw_file": "TYNDP_202024_Annex_20C1_Natural_20Gas_20Infrastructure_20Capacities.xlsx",
+ "raw_bytes": 406715,
+ "sha256": "d9b1577f16f1c987f2919c5f01cc9583f2a1d84ff3b0ddf3e52089024016f74e",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": false,
+ "date_scope": "latest"
+}

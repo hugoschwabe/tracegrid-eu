@@ -1,0 +1,31 @@
+{
+ "source_id": "ES:cnmc>1d0ed6a1",
+ "publisher": "Plan ActuaciÃ³n 2023",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/Notas%20de%20prensa/2023/Plan_Act_2023%20_web_oficina.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "ES:cnmc",
+ "accessed_at": "2026-11-11T19:47:24Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "462b1afbefbb986ed0d5f66eee5acf169caaaaaa4272e20ad25c2ce2d69a014d",
+ "used_ua": "bot",
+ "raw_file": "Plan_Act_2023_20_web_oficina.pdf",
+ "raw_bytes": 8812210,
+ "sha256": "9e68ebbf539364d8a25375d5aaca97f7043f30b2ba248a91e6499378cd6c4d69",
+ "pub_date": "2023-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

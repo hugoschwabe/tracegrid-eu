@@ -1,0 +1,6 @@
+# Third-party imports used by pipeline/ and research/
+networkx>=3.0
+numpy>=2.0
+openpyxl>=3.1
+pyproj>=3.6
+tqdm>=4.66

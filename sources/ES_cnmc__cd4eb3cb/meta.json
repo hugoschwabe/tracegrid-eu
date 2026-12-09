@@ -1,0 +1,31 @@
+{
+ "source_id": "ES:cnmc>cd4eb3cb",
+ "publisher": "Plan de ActuaciÃ³n de 2019",
+ "tier": "A",
+ "countries": [
+  "ES"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/Plan%20Actuacion%202019_DEFINITIVO%20EXTERNO_13.02.2019.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "ES:cnmc",
+ "accessed_at": "2026-11-11T20:40:25Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "2d686c5dd315e8f9fe3e71ec1e2c8f174075fdc2fc8169873595d24fa5493e20",
+ "used_ua": "bot",
+ "pub_date": "2019-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false,
+ "raw_file": "Plan_20Actuacion_202019_DEFINITIVO_20EXTERNO_13.02.2019.pdf",
+ "raw_bytes": 510573,
+ "sha256": "7cd92df58c28be7217c2fc35bfbe38a7e224a5774770554c8fbc4170b50f8347"
+}

@@ -1,0 +1,24 @@
+{
+ "source_id": "api:agsi_assets",
+ "publisher": "GIE AGSI+ (gas storage assets)",
+ "tier": "B",
+ "countries": [
+  "*"
+ ],
+ "infra_types": [
+  "ugs"
+ ],
+ "url": "https://agsi.gie.eu/api/assets",
+ "status": "extracted",
+ "origin": "api",
+ "accessed_at": "2026-11-11T20:56:36Z",
+ "http_status": 200,
+ "content_type": "application/json",
+ "raw_file": "assets.csv",
+ "raw_bytes": 123388,
+ "sha256": "21ced197d5f3a97ae5b2f842f8152cc2152c5c12b3fb1d0a4d4d1ad6cf1e8b72",
+ "pub_date": null,
+ "date_source": "unknown",
+ "stale_flag": false,
+ "date_scope": "latest"
+}

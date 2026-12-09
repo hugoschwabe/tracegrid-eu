@@ -1,0 +1,31 @@
+{
+ "source_id": "PL:ure>520b3858",
+ "publisher": "ZaÅÄcznik nr 2. Formularz rozliczenia inwestycji            xlsx, 20.36 KB, 31.07.2024",
+ "tier": "A",
+ "countries": [
+  "PL"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.ure.gov.pl/download/9/14823/Zalaczniknr2-formularzrozliczeniainwestycji.xlsx",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "PL:ure",
+ "accessed_at": "2026-11-11T19:47:26Z",
+ "http_status": 200,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "sha256_head": "a8626664b3e538ee9a4bf4acc07b72d1ab3a1b6af3c692bd88dfd2c71f2fbd8a",
+ "used_ua": "browser",
+ "raw_file": "Zalaczniknr2-formularzrozliczeniainwestycji.xlsx",
+ "raw_bytes": 20845,
+ "sha256": "a8626664b3e538ee9a4bf4acc07b72d1ab3a1b6af3c692bd88dfd2c71f2fbd8a",
+ "pub_date": null,
+ "date_source": "unknown",
+ "date_scope": "portal",
+ "stale_flag": false
+}

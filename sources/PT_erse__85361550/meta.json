@@ -1,0 +1,31 @@
+{
+ "source_id": "PT:erse>85361550",
+ "publisher": "Plano EstratÃ©gico 2009-2012",
+ "tier": "A",
+ "countries": [
+  "PT"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.erse.pt/media/0qnhtrtt/plano-estr_2009_2012.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "PT:erse",
+ "accessed_at": "2026-11-11T19:47:41Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "4eadb7c3e53666e0e93b3e3e0a52c601678f27c292753727a5f90fb46877ccf8",
+ "used_ua": "browser",
+ "raw_file": "plano-estr_2009_2012.pdf",
+ "raw_bytes": 231000,
+ "sha256": "b45a72c138eb6c1d00caaa49a89ef6394e4209466409878e39f0dbba8b24d8a3",
+ "pub_date": "2012-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

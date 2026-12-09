@@ -1,0 +1,31 @@
+{
+ "source_id": "IE:gasgrid_ie>397adeb2",
+ "publisher": "Download 2025 annual report and financial statements",
+ "tier": "A",
+ "countries": [
+  "IE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.gasnetworks.ie/sites/default/files/2026-07/Annual-Report-and-Financial-Statements-2025_0.pdf",
+ "status": "extracted",
+ "origin": "seed",
+ "parent_id": "IE:gasgrid_ie",
+ "accessed_at": "2026-11-11T19:47:25Z",
+ "http_status": 200,
+ "content_type": "application/pdf",
+ "sha256_head": "b0ed2da25849475ac1131f62517d037ab07544a314a12ce9ec0ffaf1dcd3b64d",
+ "used_ua": "browser",
+ "raw_file": "Annual-Report-and-Financial-Statements-2025_0.pdf",
+ "raw_bytes": 12000000,
+ "sha256": "bccf21a4b3255dd45c829a9a39ca1f21562edc360749597f2645295a786ffe4c",
+ "pub_date": "2026-01-01",
+ "date_source": "url",
+ "date_scope": "portal",
+ "stale_flag": false
+}

@@ -1,0 +1,25 @@
+{
+ "source_id": "EE:elering",
+ "publisher": "Elering",
+ "tier": "A",
+ "countries": [
+  "EE"
+ ],
+ "infra_types": [
+  "route",
+  "dn",
+  "cs",
+  "ugs",
+  "lng"
+ ],
+ "url": "https://www.elering.ee",
+ "status": "extracted",
+ "origin": "seed",
+ "accessed_at": "2026-11-11T13:16:19Z",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "sha256_head": "91cd501b5d96eaf0a3b5f628201c9fb1cb11bdf1b6c11b88fd4a83bcc2f1be2d",
+ "raw_file": "index.html",
+ "raw_bytes": 307279,
+ "sha256": "dd0da0bb85e7b37daa22b7c8c3b56bee880071679fc4a4d97782babff1fd6772"
+}
