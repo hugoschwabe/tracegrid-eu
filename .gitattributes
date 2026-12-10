@@ -4,7 +4,13 @@
 # regulator websites, PDFs, API dumps, registry data). It is research input, not code
 # we wrote, so it is marked vendored: Linguist then reports the languages of this
 # project instead of the languages of the websites it crawled.
-sources/** linguist-vendored
+#
+# Note the trailing `/*`: Linguist matches patterns with Ruby File.fnmatch using
+# FNM_PATHNAME, where a bare trailing `/**` does not cross directory boundaries and
+# would therefore only vendor the loose files directly inside sources/, not the
+# per-publisher subdirectories. `sources/**/*` matches every depth in both git and
+# Linguist.
+sources/**/* linguist-vendored
 
 # Normalise line endings for the files we author; the archive keeps bytes as downloaded.
 *.py text eol=lf
