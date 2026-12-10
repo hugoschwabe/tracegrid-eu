@@ -1,0 +1,23 @@
+# GitHub Linguist overrides
+#
+# sources/ is the harvested corpus of public third-party documents (archived TSO and
+# regulator websites, PDFs, API dumps, registry data). It is research input, not code
+# we wrote, so it is marked vendored: Linguist then reports the languages of this
+# project instead of the languages of the websites it crawled.
+sources/** linguist-vendored
+
+# Normalise line endings for the files we author; the archive keeps bytes as downloaded.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+Makefile text eol=lf
+requirements.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+# Downloaded documents are binary evidence - never text-mangle or diff them.
+*.pdf binary
+*.xls binary
+*.xlsx binary
+*.gz binary
+*.XML binary
